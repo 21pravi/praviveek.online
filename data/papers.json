@@ -1,6 +1,54 @@
 {
-  "updated": "2026-11-27T09:50:53.964084+00:00",
+  "updated": "2026-11-30T10:06:06.537043+00:00",
   "items": [
+    {
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "url": "https://arxiv.org/abs/2611.37849v1",
+      "date": "2026-11-27",
+      "summary": "The researchers developed a framework that uses programmatic experts to guide game agents, helping data scientists overcome the limitations of sparse rewards and inefficient imitation learning.",
+      "authors": "Zhuotong Zhou, Qian Zeng, Zijun Liu et al.",
+      "tags": [
+        "reinforcement learning",
+        "gaming",
+        "paper"
+      ]
+    },
+    {
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957v1",
+      "date": "2026-11-27",
+      "summary": "This benchmark evaluates how AI agents handle complex, multi-turn tool-use tasks, providing a realistic way to test agent reliability in real-world, interactive service environments.",
+      "authors": "Sohee Yang, Selcuk Gun, Nora Kassner et al.",
+      "tags": [
+        "agents",
+        "benchmarking",
+        "paper"
+      ]
+    },
+    {
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "https://arxiv.org/abs/2611.37941v1",
+      "date": "2026-11-27",
+      "summary": "COMPASS combines high-level reasoning from vision-language models with low-level motor control, offering a way to build robots that can both understand vague instructions and perform precise physical tasks.",
+      "authors": "Xiaoshen Han, Jiahang Cao, Xinghang Li et al.",
+      "tags": [
+        "robotics",
+        "vlm",
+        "paper"
+      ]
+    },
+    {
+      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+      "url": "https://arxiv.org/abs/2611.37938v1",
+      "date": "2026-11-27",
+      "summary": "By analyzing the intrinsic dimension of training metrics like loss or weight norms, this method helps practitioners gain deeper insights into the internal dynamics of neural network learning.",
+      "authors": "Nickolay Karlov, Alexey Kravatskiy",
+      "tags": [
+        "interpretability",
+        "deep learning",
+        "paper"
+      ]
+    },
     {
       "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
       "url": "https://arxiv.org/abs/2611.34825v1",
@@ -661,54 +709,6 @@
       "tags": [
         "reproducibility",
         "mlops",
-        "paper"
-      ]
-    },
-    {
-      "title": "SAUCE: Summary Analysis Using Conversation Entailment",
-      "url": "https://arxiv.org/abs/2611.06812v1",
-      "date": "2026-11-04",
-      "summary": "This framework evaluates conversational summaries by checking if the summary is logically supported by the source transcript, helping data scientists detect information loss from speech-to-text errors.",
-      "authors": "Man-Ling Sung, Hemanth Kandula, Jeff Ma et al.",
-      "tags": [
-        "llm",
-        "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "Task-Efficient Agent Evaluation Using Cached Traces",
-      "url": "https://arxiv.org/abs/2611.06803v1",
-      "date": "2026-11-04",
-      "summary": "The authors propose using LLM-generated summaries of execution traces to more accurately benchmark agent performance, allowing for better evaluation with fewer task executions.",
-      "authors": "Ben Johnson, Hayden Helm",
-      "tags": [
-        "agents",
-        "benchmarking",
-        "paper"
-      ]
-    },
-    {
-      "title": "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents",
-      "url": "https://arxiv.org/abs/2611.06914v1",
-      "date": "2026-11-04",
-      "summary": "This research investigates how providing richer context to social simulation agents can reduce behavioral inconsistency, helping practitioners build more stable and reliable LLM-based social models.",
-      "authors": "Mattia Greiche, Reihaneh Rabbany, Maximilian Puelma Touzel",
-      "tags": [
-        "llm",
-        "robustness",
-        "paper"
-      ]
-    },
-    {
-      "title": "On Turn-Level Best-of-N Sampling for Scaling LLM Agents",
-      "url": "https://arxiv.org/abs/2611.06868v1",
-      "date": "2026-11-04",
-      "summary": "The authors demonstrate that generating multiple candidate actions at each step and using a selector model to pick the best one improves LLM agent performance on complex tasks.",
-      "authors": "Jalaj Bhandari, Dhawal Gupta, Hongli Zhan et al.",
-      "tags": [
-        "llm",
-        "agents",
         "paper"
       ]
     }

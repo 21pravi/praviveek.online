@@ -5,8 +5,15 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 21:32:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:06:06 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — November 30, 2026</title>
+      <link>https://praviveek.online/#digest-2026-11-30</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the intersection of hardware market stagnation, infrastructure reliability, AI ethics, and corporate regulatory scrutiny. These early Cyber Monday gaming laptop deals offer the most GPU for the least money · If you want failover to work well, use it often · Why I can&#x27;t sell you a €1 email inbox · Anthropic has made a major breakthrough in theoretical cryptanalysis · Whatever you do with AI, don’t use it to secretly record your dates</description>
+    </item>
     <item>
       <title>The Week in AI — November 27, 2026</title>
       <link>https://praviveek.online/#roundup-2026-11-27</link>
@@ -20,6 +27,34 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers shifts in global hardware logistics, regulatory developments in neurotechnology and AI safety, and new infrastructure for orbital computing. NVIDIA reportedly halts AI chip shipments to Southeast Asia · Neuralink receives FDA approval for &#x27;pivotal&#x27; brain implant trial in ALS patients · Nvidia hits pause on chip shipments to Southeast Asia · Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can&#x27;t Send Email · SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center</description>
+    </item>
+    <item>
+      <title>Paper: ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision</title>
+      <link>https://arxiv.org/abs/2611.37849v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37849v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The researchers developed a framework that uses programmatic experts to guide game agents, helping data scientists overcome the limitations of sparse rewards and inefficient imitation learning.</description>
+    </item>
+    <item>
+      <title>Paper: MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</title>
+      <link>https://arxiv.org/abs/2611.37957v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37957v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>This benchmark evaluates how AI agents handle complex, multi-turn tool-use tasks, providing a realistic way to test agent reliability in real-world, interactive service environments.</description>
+    </item>
+    <item>
+      <title>Paper: COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</title>
+      <link>https://arxiv.org/abs/2611.37941v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37941v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>COMPASS combines high-level reasoning from vision-language models with low-level motor control, offering a way to build robots that can both understand vague instructions and perform precise physical tasks.</description>
+    </item>
+    <item>
+      <title>Paper: What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?</title>
+      <link>https://arxiv.org/abs/2611.37938v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.37938v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>By analyzing the intrinsic dimension of training metrics like loss or weight norms, this method helps practitioners gain deeper insights into the internal dynamics of neural network learning.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — November 26, 2026</title>
@@ -183,34 +218,6 @@
       <description>Today&#x27;s digest covers the evolving landscape of AI infrastructure, agentic workflows, and the technical challenges of scaling frontier model development. India’s Humyn Labs raises $47M to feed US robotics companies the data they need · Research acceleration: The jagged frontier · This smell startup says its AI nose is as good as a human’s · Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents · OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’</description>
     </item>
     <item>
-      <title>Paper: PlayCraft: Designing Engaging Games from Agent Play Experience</title>
-      <link>https://arxiv.org/abs/2611.26624v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.26624v1</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors created a framework that uses AI agents to play-test and iteratively refine game designs, helping developers automate the tuning process for better player engagement.</description>
-    </item>
-    <item>
-      <title>Paper: Bio-PM-Guided Synthetic IMU Generation</title>
-      <link>https://arxiv.org/abs/2611.26607v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.26607v1</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This study uses a pretrained biosignal encoder to generate synthetic sensor data, offering a cost-effective way to improve human activity recognition models without collecting new physical data.</description>
-    </item>
-    <item>
-      <title>Paper: Represented but misread: Post-training changes how language models read out what they represent</title>
-      <link>https://arxiv.org/abs/2611.26584v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.26584v1</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Researchers found that post-training makes language models worse at utilizing their internal knowledge for specific tasks, suggesting that fine-tuning alters how models interpret their own representations.</description>
-    </item>
-    <item>
-      <title>Paper: Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)</title>
-      <link>https://arxiv.org/abs/2611.26553v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.26553v1</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a framework to systematically replicate and investigate security failures in AI agents, providing a standardized way to diagnose the root causes of autonomous system errors.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — November 18, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-18</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-18</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the evolving integration of AI in corporate workflows, infrastructure challenges, and the growing friction between retail platforms and autonomous agents. ChatGPT’s expanding world of work · Anthropic is burning gas to feed the AI boom · How OpenAI turned its coding tools into dots, an always-on personal assistant · How Fanatics and OpenAI streamline the fan experience · How Ultrafast cut incident investigation from hours to minutes at OpenAI</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — October 26, 2026</title>
-      <link>https://praviveek.online/#digest-2026-10-26</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest examines the friction between AI integration, economic reality, and the evolving landscape of digital hardware and publishing. r/opensource just banned AI, non-English speakers, and more · AI delivers ‘zero financial payoff’ to most companies, Apollo economist says · Google’s AI search changes upended online publishing · The hottest AI wearables and gadgets you should know about · What features do you lose if you use Apple AirPods with a Samsung Galaxy phone?</description>
     </item>
   </channel>
 </rss>
