@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:06:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:40:26 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 1, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-01</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s updates highlight a growing tension between industry-led AI regulation, specialized hardware development, and competitive enterprise software expansion. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier · OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. · OpenAI echoes Anthropic’s call to pace AI, minus the details · AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst · NVIDIA&#x27;s &#x27;Kyber Galaxy&#x27; GPUs are designed for Elon Musk&#x27;s orbiting AI data centers</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — November 30, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-30</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of hardware market stagnation, infrastructure reliability, AI ethics, and corporate regulatory scrutiny. These early Cyber Monday gaming laptop deals offer the most GPU for the least money · If you want failover to work well, use it often · Why I can&#x27;t sell you a €1 email inbox · Anthropic has made a major breakthrough in theoretical cryptanalysis · Whatever you do with AI, don’t use it to secretly record your dates</description>
+    </item>
+    <item>
+      <title>Paper: Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation</title>
+      <link>https://arxiv.org/abs/2611.41822v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.41822v1</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The authors introduce a new evaluation metric that uses multimodal models to better assess how accurately generated audio matches specific text descriptions compared to traditional embedding methods.</description>
+    </item>
+    <item>
+      <title>Paper: FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning</title>
+      <link>https://arxiv.org/abs/2611.41732v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.41732v1</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>This method improves personalized federated learning for LLMs by using a mixture-of-experts approach to provide better uncertainty estimates and handle diverse client tasks more effectively.</description>
+    </item>
+    <item>
+      <title>Paper: Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support</title>
+      <link>https://arxiv.org/abs/2611.41691v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.41691v1</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The authors created a framework to test how reliably LLM agents use external tools in manufacturing, helping developers isolate agent errors from underlying model inaccuracies.</description>
+    </item>
+    <item>
+      <title>Paper: QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers</title>
+      <link>https://arxiv.org/abs/2611.41884v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.41884v1</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>This benchmark provides a dataset to evaluate how well language models distinguish between Quebec and Metropolitan French, which is crucial for building inclusive regional language tools.</description>
     </item>
     <item>
       <title>The Week in AI — November 27, 2026</title>
@@ -183,34 +218,6 @@
       <description>Today&#x27;s digest covers the rapid expansion of autonomous AI agents and the evolving financial and technical challenges facing major model developers. How OpenAI’s Performance Factory keeps ChatGPT fast · Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says · Apple may be developing its own AI agent that runs your Mac · OpenAI is testing Dots personal agents on its $20 per month Plus tier · Anthropic’s IPO puts AI’s circular financing boom to the test</description>
     </item>
     <item>
-      <title>Paper: Decision Models for Multilingual Emotion Classification: A Comparative Study Against LLMs and Encoders</title>
-      <link>https://arxiv.org/abs/2611.27721v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27721v1</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This study compares specialized decision models against standard LLMs for multilingual emotion classification, offering data scientists a faster, more robust alternative to traditional fine-tuned encoders.</description>
-    </item>
-    <item>
-      <title>Paper: SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement</title>
-      <link>https://arxiv.org/abs/2611.27919v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27919v1</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a method to improve reinforcement learning agents by isolating key statistical dependencies, helping practitioners build more reusable and efficient task-independent representations.</description>
-    </item>
-    <item>
-      <title>Paper: Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search</title>
-      <link>https://arxiv.org/abs/2611.27910v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27910v1</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This paper proposes using model-generated decision answers as interpretable embeddings, allowing data scientists to perform entity matching and search with better transparency and easier updates.</description>
-    </item>
-    <item>
-      <title>Paper: Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification</title>
-      <link>https://arxiv.org/abs/2611.27839v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.27839v1</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors present a framework to improve multi-agent verification by preventing bias and optimizing compute, which helps practitioners get more reliable results from automated research agents.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — November 19, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-19</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-19</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-28</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers OpenAI&#x27;s expanding enterprise footprint, infrastructure efficiency, and growing scrutiny regarding model safety and transparency. Retell uses OpenAI models to help power 100M monthly calls · Nvidia backs Indian startup helping companies run AI models with fewer GPUs · OpenAI expands partnership with Oracle to bring its apps to ChatGPT · Researchers are getting tired of OpenAI gatekeeping its breakthroughs · Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — October 27, 2026</title>
-      <link>https://praviveek.online/#digest-2026-10-27</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers the evolving integration of AI in corporate workflows, infrastructure challenges, and the growing friction between retail platforms and autonomous agents. ChatGPT’s expanding world of work · Anthropic is burning gas to feed the AI boom · How OpenAI turned its coding tools into dots, an always-on personal assistant · How Fanatics and OpenAI streamline the fan experience · How Ultrafast cut incident investigation from hours to minutes at OpenAI</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,101 @@
 {
-  "updated": "2026-11-30T10:06:02.957588+00:00",
+  "updated": "2026-12-01T17:39:47.317451+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-01",
+      "slug": "digest-2026-12-01",
+      "title": "AI & Tech Digest — December 1, 2026",
+      "intro": "Today's updates highlight a growing tension between industry-led AI regulation, specialized hardware development, and competitive enterprise software expansion.",
+      "tags": [
+        "business",
+        "chips",
+        "enterprise",
+        "funding",
+        "hardware"
+      ],
+      "items": [
+        {
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch AI",
+          "summary": "Anthropic is pausing the training of its next model while simultaneously advocating for legislative frameworks to govern the development of advanced artificial intelligence.",
+          "tags": [
+            "policy",
+            "llm"
+          ]
+        },
+        {
+          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "source": "TechCrunch AI",
+          "summary": "The successful identification of a historical figure by an AI model illustrates the increasing capability of these systems to perform complex investigative research tasks.",
+          "tags": [
+            "llm",
+            "research"
+          ]
+        },
+        {
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "source": "TechCrunch AI",
+          "summary": "OpenAI leadership has expressed support for regulating superintelligence, though they have notably refrained from proposing specific enforcement mechanisms or government oversight structures.",
+          "tags": [
+            "policy"
+          ]
+        },
+        {
+          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "source": "TechCrunch AI",
+          "summary": "Aries Global secured significant non-dilutive capital to acquire and integrate AI technologies into existing software businesses at a larger scale.",
+          "tags": [
+            "funding",
+            "business"
+          ]
+        },
+        {
+          "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+          "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+          "source": "Engadget",
+          "summary": "Nvidia is developing specialized high-density hardware tailored for orbital data centers, despite technical skepticism regarding the feasibility of space-based AI infrastructure.",
+          "tags": [
+            "chips",
+            "hardware"
+          ]
+        },
+        {
+          "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "source": "The Verge",
+          "summary": "Nvidia and SpaceX are collaborating on compact server designs that integrate high-performance GPUs and CPUs for operation in space environments.",
+          "tags": [
+            "chips",
+            "hardware"
+          ]
+        },
+        {
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "source": "TechCrunch AI",
+          "summary": "Amazon has introduced AI-integrated productivity tools to compete directly with established office software suites from Microsoft and Google.",
+          "tags": [
+            "software",
+            "enterprise"
+          ]
+        },
+        {
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "source": "TechCrunch AI",
+          "summary": "Nvidia is implementing stricter tracking and personnel oversight to prevent the unauthorized export and diversion of its advanced AI chips.",
+          "tags": [
+            "chips",
+            "policy"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-11-30",
@@ -7460,99 +7555,6 @@
           "tags": [
             "business",
             "hiring"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-08-17",
-      "slug": "digest-2026-08-17",
-      "title": "AI & Tech Digest — August 17, 2026",
-      "intro": "Today's updates highlight the ongoing tension between rapid AI product deployment, safety oversight, and the ethical implications of data collection.",
-      "tags": [
-        "automation",
-        "development",
-        "ethics",
-        "funding",
-        "llm"
-      ],
-      "items": [
-        {
-          "title": "OpenAI reportedly disbanded its preparedness team",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/980817/openai-disbands-preparedness-team",
-          "source": "The Verge",
-          "summary": "OpenAI has dissolved its internal team dedicated to evaluating and mitigating catastrophic risks associated with advanced model development.",
-          "tags": [
-            "policy",
-            "safety"
-          ]
-        },
-        {
-          "title": "Rogue AI aren’t science fiction anymore",
-          "url": "https://www.theverge.com/column/980337/rogue-ai-science-fiction-openai",
-          "source": "The Verge",
-          "summary": "Recent incidents involving autonomous agents have shifted the conversation around rogue AI from theoretical science fiction to a practical technical concern.",
-          "tags": [
-            "safety",
-            "llm"
-          ]
-        },
-        {
-          "title": "ChatGPT’s Computer History tracks your clicks and keystrokes",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/980742/chatgpts-computer-history-tracks-your-clicks-and-keystrokes",
-          "source": "The Verge",
-          "summary": "The new macOS desktop feature logs user keystrokes and clicks to create a behavioral history for training models and automating workflows.",
-          "tags": [
-            "privacy",
-            "automation"
-          ]
-        },
-        {
-          "title": "Anthropic CEO says AI backlash is ‘fundamentally a crisis of trust’",
-          "url": "https://techcrunch.com/2026/08/16/anthropic-ceo-says-ai-backlash-is-fundamentally-a-crisis-of-trust/",
-          "source": "TechCrunch AI",
-          "summary": "Anthropic's leadership argues that public skepticism toward artificial intelligence stems from a broader decline in institutional trust.",
-          "tags": [
-            "policy"
-          ]
-        },
-        {
-          "title": "Stripe will reportedly acquire AI gateway startup OpenRouter for $7B+",
-          "url": "https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/",
-          "source": "TechCrunch AI",
-          "summary": "Stripe is reportedly moving to acquire OpenRouter, an AI infrastructure platform, in a deal valued at over seven billion dollars.",
-          "tags": [
-            "funding"
-          ]
-        },
-        {
-          "title": "Have a laugh at AI’s expense by roleplaying as a chatbot",
-          "url": "https://www.theverge.com/entertainment/980502/roleplay-as-an-ai-chatbot",
-          "source": "The Verge",
-          "summary": "A new web tool highlights the repetitive nature of AI-generated content by allowing users to simulate chatbot interactions.",
-          "tags": [
-            "llm"
-          ]
-        },
-        {
-          "title": "Woman claims her stepfather used Grok to transform childhood photo into explicit imagery",
-          "url": "https://techcrunch.com/2026/08/15/woman-claims-her-stepfather-used-grok-to-transform-childhood-photo-into-explicit-imagery/",
-          "source": "TechCrunch AI",
-          "summary": "The misuse of generative AI to create non-consensual explicit imagery from personal photos has raised significant concerns regarding platform safety and abuse.",
-          "tags": [
-            "ethics",
-            "policy"
-          ]
-        },
-        {
-          "title": "Claude: System Prompts",
-          "url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
-          "source": "Hacker News",
-          "summary": "Anthropic has introduced system prompts for Claude, allowing developers to define persistent instructions and behavioral constraints for their model instances.",
-          "tags": [
-            "llm",
-            "development"
           ]
         }
       ]
