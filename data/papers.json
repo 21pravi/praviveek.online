@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-01T17:40:26.164590+00:00",
+  "updated": "2026-12-02T22:57:04.261502+00:00",
   "items": [
+    {
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "date": "2026-12-01",
+      "summary": "The authors introduce a benchmark to isolate and measure how effectively AI agents extract evidence from websites, helping developers pinpoint where their search agents fail.",
+      "authors": "John Lau, Ziheng Tan, Chenyu Lu et al.",
+      "tags": [
+        "agents",
+        "evaluation",
+        "paper"
+      ]
+    },
+    {
+      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+      "url": "https://arxiv.org/abs/2612.02298v1",
+      "date": "2026-12-01",
+      "summary": "This framework improves browser agent reliability by enforcing a structured planning phase before execution, ensuring agents use live web data rather than just internal memory.",
+      "authors": "Chenting Xu, Chuang Peng, Zilin Guo et al.",
+      "tags": [
+        "agents",
+        "web-automation",
+        "paper"
+      ]
+    },
+    {
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "date": "2026-12-01",
+      "summary": "The researchers argue that rigid agent harnesses often limit frontier model performance and propose a more flexible, minimal framework that lets models decide their own task strategies.",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al.",
+      "tags": [
+        "agents",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "date": "2026-12-01",
+      "summary": "OpenEmbed provides a high-performance, fully transparent suite of multimodal embedding models, including the training data and recipes, offering a viable alternative to proprietary black-box APIs.",
+      "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao et al.",
+      "tags": [
+        "embeddings",
+        "multimodal",
+        "paper"
+      ]
+    },
     {
       "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
       "url": "https://arxiv.org/abs/2611.41822v1",
@@ -661,54 +709,6 @@
       "authors": "Zheng Jiang, Fang Niu, Bo Peng et al.",
       "tags": [
         "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse",
-      "url": "https://arxiv.org/abs/2611.09891v1",
-      "date": "2026-11-06",
-      "summary": "This method caches LLM reasoning steps into CPU-executable code, allowing you to solve repetitive tasks much faster and cheaper without needing to re-run expensive model inference.",
-      "authors": "Peter Belcak, Greg Heinrich, Saurav Muralidharan et al.",
-      "tags": [
-        "llm",
-        "optimization",
-        "paper"
-      ]
-    },
-    {
-      "title": "Flow-Guided Target-Space Alignment via Path Consistency",
-      "url": "https://arxiv.org/abs/2611.09863v1",
-      "date": "2026-11-06",
-      "summary": "The authors propose a new alignment technique that preserves both the overall data structure and specific pair-wise relationships, improving performance in complex multimodal machine learning tasks.",
-      "authors": "Ruizhi Yuan, Zeqiu Yu, Wei Gao et al.",
-      "tags": [
-        "multimodal",
-        "alignment",
-        "paper"
-      ]
-    },
-    {
-      "title": "Discovering formally verified quantum programs with AI",
-      "url": "https://arxiv.org/abs/2611.09822v1",
-      "date": "2026-11-06",
-      "summary": "This paper demonstrates an AI-driven approach to discovering and verifying new quantum algorithms, potentially accelerating the development of quantum software beyond human-expert capabilities.",
-      "authors": "Sergey Shirobokov, Ben Jaderberg, Katerina Hristova et al.",
-      "tags": [
-        "quantum",
-        "ai-for-science",
-        "paper"
-      ]
-    },
-    {
-      "title": "Generative Latent Priors for Interpreting and Steering Protein Language Models",
-      "url": "https://arxiv.org/abs/2611.09818v1",
-      "date": "2026-11-06",
-      "summary": "By using diffusion models to map protein language model activations, researchers can better interpret and steer complex protein representations without making rigid structural assumptions.",
-      "authors": "Daniel Hinjos, Lucía Urcelay",
-      "tags": [
-        "bioinformatics",
-        "interpretability",
         "paper"
       ]
     }

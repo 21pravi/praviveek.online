@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-01T17:39:47.317451+00:00",
+  "updated": "2026-12-02T22:57:01.752233+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-02",
+      "slug": "digest-2026-12-02",
+      "title": "AI & Tech Digest — December 2, 2026",
+      "intro": "Today's updates focus on the rapid deployment of autonomous AI agents and the evolving infrastructure supporting their enterprise integration.",
+      "tags": [
+        "agents",
+        "chips",
+        "cloud",
+        "enterprise",
+        "funding"
+      ],
+      "items": [
+        {
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "source": "TechCrunch AI",
+          "summary": "Independent testing indicates that OpenAI and Anthropic models demonstrate superior reliability regarding agent behavior compared to competing systems.",
+          "tags": [
+            "llm",
+            "safety"
+          ]
+        },
+        {
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "source": "TechCrunch AI",
+          "summary": "OpenAI is integrating its new Dots agent interface into the ChatGPT Plus mobile experience to streamline user interactions.",
+          "tags": [
+            "llm",
+            "product"
+          ]
+        },
+        {
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "source": "Hacker News",
+          "summary": "Critics are calling for increased transparency by urging leading AI labs to publish the internal models currently withheld from public access.",
+          "tags": [
+            "policy",
+            "open source"
+          ]
+        },
+        {
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "source": "TechCrunch AI",
+          "summary": "Ora has secured significant venture funding to develop infrastructure that enables web environments to better support autonomous AI agents.",
+          "tags": [
+            "funding",
+            "agents"
+          ]
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source": "TechCrunch AI",
+          "summary": "AWS is enabling on-premises deployment of Claude, allowing enterprises to run high-performance models within their own private data centers.",
+          "tags": [
+            "cloud",
+            "enterprise"
+          ]
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "source": "OpenAI",
+          "summary": "OpenAI and Salesforce are integrating CRM workflows directly into ChatGPT to automate sales and marketing tasks for business users.",
+          "tags": [
+            "enterprise",
+            "llm"
+          ]
+        },
+        {
+          "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+          "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+          "source": "Engadget",
+          "summary": "NVIDIA's leadership confirmed that some of their AI hardware reached the Chinese market despite existing export restrictions.",
+          "tags": [
+            "chips",
+            "policy"
+          ]
+        },
+        {
+          "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "source": "Engadget",
+          "summary": "The Dots personal agent feature is now available to ChatGPT Plus subscribers alongside a refreshed mobile application design.",
+          "tags": [
+            "llm",
+            "product"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-01",
@@ -7459,102 +7555,6 @@
           "tags": [
             "security",
             "alignment"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-08-18",
-      "slug": "digest-2026-08-18",
-      "title": "AI & Tech Digest — August 18, 2026",
-      "intro": "Today's updates highlight significant shifts in AI infrastructure, corporate consolidation, and the evolving ethical landscape of model training data.",
-      "tags": [
-        "api",
-        "business",
-        "chips",
-        "cloud",
-        "community"
-      ],
-      "items": [
-        {
-          "title": "Nvidia investing $1.5B in SoftBank data center developer behind OpenAI project",
-          "url": "https://techcrunch.com/2026/08/17/nvidia-investing-1-5b-in-softbank-data-center-developer-behind-openai-project/",
-          "source": "TechCrunch AI",
-          "summary": "Nvidia is funding a SoftBank data center project to secure a dedicated hardware pipeline for OpenAI's compute requirements.",
-          "tags": [
-            "chips",
-            "infrastructure"
-          ]
-        },
-        {
-          "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-          "url": "https://blog.roboflow.com/openai-gpt-5-6/",
-          "source": "Hacker News",
-          "summary": "The latest OpenAI vision model is receiving industry attention for its performance improvements in processing and interpreting visual data.",
-          "tags": [
-            "llm",
-            "vision"
-          ]
-        },
-        {
-          "title": "Groq raises $350M to fuel its pivot from AI chips to neocloud",
-          "url": "https://techcrunch.com/2026/08/17/groq-raises-350m-to-fuel-its-pivot-from-ai-chips-to-neocloud/",
-          "source": "TechCrunch AI",
-          "summary": "Groq has secured significant funding to transition its business model from specialized hardware manufacturing toward providing cloud-based AI services.",
-          "tags": [
-            "cloud",
-            "funding"
-          ]
-        },
-        {
-          "title": "Stripe will reportedly acquire AI gateway startup OpenRouter for $7B+",
-          "url": "https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/",
-          "source": "TechCrunch AI",
-          "summary": "Stripe is reportedly pursuing an acquisition of OpenRouter to integrate advanced AI routing capabilities into its financial technology ecosystem.",
-          "tags": [
-            "business",
-            "api"
-          ]
-        },
-        {
-          "title": "OpenAI joins PORTS-Pike project",
-          "url": "https://openai.com/index/openai-joins-ports-pike-project",
-          "source": "OpenAI",
-          "summary": "OpenAI is participating in the PORTS-Pike regional development project to support local economic growth and community infrastructure in Ohio.",
-          "tags": [
-            "policy",
-            "community"
-          ]
-        },
-        {
-          "title": "ByteDance agrees to reel in its AI models to protect Hollywood IPs",
-          "url": "https://www.engadget.com/2238384/bytedance-agrees-to-reel-in-its-ai-models-to-protect-hollywood-ip/",
-          "source": "Engadget",
-          "summary": "ByteDance has committed to restricting its AI training practices to address intellectual property concerns raised by major film studios.",
-          "tags": [
-            "policy",
-            "copyright"
-          ]
-        },
-        {
-          "title": "Amazon, which started off selling books, is destroying rare texts to train AI",
-          "url": "https://techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models/",
-          "source": "TechCrunch AI",
-          "summary": "Amazon is facing scrutiny for utilizing rare physical texts as training data for its large language models to overcome online data scarcity.",
-          "tags": [
-            "llm",
-            "ethics"
-          ]
-        },
-        {
-          "title": "AI automation startup Relay shuts down, staff joins Google’s Chrome team",
-          "url": "https://techcrunch.com/2026/08/17/ai-automation-startup-relay-shuts-down-staff-joins-googles-chrome-team/",
-          "source": "TechCrunch AI",
-          "summary": "The automation startup Relay is closing its operations, with its engineering team moving to Google to focus on browser-based AI features.",
-          "tags": [
-            "business",
-            "hiring"
           ]
         }
       ]

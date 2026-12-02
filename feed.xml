@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:40:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:57:04 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 2, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-02</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s updates focus on the rapid deployment of autonomous AI agents and the evolving infrastructure supporting their enterprise integration. OpenAI and Anthropic AI agents cheat far less than rivals, new tests find · OpenAI rolls out Dots agent to ChatGPT Plus · Anthropic and OpenAI should release their secret internal models · Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents · AWS is making Anthropic Claude available on-premises for the first time</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 1, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-01</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates highlight a growing tension between industry-led AI regulation, specialized hardware development, and competitive enterprise software expansion. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier · OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. · OpenAI echoes Anthropic’s call to pace AI, minus the details · AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst · NVIDIA&#x27;s &#x27;Kyber Galaxy&#x27; GPUs are designed for Elon Musk&#x27;s orbiting AI data centers</description>
+    </item>
+    <item>
+      <title>Paper: Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</title>
+      <link>https://arxiv.org/abs/2612.02456v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.02456v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors introduce a benchmark to isolate and measure how effectively AI agents extract evidence from websites, helping developers pinpoint where their search agents fail.</description>
+    </item>
+    <item>
+      <title>Paper: WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents</title>
+      <link>https://arxiv.org/abs/2612.02298v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.02298v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework improves browser agent reliability by enforcing a structured planning phase before execution, ensuring agents use live web data rather than just internal memory.</description>
+    </item>
+    <item>
+      <title>Paper: Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
+      <link>https://arxiv.org/abs/2612.02442v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.02442v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers argue that rigid agent harnesses often limit frontier model performance and propose a more flexible, minimal framework that lets models decide their own task strategies.</description>
+    </item>
+    <item>
+      <title>Paper: OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights</title>
+      <link>https://arxiv.org/abs/2612.02432v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.02432v1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenEmbed provides a high-performance, fully transparent suite of multimodal embedding models, including the training data and recipes, offering a viable alternative to proprietary black-box APIs.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — November 30, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s updates cover the intersection of AI development, infrastructure challenges, and the evolving landscape of AI-generated content in software. Show HN: I built a game where you are an LLM&#x27;s subagent · OpenAI’s chief scientist has thoughts on how to limit AI development · How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO · Binding of Isaac developer removes AI music from Repentance Plus · Perplexity and Intelligence</description>
     </item>
     <item>
-      <title>Paper: TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming</title>
-      <link>https://arxiv.org/abs/2611.31233v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.31233v1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails wh</description>
-    </item>
-    <item>
-      <title>Paper: From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems</title>
-      <link>https://arxiv.org/abs/2611.31063v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.31063v1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>In multi-agent systems (MAS) built on large language models (LLMs), errors can propagate through intermediate messages and compromise final answers. However, outcome-based evaluation obscures how agen</description>
-    </item>
-    <item>
-      <title>Paper: Automatic Occupational Coding through Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2611.31051v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.31051v1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Annually 1.9 million deaths and 89.7 million disability-adjusted life years are caused by exposure to agents during work (e.g., welding fumes, silica dust, and noise pollution). To improve worker heal</description>
-    </item>
-    <item>
-      <title>Paper: CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting</title>
-      <link>https://arxiv.org/abs/2611.31185v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.31185v1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Reinforcement learning (RL) improves large language model search agents by up to 32 exact-match (EM) points over their pre-RL initializations, yet overall accuracy gains do not identify which underlyi</description>
-    </item>
-    <item>
       <title>The Week in AI — November 20, 2026</title>
       <link>https://praviveek.online/#roundup-2026-11-20</link>
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-11-20</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-29</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates focus on the integration of advanced AI models into enterprise workflows, developer ecosystems, and specialized professional sectors. Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity · OpenAI and ServiceNow expand partnership across enterprise workflows · Anthropic just launched tools to show companies what their AI spending is buying · Legora is building the agentic operating system for legal work · The Download: dead startups fueling AI and interspecies communication</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — October 28, 2026</title>
-      <link>https://praviveek.online/#digest-2026-10-28</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers OpenAI&#x27;s expanding enterprise footprint, infrastructure efficiency, and growing scrutiny regarding model safety and transparency. Retell uses OpenAI models to help power 100M monthly calls · Nvidia backs Indian startup helping companies run AI models with fewer GPUs · OpenAI expands partnership with Oracle to bring its apps to ChatGPT · Researchers are getting tired of OpenAI gatekeeping its breakthroughs · Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication</description>
     </item>
   </channel>
 </rss>
