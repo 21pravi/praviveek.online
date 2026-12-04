@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-02T22:57:04.261502+00:00",
+  "updated": "2026-12-04T02:12:01.661718+00:00",
   "items": [
+    {
+      "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
+      "url": "https://arxiv.org/abs/2612.04768v1",
+      "date": "2026-12-03",
+      "summary": "This framework improves tool retrieval for AI agents by using query-shot augmentation and graph structures to better match user intent with available tool documentation.",
+      "authors": "Zhoucai Tang, Xiangpeng Li, Yuan Su et al.",
+      "tags": [
+        "llm",
+        "retrieval",
+        "paper"
+      ]
+    },
+    {
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "url": "https://arxiv.org/abs/2612.04820v1",
+      "date": "2026-12-03",
+      "summary": "This multi-agent system analyzes wearable data and dietary habits to provide personalized health recommendations by identifying specific windows of opportunity in a user's daily routine.",
+      "authors": "Xiaotong Yu, Joshua Y. Kim, HaeJin Lee et al.",
+      "tags": [
+        "multi-agent",
+        "health",
+        "paper"
+      ]
+    },
+    {
+      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+      "url": "https://arxiv.org/abs/2612.04785v1",
+      "date": "2026-12-03",
+      "summary": "This method uses LLMs to generate synthetic training data for cross-domain recommendations, allowing systems to predict user preferences even when there is no overlapping user data.",
+      "authors": "Hyeongjun Yun, Taesan Kim, Dongjoon Hong et al.",
+      "tags": [
+        "recommendation",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "url": "https://arxiv.org/abs/2612.04775v1",
+      "date": "2026-12-03",
+      "summary": "This system improves the realism of AI-simulated patients in psychiatric interviews by grounding their responses in a cognitive behavioral therapy model to maintain psychological consistency.",
+      "authors": "Akshaj Sachdeva, Jeffrey LeDue, Federico Bolanos et al.",
+      "tags": [
+        "simulation",
+        "psychology",
+        "paper"
+      ]
+    },
     {
       "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
       "url": "https://arxiv.org/abs/2612.02456v1",
@@ -665,50 +713,6 @@
       "tags": [
         "tabular-data",
         "machine-learning",
-        "paper"
-      ]
-    },
-    {
-      "title": "Large Language Models as a Universal Searcher for Open-World Automated Machine Learning",
-      "url": "https://arxiv.org/abs/2611.12791v1",
-      "date": "2026-11-09",
-      "summary": "Developing effective machine learning models requires complex manual tuning, while current Automated Machine Learning (AutoML) frameworks remain domain-specific and isolate model architecture, trainin",
-      "authors": "Yuxuan Hu, Jihao Liu, Weikang Shi et al.",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "Beyond Sunny Skies: Using Large Language Models to Predict Urban Traffic in Adverse Weather",
-      "url": "https://arxiv.org/abs/2611.12635v1",
-      "date": "2026-11-09",
-      "summary": "Urban traffic flow prediction is a cornerstone of intelligent transportation systems, yet accurate forecasting under adverse weather conditions remains a significant challenge. Existing data-driven mo",
-      "authors": "Zhu Xiao, Kuan Feng, Tong Li et al.",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
-      "url": "https://arxiv.org/abs/2611.12872v1",
-      "date": "2026-11-09",
-      "summary": "As multimodal agents accumulate increasingly long interaction histories, effectively retrieving and utilizing past information becomes critical for long-term interaction. Existing memory systems typic",
-      "authors": "Haozhen Zhang, Bohan Liu, Jianzhu Bao et al.",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2611.12856v1",
-      "date": "2026-11-09",
-      "summary": "Large language model agents are increasingly deployed as multi-agent systems rather than as a standalone model operating within a single context. Recent agent harnesses allow the model to instantiate ",
-      "authors": "Zheng Jiang, Fang Niu, Bo Peng et al.",
-      "tags": [
-        "arxiv",
         "paper"
       ]
     }

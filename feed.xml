@@ -5,8 +5,43 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:57:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:12:01 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 4, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-04</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s updates focus on the intersection of geopolitical chip regulation, corporate environmental accountability, and emerging security-focused AI integrations. Huang explains why Nvidia banned Megaspeed in June 2025 · Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling · OpenAI slapped with a human rights complaint over its climate pollution · OpenAI reverses Cursor cutoff after new deal with SpaceX · Intuit and OpenAI build NightFalcon to secure complex workflows</description>
+    </item>
+    <item>
+      <title>Paper: QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval</title>
+      <link>https://arxiv.org/abs/2612.04768v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04768v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework improves tool retrieval for AI agents by using query-shot augmentation and graph structures to better match user intent with available tool documentation.</description>
+    </item>
+    <item>
+      <title>Paper: MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data</title>
+      <link>https://arxiv.org/abs/2612.04820v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04820v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This multi-agent system analyzes wearable data and dietary habits to provide personalized health recommendations by identifying specific windows of opportunity in a user&#x27;s daily routine.</description>
+    </item>
+    <item>
+      <title>Paper: CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users</title>
+      <link>https://arxiv.org/abs/2612.04785v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04785v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This method uses LLMs to generate synthetic training data for cross-domain recommendations, allowing systems to predict user preferences even when there is no overlapping user data.</description>
+    </item>
+    <item>
+      <title>Paper: PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation</title>
+      <link>https://arxiv.org/abs/2612.04775v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.04775v1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This system improves the realism of AI-simulated patients in psychiatric interviews by grounding their responses in a cognitive behavioral therapy model to maintain psychological consistency.</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 2, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-02</link>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s developments highlight the intersection of AI automation, enterprise data privacy, and the growing infrastructural demands of large-scale computing. Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes · Anthropic softens its data retention policy for Mythos and Fable model use · Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips · Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses · Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</description>
     </item>
     <item>
-      <title>Paper: Leto: Utility-Centric Agent Memory</title>
-      <link>https://arxiv.org/abs/2611.33005v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.33005v1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This paper introduces a memory system for LLM agents that prioritizes information based on its actual utility for future responses rather than just recording past conversation history.</description>
-    </item>
-    <item>
-      <title>Paper: LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving</title>
-      <link>https://arxiv.org/abs/2611.32954v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.32954v1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>LoomKV enables lossless compression of KV caches for LLM serving, allowing for more efficient memory usage across GPUs and SSDs without sacrificing model output quality.</description>
-    </item>
-    <item>
-      <title>Paper: CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies</title>
-      <link>https://arxiv.org/abs/2611.33148v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.33148v1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors demonstrate that long-horizon agents can be effectively trained using only teacher actions, bypassing the need for proprietary chain-of-thought data from closed models.</description>
-    </item>
-    <item>
-      <title>Paper: Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges</title>
-      <link>https://arxiv.org/abs/2611.33065v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.33065v1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The researchers developed a framework to identify and mitigate human-aligned biases in LLM-based evaluators, improving the reliability of automated model assessment pipelines.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — November 23, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-23</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-23</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest examines the rapid evolution of AI agents, the challenges of monitoring their behavior, and new industrial applications for world models. Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for construction · Google&#x27;s Gemini 4 Carbon promises &#x27;significant leap&#x27; in AI coding and cybersecurity · How we detect frontier model misalignment · We urgently need to monitor AI agents’ actions in real time · US investigated Chinese spy plot aimed at Nvidia CEO</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — October 29, 2026</title>
-      <link>https://praviveek.online/#digest-2026-10-29</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s updates focus on the integration of advanced AI models into enterprise workflows, developer ecosystems, and specialized professional sectors. Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity · OpenAI and ServiceNow expand partnership across enterprise workflows · Anthropic just launched tools to show companies what their AI spending is buying · Legora is building the agentic operating system for legal work · The Download: dead startups fueling AI and interspecies communication</description>
     </item>
   </channel>
 </rss>
