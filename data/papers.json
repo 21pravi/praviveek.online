@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-04T02:12:01.661718+00:00",
+  "updated": "2026-12-07T10:05:46.563906+00:00",
   "items": [
+    {
+      "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+      "url": "https://arxiv.org/abs/2612.07877v1",
+      "date": "2026-12-04",
+      "summary": "EIDORA is a desktop tool for visually exploring and analyzing vector embeddings, helping data scientists identify patterns and relationships within large datasets through interactive projections.",
+      "authors": "Tillmann Ohm",
+      "tags": [
+        "visualization",
+        "embeddings",
+        "paper"
+      ]
+    },
+    {
+      "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+      "url": "https://arxiv.org/abs/2612.07866v1",
+      "date": "2026-12-04",
+      "summary": "This open-source tool provides a privacy-focused, offline way to infer gender from names, offering better transparency and documented error rates than commercial alternatives.",
+      "authors": "Guglielmo Pescatore, Greta Iapalucci",
+      "tags": [
+        "nlp",
+        "ethics",
+        "paper"
+      ]
+    },
+    {
+      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+      "url": "https://arxiv.org/abs/2612.07865v1",
+      "date": "2026-12-04",
+      "summary": "The authors propose a hybrid approach that combines high-performance black-box models with interpretable components to maintain accuracy while ensuring accountability in high-stakes decision-making.",
+      "authors": "Albert Dorador, Christophe Pérignon, Flore Sentenac",
+      "tags": [
+        "interpretability",
+        "ai-safety",
+        "paper"
+      ]
+    },
+    {
+      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+      "url": "https://arxiv.org/abs/2612.07863v1",
+      "date": "2026-12-04",
+      "summary": "This framework uses a two-stage prompting process to improve the reliability of LLMs when performing subjective emotion annotation tasks within specialized financial documents.",
+      "authors": "Jamshed Kaikaus, Robert J. Brunner",
+      "tags": [
+        "llm",
+        "sentiment-analysis",
+        "paper"
+      ]
+    },
     {
       "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
       "url": "https://arxiv.org/abs/2612.04768v1",
@@ -665,54 +713,6 @@
       "tags": [
         "llm",
         "optimization",
-        "paper"
-      ]
-    },
-    {
-      "title": "The Unused Input: The Initial State as a Conditioning Interface for Recurrent TSFMs",
-      "url": "https://arxiv.org/abs/2611.14357v1",
-      "date": "2026-11-10",
-      "summary": "Researchers demonstrate that utilizing the initial state in recurrent time series foundation models significantly improves forecasting performance without increasing the computational cost of long-context inference.",
-      "authors": "Bernhard Voggenberger, Christian Ganhör, Levente Zólyomi et al.",
-      "tags": [
-        "time-series",
-        "forecasting",
-        "paper"
-      ]
-    },
-    {
-      "title": "ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows",
-      "url": "https://arxiv.org/abs/2611.14492v1",
-      "date": "2026-11-10",
-      "summary": "ReTrace converts expensive LLM-based agent workflows into efficient, code-based processes, reducing latency and costs for repetitive business automation tasks.",
-      "authors": "Kaiyuan Hou, Yang Ping Kuo, Indranil Bhattacharya et al.",
-      "tags": [
-        "llm",
-        "automation",
-        "paper"
-      ]
-    },
-    {
-      "title": "TimeSeek: Multi-Task and Multi-Domain Pretraining for Generalized Time Series Analytics",
-      "url": "https://arxiv.org/abs/2611.14491v1",
-      "date": "2026-11-10",
-      "summary": "TimeSeek introduces a multi-task, multi-domain pretraining approach to improve the adaptability and generalization of time series foundation models across diverse analytical tasks.",
-      "authors": "Peng Chen, Yihang Wang, Zhongwen Rao et al.",
-      "tags": [
-        "time-series",
-        "foundation-models",
-        "paper"
-      ]
-    },
-    {
-      "title": "Accurate predictions of properties of energetic materials with tabular foundation models",
-      "url": "https://arxiv.org/abs/2611.14462v1",
-      "date": "2026-11-10",
-      "summary": "The TabPFN foundation model achieves superior predictive accuracy for material properties compared to traditional machine learning methods like XGBoost, even without manual hyperparameter tuning.",
-      "authors": "Vagn Krister Nes Glomsrud, Mathias Bynke, Lars Henry Berge Olsen et al.",
-      "tags": [
-        "tabular-data",
-        "machine-learning",
         "paper"
       ]
     }

@@ -5,8 +5,15 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:05:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:05:46 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 7, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-07</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers shifts in AI infrastructure, platform policies, and the evolving challenges of deploying reliable machine learning tools. Making open-source models reliable research assistants for mathematicians · Apple could build an App Store for AI agents · Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation · Claude now burns your own tokens preparing bug reports for Anthropic · YouTube is demonetizing AI music</description>
+    </item>
     <item>
       <title>The Week in AI — December 4, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-04</link>
@@ -20,6 +27,34 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates focus on the intersection of geopolitical chip regulation, corporate environmental accountability, and emerging security-focused AI integrations. Huang explains why Nvidia banned Megaspeed in June 2025 · Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling · OpenAI slapped with a human rights complaint over its climate pollution · OpenAI reverses Cursor cutoff after new deal with SpaceX · Intuit and OpenAI build NightFalcon to secure complex workflows</description>
+    </item>
+    <item>
+      <title>Paper: EIDORA: The Embedding Space Explorer for Collection Data</title>
+      <link>https://arxiv.org/abs/2612.07877v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07877v1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>EIDORA is a desktop tool for visually exploring and analyzing vector embeddings, helping data scientists identify patterns and relationships within large datasets through interactive projections.</description>
+    </item>
+    <item>
+      <title>Paper: gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries</title>
+      <link>https://arxiv.org/abs/2612.07866v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07866v1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This open-source tool provides a privacy-focused, offline way to infer gender from names, offering better transparency and documented error rates than commercial alternatives.</description>
+    </item>
+    <item>
+      <title>Paper: Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions</title>
+      <link>https://arxiv.org/abs/2612.07865v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07865v1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors propose a hybrid approach that combines high-performance black-box models with interpretable components to maintain accuracy while ensuring accountability in high-stakes decision-making.</description>
+    </item>
+    <item>
+      <title>Paper: LLMs for Reliable and Robust Emotion Annotations in Financial Corpora</title>
+      <link>https://arxiv.org/abs/2612.07863v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07863v1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework uses a two-stage prompting process to improve the reliability of LLMs when performing subjective emotion annotation tasks within specialized financial documents.</description>
     </item>
     <item>
       <title>Paper: QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval</title>
@@ -183,34 +218,6 @@
       <description>Today&#x27;s developments highlight the intersection of AI infrastructure challenges, security concerns, and the evolving practical capabilities of large-scale models. Anthropic shares fall below IPO price, a worrying sign for AI startups · Even the best AI agents struggle with everyday life · Why a Crusoe investor is betting on solar and batteries to power future AI data centers · Maple raises $5.3M to build AI products that protect your data, even from itself · Amazon says hackers&#x27; AI agents found and exploited 0-day with little human input</description>
     </item>
     <item>
-      <title>Paper: Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection</title>
-      <link>https://arxiv.org/abs/2611.34825v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34825v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This framework helps data scientists determine if using an LLM router is actually beneficial by auditing whether their model portfolio offers enough performance diversity to justify the complexity.</description>
-    </item>
-    <item>
-      <title>Paper: Diverse Alternative Reasoning Traces for Hard Math Problems</title>
-      <link>https://arxiv.org/abs/2611.34928v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34928v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This method improves mathematical reasoning in LLMs by mining and diversifying reasoning steps from failed attempts, helping models find correct paths for complex problems.</description>
-    </item>
-    <item>
-      <title>Paper: $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents</title>
-      <link>https://arxiv.org/abs/2611.34920v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34920v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This benchmark provides a standardized way to evaluate voice agents handling complex, multi-user interactions in shared environments, which is essential for building robust conversational AI.</description>
-    </item>
-    <item>
-      <title>Paper: Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits</title>
-      <link>https://arxiv.org/abs/2611.34887v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.34887v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a hybrid decision tree method that improves predictive accuracy while maintaining interpretability by using selective case-based splits instead of traditional feature-only thresholds.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — November 24, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-24</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-24</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest highlights the growing tension between AI infrastructure expansion, environmental accountability, and the practical application of generative tools. OpenAI might rebrand its data centers as ‘AI compute campuses’ · Judge says xAI must face NAACP lawsuit on data center pollution · Anthropic updates Claude to stop it from recreating existing video games · HomePod Mini 2 first look: Three things I love and one disappointment · Show HN: HackerBooks – HackerTube, but for books mentioned on HN</description>
-    </item>
-    <item>
-      <title>The Week in AI — October 30, 2026</title>
-      <link>https://praviveek.online/#roundup-2026-10-30</link>
-      <guid isPermaLink="false">https://praviveek.online/#roundup-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>This week, the AI industry pivoted from mere model experimentation to the messy, high-stakes reality of deploying autonomous agents into critical enterprise and personal workflows. The Rise of Agentic Governance · Infrastructure Realities vs. Hype · The Specialization Paradox</description>
     </item>
   </channel>
 </rss>
