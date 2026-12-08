@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-07T10:05:46.563906+00:00",
+  "updated": "2026-12-08T12:00:25.831028+00:00",
   "items": [
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "date": "2026-12-07",
+      "summary": "The researchers built an LLM-based agent that uses a knowledge graph to ensure surgical coding is accurate, evidence-backed, and compliant with complex, evolving billing regulations.",
+      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+      "tags": [
+        "llm",
+        "healthcare",
+        "paper"
+      ]
+    },
+    {
+      "title": "LLM agents refine a single-site water model",
+      "url": "https://arxiv.org/abs/2612.11592v1",
+      "date": "2026-12-07",
+      "summary": "This study demonstrates that LLM agents can autonomously improve scientific models by iteratively proposing, testing, and refining mathematical parameters based on simulation feedback.",
+      "authors": "Alexander Zhao, Achuth Chandrasekhar, Dariush M. Heiranian et al.",
+      "tags": [
+        "llm",
+        "scientific-ml",
+        "paper"
+      ]
+    },
+    {
+      "title": "Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance",
+      "url": "https://arxiv.org/abs/2612.11576v1",
+      "date": "2026-12-07",
+      "summary": "The authors show that pharmacovigilance models are often biased by post-confirmation data, proposing a pre-confirmation evaluation method to improve the accuracy of drug safety signal detection.",
+      "authors": "Mehdi Sadeqi",
+      "tags": [
+        "healthcare",
+        "evaluation",
+        "paper"
+      ]
+    },
+    {
+      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+      "url": "https://arxiv.org/abs/2612.11651v1",
+      "date": "2026-12-07",
+      "summary": "This work details how to efficiently adapt a compact language model for a low-resource language using vocabulary expansion and targeted fine-tuning techniques.",
+      "authors": "Mubashir Ali Jamali, Danish Mahdi",
+      "tags": [
+        "llm",
+        "nlp",
+        "paper"
+      ]
+    },
     {
       "title": "EIDORA: The Embedding Space Explorer for Collection Data",
       "url": "https://arxiv.org/abs/2612.07877v1",
@@ -665,54 +713,6 @@
       "tags": [
         "computer vision",
         "real-time",
-        "paper"
-      ]
-    },
-    {
-      "title": "MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI",
-      "url": "https://arxiv.org/abs/2611.17199v1",
-      "date": "2026-11-12",
-      "summary": "The authors introduce a new neighborhood-based similarity metric to improve graph-based unsupervised learning for hyperspectral imagery, helping data scientists better classify land use without needing manual labels.",
-      "authors": "Soumi Sarkar, Subhadip Boral, Sarbani Palit et al.",
-      "tags": [
-        "computer vision",
-        "graph neural networks",
-        "paper"
-      ]
-    },
-    {
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "url": "https://arxiv.org/abs/2611.17323v1",
-      "date": "2026-11-12",
-      "summary": "This paper presents a framework for using autonomous agents to automate semi-supervised learning pipelines, allowing data scientists to leverage unlabeled data more effectively when ground-truth labels are scarce.",
-      "authors": "Ethan Lin, Akanksha Sarkar, Ziang Liu et al.",
-      "tags": [
-        "semi-supervised learning",
-        "ai agents",
-        "paper"
-      ]
-    },
-    {
-      "title": "Learning When Diffusion Language Models Should Regenerate",
-      "url": "https://arxiv.org/abs/2611.17320v1",
-      "date": "2026-11-12",
-      "summary": "The researchers developed a verification mechanism for diffusion language models that identifies errors in generated text to trigger targeted regeneration, improving accuracy in complex reasoning tasks.",
-      "authors": "Minhae Oh, Jeonghye Kim, Jinwoo Koo et al.",
-      "tags": [
-        "llm",
-        "diffusion models",
-        "paper"
-      ]
-    },
-    {
-      "title": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-      "url": "https://arxiv.org/abs/2611.17241v1",
-      "date": "2026-11-12",
-      "summary": "The authors demonstrate that smaller, cheaper LLMs can be as effective as frontier models for heuristic discovery, proposing a bandit-based routing system to optimize cost and performance.",
-      "authors": "Samidha Verma, Ankit Anand, Sayan Ranu",
-      "tags": [
-        "llm",
-        "optimization",
         "paper"
       ]
     }
