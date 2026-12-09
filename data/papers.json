@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-08T12:00:25.831028+00:00",
+  "updated": "2026-12-09T13:04:34.426918+00:00",
   "items": [
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "date": "2026-12-08",
+      "summary": "The authors propose a method to evaluate AI negotiation skills by focusing on actual outcomes rather than just human-like ratings, helping practitioners better assess AI influence.",
+      "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+      "tags": [
+        "llm",
+        "evaluation",
+        "paper"
+      ]
+    },
+    {
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "date": "2026-12-08",
+      "summary": "This paper introduces a more efficient way for RL agents to learn from limited interactions by predicting ordered state changes instead of just reconstructing text, improving sample efficiency.",
+      "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.",
+      "tags": [
+        "rl",
+        "foundation models",
+        "paper"
+      ]
+    },
+    {
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "url": "https://arxiv.org/abs/2612.13633v1",
+      "date": "2026-12-08",
+      "summary": "The researchers demonstrate that AI agents learning from user input are vulnerable to adversarial attacks, providing a critical warning for developers building interactive, self-improving systems.",
+      "authors": "Derda Kaymak, Bing Liu",
+      "tags": [
+        "security",
+        "ai safety",
+        "paper"
+      ]
+    },
+    {
+      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+      "url": "https://arxiv.org/abs/2612.13575v1",
+      "date": "2026-12-08",
+      "summary": "The authors present a new embedding technique that offloads parameters to memory more efficiently, allowing for larger, more capable LLMs without needing proportional increases in accelerator memory.",
+      "authors": "David Tarjan",
+      "tags": [
+        "llm",
+        "optimization",
+        "paper"
+      ]
+    },
     {
       "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
       "url": "https://arxiv.org/abs/2612.11687v1",
@@ -665,54 +713,6 @@
       "tags": [
         "quantum",
         "timeseries",
-        "paper"
-      ]
-    },
-    {
-      "title": "Agentic AI for Discovering Fault-Tolerant Quantum Circuits",
-      "url": "https://arxiv.org/abs/2611.18504v1",
-      "date": "2026-11-13",
-      "summary": "The authors use LLM-driven evolutionary agents to automate the design of fault-tolerant quantum circuits, offering a scalable alternative to manual circuit construction for quantum computing.",
-      "authors": "Aritra Lahiri, Florian Marquardt",
-      "tags": [
-        "quantum",
-        "llm",
-        "paper"
-      ]
-    },
-    {
-      "title": "f-Divergence Self-Play for Tabular Anomaly Detection via Large Language Models",
-      "url": "https://arxiv.org/abs/2611.18370v1",
-      "date": "2026-11-13",
-      "summary": "DiSPaT improves tabular anomaly detection by using a self-play fine-tuning framework that helps LLMs better distinguish normal data patterns in mixed-type datasets.",
-      "authors": "Hoang Tran Vuong, Linh Ngo Van, Dang Nguyen et al.",
-      "tags": [
-        "anomaly detection",
-        "llm",
-        "paper"
-      ]
-    },
-    {
-      "title": "WeightBench: Evaluating Language Models as Weight-Space Programmers",
-      "url": "https://arxiv.org/abs/2611.18553v1",
-      "date": "2026-11-13",
-      "summary": "WeightBench provides a standardized framework to evaluate how effectively LLMs can manipulate neural network parameters directly, bypassing the need for traditional gradient-based training.",
-      "authors": "Aayush Marasini, Barsat Khadka, Nick Rahimi",
-      "tags": [
-        "llm",
-        "model editing",
-        "paper"
-      ]
-    },
-    {
-      "title": "StreamEmbed: Real-Time Indexing from Pixels for Screenshot Retrieval",
-      "url": "https://arxiv.org/abs/2611.18516v1",
-      "date": "2026-11-13",
-      "summary": "StreamEmbed enables real-time screenshot indexing by reusing visual embeddings from previous frames, significantly reducing the computational cost of processing continuous visual streams.",
-      "authors": "Dayoon Ko, Yichuan Wang, Soyeong Jeong et al.",
-      "tags": [
-        "computer vision",
-        "real-time",
         "paper"
       ]
     }

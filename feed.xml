@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:04:34 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 9, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-09</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s developments highlight the intersection of AI safety, physical world integration, and the evolving landscape of AI-driven commercial infrastructure. Anthropic blocks Claude from cybersecurity research that could crack encryption · Inco AI wants to speed up AI inference using, you guessed it, AI agents · Anthropic bans use of Claude to research vulnerabilities in widely used encryption · Nori launches an AI agent to help families manage their everyday lives · Reflection Robotics’ new model aims to one-shot electronics manufacturing</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 8, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-08</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the tension between rapid AI infrastructure scaling, regulatory scrutiny, and growing internal concerns regarding the industry&#x27;s long-term safety trajectory. Inco AI wants to speed up AI inference using, you guessed it, AI agents · Cohere updates its open source transcription model, launches a nano version · OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations · Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · OpenAI’s chief scientist: “We must establish a stopping point”</description>
+    </item>
+    <item>
+      <title>Paper: Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</title>
+      <link>https://arxiv.org/abs/2612.13673v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13673v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors propose a method to evaluate AI negotiation skills by focusing on actual outcomes rather than just human-like ratings, helping practitioners better assess AI influence.</description>
+    </item>
+    <item>
+      <title>Paper: OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
+      <link>https://arxiv.org/abs/2612.13675v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13675v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper introduces a more efficient way for RL agents to learn from limited interactions by predicting ordered state changes instead of just reconstructing text, improving sample efficiency.</description>
+    </item>
+    <item>
+      <title>Paper: Safe Deployment-Time Learning from Untrusted Users</title>
+      <link>https://arxiv.org/abs/2612.13633v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13633v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers demonstrate that AI agents learning from user input are vulnerable to adversarial attacks, providing a critical warning for developers building interactive, self-improving systems.</description>
+    </item>
+    <item>
+      <title>Paper: Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings</title>
+      <link>https://arxiv.org/abs/2612.13575v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13575v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors present a new embedding technique that offloads parameters to memory more efficiently, allowing for larger, more capable LLMs without needing proportional increases in accelerator memory.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 7, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s digest covers the intersection of hardware market stagnation, infrastructure reliability, AI ethics, and corporate regulatory scrutiny. These early Cyber Monday gaming laptop deals offer the most GPU for the least money · If you want failover to work well, use it often · Why I can&#x27;t sell you a €1 email inbox · Anthropic has made a major breakthrough in theoretical cryptanalysis · Whatever you do with AI, don’t use it to secretly record your dates</description>
     </item>
     <item>
-      <title>Paper: Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation</title>
-      <link>https://arxiv.org/abs/2611.41822v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.41822v1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a new evaluation metric that uses multimodal models to better assess how accurately generated audio matches specific text descriptions compared to traditional embedding methods.</description>
-    </item>
-    <item>
-      <title>Paper: FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning</title>
-      <link>https://arxiv.org/abs/2611.41732v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.41732v1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This method improves personalized federated learning for LLMs by using a mixture-of-experts approach to provide better uncertainty estimates and handle diverse client tasks more effectively.</description>
-    </item>
-    <item>
-      <title>Paper: Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support</title>
-      <link>https://arxiv.org/abs/2611.41691v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.41691v1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The authors created a framework to test how reliably LLM agents use external tools in manufacturing, helping developers isolate agent errors from underlying model inaccuracies.</description>
-    </item>
-    <item>
-      <title>Paper: QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers</title>
-      <link>https://arxiv.org/abs/2611.41884v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2611.41884v1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>This benchmark provides a dataset to evaluate how well language models distinguish between Quebec and Metropolitan French, which is crucial for building inclusive regional language tools.</description>
-    </item>
-    <item>
       <title>The Week in AI — November 27, 2026</title>
       <link>https://praviveek.online/#roundup-2026-11-27</link>
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-11-27</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest highlights the intersection of AI safety, enterprise integration, and the infrastructure challenges facing the rapidly expanding artificial intelligence sector. How “reverse game theory” could keep AI agents in check · Anthropic is working on a system to prove AI models’ identity · How Cisco defends at machine speed with OpenAI · The Download: controlling AI agents and “Super Intelligence” loyalty tests · Heimstaden is changing residential real estate management with AI</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 3, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-03</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s updates highlight the intersection of infrastructure scaling, data privacy, and the evolving regulatory landscape for AI development. OpenAI is finally merging ChatGPT’s Chat and Work tabs · OpenAI pitches data center power plants as a way to protect nearby areas · Anthropic clamps down on Claude’s AI video game clones · Gemini could be poking through your emails - here&#x27;s how to stop it · Trajectory raises $45M to make AI model training accessible to nontechnical experts</description>
     </item>
   </channel>
 </rss>
