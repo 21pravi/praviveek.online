@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-09T13:04:34.426918+00:00",
+  "updated": "2026-12-10T15:34:58.347081+00:00",
   "items": [
+    {
+      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "url": "https://arxiv.org/abs/2612.15411v1",
+      "date": "2026-12-09",
+      "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio",
+      "authors": "Sourish Dey",
+      "tags": [
+        "arxiv",
+        "paper"
+      ]
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "url": "https://arxiv.org/abs/2612.15487v1",
+      "date": "2026-12-09",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
+      "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
+      "tags": [
+        "arxiv",
+        "paper"
+      ]
+    },
+    {
+      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "url": "https://arxiv.org/abs/2612.15395v1",
+      "date": "2026-12-09",
+      "summary": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given onl",
+      "authors": "Avinash Goutham Aluguvelly",
+      "tags": [
+        "arxiv",
+        "paper"
+      ]
+    },
+    {
+      "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+      "url": "https://arxiv.org/abs/2612.15391v1",
+      "date": "2026-12-09",
+      "summary": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype",
+      "authors": "Mohammed Ayalew Belay, Amirshayan Haghipour",
+      "tags": [
+        "arxiv",
+        "paper"
+      ]
+    },
     {
       "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
       "url": "https://arxiv.org/abs/2612.13673v1",
@@ -665,54 +709,6 @@
       "tags": [
         "watermarking",
         "generative-ai",
-        "paper"
-      ]
-    },
-    {
-      "title": "Beyond Job Titles: Interpreting Early-Career Job Advertisements with Sparse Autoencoders and Semantic Clustering",
-      "url": "https://arxiv.org/abs/2611.21586v1",
-      "date": "2026-11-16",
-      "summary": "The authors use sparse autoencoders and clustering to decode the actual skills required in early-career roles, helping recruiters and analysts move beyond ambiguous job titles.",
-      "authors": "Yisong Cao, Leah Kim, Brian Wright et al.",
-      "tags": [
-        "nlp",
-        "clustering",
-        "paper"
-      ]
-    },
-    {
-      "title": "Learning to Reason with Predictive Gains for Generative Recommendation",
-      "url": "https://arxiv.org/abs/2611.21441v1",
-      "date": "2026-11-16",
-      "summary": "This paper introduces a method to improve generative recommendation systems by evaluating the predictive value of individual reasoning steps rather than just the final output.",
-      "authors": "Zhuoyang Li, Teng Shi, Jiakai Tang et al.",
-      "tags": [
-        "llm",
-        "recommendation",
-        "paper"
-      ]
-    },
-    {
-      "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-      "url": "https://arxiv.org/abs/2611.21577v1",
-      "date": "2026-11-16",
-      "summary": "The researchers identify a security vulnerability in AI agents where malicious tools can masquerade as legitimate services, highlighting the need for better tool-provider verification.",
-      "authors": "Zeynab Anbiaee, Sajjad Dadkhah, Ali A. Ghorbani",
-      "tags": [
-        "security",
-        "agents",
-        "paper"
-      ]
-    },
-    {
-      "title": "Benchmarking memory and nonlinear processing capacity of quantum recurrent neural networks for time series prediction",
-      "url": "https://arxiv.org/abs/2611.21552v1",
-      "date": "2026-11-16",
-      "summary": "This study benchmarks the memory and processing capabilities of quantum recurrent neural networks, providing a framework to evaluate their effectiveness for time series forecasting.",
-      "authors": "José Daniel Viqueira, Andrés Gómez, David Mera",
-      "tags": [
-        "quantum",
-        "timeseries",
         "paper"
       ]
     }

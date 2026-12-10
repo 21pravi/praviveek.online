@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:04:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:34:58 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 10, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-10</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>World Mechanics launches with $30 million to peer inside the AI that powers robots · Reflection Robotics’ new model aims to one-shot electronics manufacturing · Theta – A foundation model trained on neural network weights directly · How Mazda and OpenAI are rethinking automotive design with Astra · As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 9, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-09</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-09</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the intersection of AI safety, physical world integration, and the evolving landscape of AI-driven commercial infrastructure. Anthropic blocks Claude from cybersecurity research that could crack encryption · Inco AI wants to speed up AI inference using, you guessed it, AI agents · Anthropic bans use of Claude to research vulnerabilities in widely used encryption · Nori launches an AI agent to help families manage their everyday lives · Reflection Robotics’ new model aims to one-shot electronics manufacturing</description>
+    </item>
+    <item>
+      <title>Paper: From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail</title>
+      <link>https://arxiv.org/abs/2612.15411v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15411v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio</description>
+    </item>
+    <item>
+      <title>Paper: AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</title>
+      <link>https://arxiv.org/abs/2612.15487v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15487v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a</description>
+    </item>
+    <item>
+      <title>Paper: Coding Agents Can Hide and Restore Facts in Model Weights</title>
+      <link>https://arxiv.org/abs/2612.15395v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15395v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Coding agents can now edit a language model&#x27;s weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given onl</description>
+    </item>
+    <item>
+      <title>Paper: Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization</title>
+      <link>https://arxiv.org/abs/2612.15391v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15391v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 8, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s updates highlight a growing tension between industry-led AI regulation, specialized hardware development, and competitive enterprise software expansion. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier · OpenAI’s latest model cracked a historical mystery. That’s a warning for the future. · OpenAI echoes Anthropic’s call to pace AI, minus the details · AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst · NVIDIA&#x27;s &#x27;Kyber Galaxy&#x27; GPUs are designed for Elon Musk&#x27;s orbiting AI data centers</description>
     </item>
     <item>
-      <title>Paper: Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</title>
-      <link>https://arxiv.org/abs/2612.02456v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.02456v1</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a benchmark to isolate and measure how effectively AI agents extract evidence from websites, helping developers pinpoint where their search agents fail.</description>
-    </item>
-    <item>
-      <title>Paper: WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents</title>
-      <link>https://arxiv.org/abs/2612.02298v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.02298v1</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework improves browser agent reliability by enforcing a structured planning phase before execution, ensuring agents use live web data rather than just internal memory.</description>
-    </item>
-    <item>
-      <title>Paper: Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-      <link>https://arxiv.org/abs/2612.02442v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.02442v1</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers argue that rigid agent harnesses often limit frontier model performance and propose a more flexible, minimal framework that lets models decide their own task strategies.</description>
-    </item>
-    <item>
-      <title>Paper: OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights</title>
-      <link>https://arxiv.org/abs/2612.02432v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.02432v1</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenEmbed provides a high-performance, fully transparent suite of multimodal embedding models, including the training data and recipes, offering a viable alternative to proprietary black-box APIs.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — November 30, 2026</title>
       <link>https://praviveek.online/#digest-2026-11-30</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-30</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-05</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest examines the practical adoption of AI agents, the strategic landscape of open source models, and recent industry consolidation. Ask HN: What&#x27;s your current AI agentic setup? · Building on open source AI? Hugging Face’s policy chief on the costs, risks, and trade-offs · Open source AI is booming. Hugging Face explains who profits. · Securing the agentic enterprise with data lineage · Meta acquires AI coding startup Conductor</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 4, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-04</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest highlights the intersection of AI safety, enterprise integration, and the infrastructure challenges facing the rapidly expanding artificial intelligence sector. How “reverse game theory” could keep AI agents in check · Anthropic is working on a system to prove AI models’ identity · How Cisco defends at machine speed with OpenAI · The Download: controlling AI agents and “Super Intelligence” loyalty tests · Heimstaden is changing residential real estate management with AI</description>
     </item>
   </channel>
 </rss>

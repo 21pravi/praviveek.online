@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-09T13:04:23.255089+00:00",
+  "updated": "2026-12-10T15:34:56.818777+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-10",
+      "slug": "digest-2026-12-10",
+      "title": "AI & Tech Digest — December 10, 2026",
+      "intro": "",
+      "tags": [],
+      "items": [
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/",
+          "source": "Hacker News",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-09",
@@ -7462,102 +7528,6 @@
           "tags": [
             "strategy",
             "infrastructure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-08-25",
-      "slug": "digest-2026-08-25",
-      "title": "AI & Tech Digest — August 25, 2026",
-      "intro": "Today's digest covers the rapid expansion of AI agents, shifts in educational paradigms, and the ongoing regulatory challenges facing global hardware distribution.",
-      "tags": [
-        "agents",
-        "ai",
-        "api",
-        "chips",
-        "education"
-      ],
-      "items": [
-        {
-          "title": "Valor, Point72 back General Intuition at $6B valuation as AI startup pushes into robotics",
-          "url": "https://techcrunch.com/2026/08/24/valor-point72-back-general-intuition-at-6b-valuation-as-ai-startup-pushes-into-robotics/",
-          "source": "TechCrunch AI",
-          "summary": "General Intuition is nearing a $6 billion valuation as investors bet on their foundation models designed to integrate AI agents into physical robotics.",
-          "tags": [
-            "robotics",
-            "funding"
-          ]
-        },
-        {
-          "title": "The Download: kids outlearning AI, and space travel agents",
-          "url": "https://www.technologyreview.com/2026/08/24/1142863/the-download-kids-outlearning-ai-space-travel-agents/",
-          "source": "MIT Tech Review",
-          "summary": "Research highlights the disparity between the massive data requirements of LLMs and the efficient, natural language acquisition capabilities observed in human children.",
-          "tags": [
-            "llm",
-            "research"
-          ]
-        },
-        {
-          "title": "OpenAI is building AI agents for everything. Will everyone use them?",
-          "url": "https://techcrunch.com/2026/08/24/openai-is-building-an-ai-agent-for-everything-will-everyone-use-them/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI is scaling its agent-based software strategy to transition from specialized coding tools to general-purpose consumer applications.",
-          "tags": [
-            "llm",
-            "agents"
-          ]
-        },
-        {
-          "title": "OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-          "url": "https://developers.openai.com/api/docs/pricing",
-          "source": "Hacker News",
-          "summary": "OpenAI has implemented temporary price reductions for its GPT-5.6 Sol API, signaling a competitive shift in developer-focused pricing models.",
-          "tags": [
-            "llm",
-            "api"
-          ]
-        },
-        {
-          "title": "Taiwan reportedly indicted NVIDIA employees for exporting prohibited AI servers to China",
-          "url": "https://www.engadget.com/2242415/taiwan-reportedly-indicted-nvidia-employees-for-exporting-prohibited-ai-servers-to-china/",
-          "source": "Engadget",
-          "summary": "Taiwanese authorities have indicted NVIDIA employees for allegedly bypassing export controls to supply restricted AI server hardware to customers in China.",
-          "tags": [
-            "chips",
-            "policy"
-          ]
-        },
-        {
-          "title": "How to encourage smarter AI use in the classroom",
-          "url": "https://www.technologyreview.com/2026/08/24/1142630/ai-school-classroom-policies/",
-          "source": "MIT Tech Review",
-          "summary": "Educators are exploring pedagogical frameworks to integrate AI tools effectively into classrooms rather than treating them as mere shortcuts for student work.",
-          "tags": [
-            "education",
-            "policy"
-          ]
-        },
-        {
-          "title": "How to cancel your ChatGPT subscription (and why you might want to)",
-          "url": "https://www.engadget.com/2240311/how-to-cancel-chatgpt-subscription-why-might-want-to/",
-          "source": "Engadget",
-          "summary": "Growing user dissatisfaction with OpenAI's services has prompted increased public interest in the procedures for terminating subscriptions and removing personal data.",
-          "tags": [
-            "privacy",
-            "openai"
-          ]
-        },
-        {
-          "title": "Kids outlearn AI—and we still don’t know why",
-          "url": "https://www.technologyreview.com/2026/08/24/1141740/kids-machines-language-learning/",
-          "source": "MIT Tech Review",
-          "summary": "The fundamental difference in learning efficiency between human children and current machine learning models remains a significant open question in cognitive science.",
-          "tags": [
-            "research",
-            "ai"
           ]
         }
       ]
