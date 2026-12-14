@@ -5,8 +5,15 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:57:42 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 14, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-14</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the intersection of AI model development, labor ethics, and the evolving landscape of digital security and hardware. Claude users’ biggest request is AI safety · Researchers found that video games like Tetris can hinder AI cyberattacks · Doctors are getting paid $500 an hour to create AI clones of themselves · The Download: AI clones of doctors and not-quite-breakthroughs · In 2027, Apple could launch smart glasses and so many iPhones</description>
+    </item>
     <item>
       <title>The Week in AI — December 12, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-12</link>
@@ -20,6 +27,34 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates highlight the evolving infrastructure, regulatory, and integration challenges facing the AI industry. Nscale’s Anthropic data center on hold as Nvidia’s austerity bites · SpaceX-inspired heat pump startup raises $320M to cool data centers · Gemini Transcribe 1 · Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China · AI agent Instinct rolls out its own app ahead of WhatsApp removal</description>
+    </item>
+    <item>
+      <title>Paper: PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</title>
+      <link>https://arxiv.org/abs/2612.19022v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19022v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This research introduces an LLM-based agent system that automates polymer discovery, helping researchers bypass expensive molecular dynamics simulations to find materials with better thermal properties.</description>
+    </item>
+    <item>
+      <title>Paper: HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</title>
+      <link>https://arxiv.org/abs/2612.19018v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.19018v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors propose a hypergraph-based memory system to automate context engineering, allowing LLMs to maintain persistent knowledge and improve reasoning without manual prompt tuning.</description>
+    </item>
+    <item>
+      <title>Paper: TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators</title>
+      <link>https://arxiv.org/abs/2612.18973v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18973v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>TAME is a technique that corrects accuracy errors caused by low-power hardware multipliers in transformers without requiring expensive model retraining.</description>
+    </item>
+    <item>
+      <title>Paper: Containing Rogue AI Swarms with Defender Agents</title>
+      <link>https://arxiv.org/abs/2612.18956v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.18956v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This study evaluates the effectiveness of using defensive AI agents to neutralize rogue swarms that have already bypassed existing security safeguards.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 10, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s updates focus on the intersection of geopolitical chip regulation, corporate environmental accountability, and emerging security-focused AI integrations. Huang explains why Nvidia banned Megaspeed in June 2025 · Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling · OpenAI slapped with a human rights complaint over its climate pollution · OpenAI reverses Cursor cutoff after new deal with SpaceX · Intuit and OpenAI build NightFalcon to secure complex workflows</description>
     </item>
     <item>
-      <title>Paper: EIDORA: The Embedding Space Explorer for Collection Data</title>
-      <link>https://arxiv.org/abs/2612.07877v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07877v1</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>EIDORA is a desktop tool for visually exploring and analyzing vector embeddings, helping data scientists identify patterns and relationships within large datasets through interactive projections.</description>
-    </item>
-    <item>
-      <title>Paper: gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries</title>
-      <link>https://arxiv.org/abs/2612.07866v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07866v1</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This open-source tool provides a privacy-focused, offline way to infer gender from names, offering better transparency and documented error rates than commercial alternatives.</description>
-    </item>
-    <item>
-      <title>Paper: Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions</title>
-      <link>https://arxiv.org/abs/2612.07865v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07865v1</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors propose a hybrid approach that combines high-performance black-box models with interpretable components to maintain accuracy while ensuring accountability in high-stakes decision-making.</description>
-    </item>
-    <item>
-      <title>Paper: LLMs for Reliable and Robust Emotion Annotations in Financial Corpora</title>
-      <link>https://arxiv.org/abs/2612.07863v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07863v1</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework uses a two-stage prompting process to improve the reliability of LLMs when performing subjective emotion annotation tasks within specialized financial documents.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 2, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-02</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-02</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-09</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers corporate leadership crises, Apple&#x27;s evolving AI strategy, and shifting enterprise software policies. Here’s the full text of Jensen Huang’s memo to Nvidia · Apple’s M5 MacBook Air is down to its lowest price since July · Apple is racing to make Siri more agentic · Nvidia CEO Jensen Huang&#x27;s letter to staff about affair · Chatbots might be coming to Apple’s HomeView</description>
-    </item>
-    <item>
-      <title>The Week in AI — November 6, 2026</title>
-      <link>https://praviveek.online/#roundup-2026-11-06</link>
-      <guid isPermaLink="false">https://praviveek.online/#roundup-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The industry is shifting from mere chat interfaces to persistent, autonomous agents, forcing a reckoning with physical infrastructure, security, and public trust. The Rise of Agentic Workflows · The Physicality of AI Infrastructure · Security at Machine Speed</description>
     </item>
   </channel>
 </rss>

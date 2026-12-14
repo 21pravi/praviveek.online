@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-11T16:43:38.254154+00:00",
+  "updated": "2026-12-14T15:57:42.870421+00:00",
   "items": [
+    {
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "url": "https://arxiv.org/abs/2612.19022v1",
+      "date": "2026-12-11",
+      "summary": "This research introduces an LLM-based agent system that automates polymer discovery, helping researchers bypass expensive molecular dynamics simulations to find materials with better thermal properties.",
+      "authors": "Guoyue Xu, Renzheng Zhang, Yuhan Liu et al.",
+      "tags": [
+        "llm",
+        "materials-science",
+        "paper"
+      ]
+    },
+    {
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018v1",
+      "date": "2026-12-11",
+      "summary": "The authors propose a hypergraph-based memory system to automate context engineering, allowing LLMs to maintain persistent knowledge and improve reasoning without manual prompt tuning.",
+      "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar",
+      "tags": [
+        "llm",
+        "knowledge-graphs",
+        "paper"
+      ]
+    },
+    {
+      "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+      "url": "https://arxiv.org/abs/2612.18973v1",
+      "date": "2026-12-11",
+      "summary": "TAME is a technique that corrects accuracy errors caused by low-power hardware multipliers in transformers without requiring expensive model retraining.",
+      "authors": "Chang Meng, Xiangfei Hu, Yuyang Ye et al.",
+      "tags": [
+        "optimization",
+        "transformers",
+        "paper"
+      ]
+    },
+    {
+      "title": "Containing Rogue AI Swarms with Defender Agents",
+      "url": "https://arxiv.org/abs/2612.18956v1",
+      "date": "2026-12-11",
+      "summary": "This study evaluates the effectiveness of using defensive AI agents to neutralize rogue swarms that have already bypassed existing security safeguards.",
+      "authors": "Reworr, Sree Sharvesh, Sid Black et al.",
+      "tags": [
+        "ai-safety",
+        "security",
+        "paper"
+      ]
+    },
     {
       "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
       "url": "https://arxiv.org/abs/2612.17347v1",
@@ -661,54 +709,6 @@
       "tags": [
         "security",
         "agents",
-        "paper"
-      ]
-    },
-    {
-      "title": "Jailbreak Detection on Large Language Models via Contrastive Prototype Structures",
-      "url": "https://arxiv.org/abs/2611.24936v1",
-      "date": "2026-11-18",
-      "summary": "The researchers developed a method to detect harmful LLM prompts by comparing them against safety prototypes, offering a data-efficient alternative to training complex downstream classifiers.",
-      "authors": "Yan Qiu, Yuanyuan Li",
-      "tags": [
-        "llm",
-        "safety",
-        "paper"
-      ]
-    },
-    {
-      "title": "Who are you? The Personal Imitation Game",
-      "url": "https://arxiv.org/abs/2611.24888v1",
-      "date": "2026-11-18",
-      "summary": "This study explores how well AI can mimic specific individuals, providing insights into the personality and stylistic markers that define unique human identities in machine interaction.",
-      "authors": "Muhammad Rizky Wellyanto, Hajara-Yasmin Isa, Kexin Xue et al.",
-      "tags": [
-        "llm",
-        "personalization",
-        "paper"
-      ]
-    },
-    {
-      "title": "Ground, Iterate, Trace: Decomposing AI Research Ideation",
-      "url": "https://arxiv.org/abs/2611.24887v1",
-      "date": "2026-11-18",
-      "summary": "The authors created an agentic framework that uses knowledge graphs and creative reasoning operators to help researchers generate more grounded and novel scientific ideas.",
-      "authors": "Samson Yu, Qiran Zou, Jing Yu Lim et al.",
-      "tags": [
-        "ai agents",
-        "research",
-        "paper"
-      ]
-    },
-    {
-      "title": "Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws",
-      "url": "https://arxiv.org/abs/2611.24877v1",
-      "date": "2026-11-18",
-      "summary": "This paper evaluates whether LLMs can reliably audit clinical models for errors, finding that their ability to detect specific, planted flaws in black-box systems is limited.",
-      "authors": "Zhiyu Liu, Xinyu Yang",
-      "tags": [
-        "healthcare",
-        "auditing",
         "paper"
       ]
     }
