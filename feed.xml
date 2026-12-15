@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:57:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:33:49 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 15, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-15</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s updates highlight the intersection of geopolitical trade constraints, hardware cooling innovations, and the ongoing evolution of AI agents and robotics. Nvidia reportedly pauses AI chip shipments to China · Google’s new Gemini agent takes on Muse and Instinct · OpenAI’s Skydive offers high-speed voice-controlled computer use · AI taught robots to think. Now they need to learn to move. · Kara raises $8.2M to cool AI chips with lab-grown diamonds</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 14, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-14</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of AI model development, labor ethics, and the evolving landscape of digital security and hardware. Claude users’ biggest request is AI safety · Researchers found that video games like Tetris can hinder AI cyberattacks · Doctors are getting paid $500 an hour to create AI clones of themselves · The Download: AI clones of doctors and not-quite-breakthroughs · In 2027, Apple could launch smart glasses and so many iPhones</description>
+    </item>
+    <item>
+      <title>Paper: Operator Language Model: a world model of PDEs with the precision of numerical solvers</title>
+      <link>https://arxiv.org/abs/2612.22806v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22806v1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers developed a model that solves complex physics equations directly from text or data, bypassing the need for manual coding and specialized numerical solvers.</description>
+    </item>
+    <item>
+      <title>Paper: AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</title>
+      <link>https://arxiv.org/abs/2612.22959v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22959v1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework optimizes robotic agents by breaking complex tasks into smaller, atomic actions, reducing the need for constant, latency-heavy LLM calls during execution.</description>
+    </item>
+    <item>
+      <title>Paper: BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching</title>
+      <link>https://arxiv.org/abs/2612.22935v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22935v1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>BigRabbit improves the performance of large mixture-of-experts models on consumer hardware by dynamically adjusting batch sizes to optimize memory usage and throughput.</description>
+    </item>
+    <item>
+      <title>Paper: From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</title>
+      <link>https://arxiv.org/abs/2612.22933v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.22933v1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Zevo is a multi-agent system that automates the entire machine learning development lifecycle, allowing models to iteratively improve themselves based on performance feedback.</description>
     </item>
     <item>
       <title>The Week in AI — December 12, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s digest covers shifts in AI infrastructure, platform policies, and the evolving challenges of deploying reliable machine learning tools. Making open-source models reliable research assistants for mathematicians · Apple could build an App Store for AI agents · Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation · Claude now burns your own tokens preparing bug reports for Anthropic · YouTube is demonetizing AI music</description>
     </item>
     <item>
-      <title>Paper: MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding</title>
-      <link>https://arxiv.org/abs/2612.11687v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11687v1</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers built an LLM-based agent that uses a knowledge graph to ensure surgical coding is accurate, evidence-backed, and compliant with complex, evolving billing regulations.</description>
-    </item>
-    <item>
-      <title>Paper: LLM agents refine a single-site water model</title>
-      <link>https://arxiv.org/abs/2612.11592v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11592v1</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This study demonstrates that LLM agents can autonomously improve scientific models by iteratively proposing, testing, and refining mathematical parameters based on simulation feedback.</description>
-    </item>
-    <item>
-      <title>Paper: Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance</title>
-      <link>https://arxiv.org/abs/2612.11576v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11576v1</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors show that pharmacovigilance models are often biased by post-confirmation data, proposing a pre-confirmation evaluation method to improve the accuracy of drug safety signal detection.</description>
-    </item>
-    <item>
-      <title>Paper: SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi</title>
-      <link>https://arxiv.org/abs/2612.11651v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.11651v1</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This work details how to efficiently adapt a compact language model for a low-resource language using vocabulary expansion and targeted fine-tuning techniques.</description>
-    </item>
-    <item>
       <title>The Week in AI — December 4, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-04</link>
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-12-04</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-10</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers advancements in model performance, infrastructure management, and the complex geopolitical and environmental challenges facing the AI industry. Anthropic launches new Claude Fable and Mythos 5.2 models · Innovating with AI in the special chemicals industry · Control Room: A central system to track and stop model workloads across our research infrastructure · CodeRabbit scales agentic software development and ships 20x more · Meta releases Muse Ember, a new lightweight model for agent execution</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 9, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-09</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers corporate leadership crises, Apple&#x27;s evolving AI strategy, and shifting enterprise software policies. Here’s the full text of Jensen Huang’s memo to Nvidia · Apple’s M5 MacBook Air is down to its lowest price since July · Apple is racing to make Siri more agentic · Nvidia CEO Jensen Huang&#x27;s letter to staff about affair · Chatbots might be coming to Apple’s HomeView</description>
     </item>
   </channel>
 </rss>
