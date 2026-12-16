@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-15T20:33:49.620799+00:00",
+  "updated": "2026-12-16T12:39:18.237208+00:00",
   "items": [
+    {
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "url": "https://arxiv.org/abs/2612.25099v1",
+      "date": "2026-12-15",
+      "summary": "This agentic framework automates clinical guideline drafting by grounding LLM outputs in verified evidence, helping practitioners reduce manual documentation while minimizing the risk of hallucinations.",
+      "authors": "Xuan Zhong Feng, Keying Lyu, Anas H. Alzahrani",
+      "tags": [
+        "llm",
+        "healthcare",
+        "paper"
+      ]
+    },
+    {
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "date": "2026-12-15",
+      "summary": "This training-free agentic system improves video object tracking by allowing models to iteratively inspect and correct their own segmentation masks, ensuring better consistency over time.",
+      "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al.",
+      "tags": [
+        "computer vision",
+        "agentic",
+        "paper"
+      ]
+    },
+    {
+      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+      "url": "https://arxiv.org/abs/2612.25128v1",
+      "date": "2026-12-15",
+      "summary": "The authors introduce a pitch-aware embedding technique to help audio models better understand musical intervals and chords, which is essential for more accurate music analysis tasks.",
+      "authors": "Haochen Luo Qi Liu",
+      "tags": [
+        "audio",
+        "embeddings",
+        "paper"
+      ]
+    },
+    {
+      "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+      "url": "https://arxiv.org/abs/2612.25039v1",
+      "date": "2026-12-15",
+      "summary": "This paper proposes a formal auditing method for agent memory systems to ensure that no data is lost or duplicated during complex interactions with host applications.",
+      "authors": "Andrew Ryan",
+      "tags": [
+        "agents",
+        "data integrity",
+        "paper"
+      ]
+    },
     {
       "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
       "url": "https://arxiv.org/abs/2612.22806v1",
@@ -662,53 +710,6 @@
       "authors": "Ramraj Chandradevan, Sayontan Ghosh, Vinoth Selvendran",
       "tags": [
         "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "Decision Models for Multilingual Emotion Classification: A Comparative Study Against LLMs and Encoders",
-      "url": "https://arxiv.org/abs/2611.27721v1",
-      "date": "2026-11-20",
-      "summary": "This study compares specialized decision models against standard LLMs for multilingual emotion classification, offering data scientists a faster, more robust alternative to traditional fine-tuned encoders.",
-      "authors": "Alessandro Piccolo, Francesco De Nicolò, Francesco Manco et al.",
-      "tags": [
-        "nlp",
-        "classification",
-        "paper"
-      ]
-    },
-    {
-      "title": "SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement",
-      "url": "https://arxiv.org/abs/2611.27919v1",
-      "date": "2026-11-20",
-      "summary": "The authors introduce a method to improve reinforcement learning agents by isolating key statistical dependencies, helping practitioners build more reusable and efficient task-independent representations.",
-      "authors": "Huaze Tang, Runqing Miao, Tianren Peng et al.",
-      "tags": [
-        "reinforcement learning",
-        "paper"
-      ]
-    },
-    {
-      "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
-      "url": "https://arxiv.org/abs/2611.27910v1",
-      "date": "2026-11-20",
-      "summary": "This paper proposes using model-generated decision answers as interpretable embeddings, allowing data scientists to perform entity matching and search with better transparency and easier updates.",
-      "authors": "Aadharsh Kannan, Robert Bruckner, Philip A. Bernstein",
-      "tags": [
-        "embeddings",
-        "explainability",
-        "paper"
-      ]
-    },
-    {
-      "title": "Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification",
-      "url": "https://arxiv.org/abs/2611.27839v1",
-      "date": "2026-11-20",
-      "summary": "The authors present a framework to improve multi-agent verification by preventing bias and optimizing compute, which helps practitioners get more reliable results from automated research agents.",
-      "authors": "Chrisantus Eze",
-      "tags": [
-        "llm",
-        "multi-agent",
         "paper"
       ]
     }

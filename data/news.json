@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-15T20:33:46.708102+00:00",
+  "updated": "2026-12-16T12:39:14.264626+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-16",
+      "slug": "digest-2026-12-16",
+      "title": "AI & Tech Digest — December 16, 2026",
+      "intro": "Today's digest examines the intersection of hardware limitations, physical robotics development, and the operational challenges of deploying autonomous AI agents.",
+      "tags": [
+        "ai agents",
+        "chips",
+        "funding",
+        "llm",
+        "open source"
+      ],
+      "items": [
+        {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "source": "TechCrunch AI",
+          "summary": "Nvidia has halted specific AI chip exports to China, potentially signaling a strategic shift in response to evolving international trade regulations.",
+          "tags": [
+            "chips",
+            "policy"
+          ]
+        },
+        {
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source": "TechCrunch AI",
+          "summary": "The significant valuation of safety auditing firm Goodfire highlights the growing market demand for rigorous oversight and interpretability tools in large-scale model development.",
+          "tags": [
+            "funding",
+            "safety"
+          ]
+        },
+        {
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "source": "MIT Tech Review",
+          "summary": "Advancing robotics requires moving beyond digital planning toward physical practice, as current models struggle to translate abstract knowledge into reliable real-world movement.",
+          "tags": [
+            "robotics"
+          ]
+        },
+        {
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source": "TechCrunch AI",
+          "summary": "Nvidia is expanding its software portfolio by releasing an open-weight decision model, marking a shift toward more transparent and accessible model architectures.",
+          "tags": [
+            "llm",
+            "open source"
+          ]
+        },
+        {
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "source": "TechCrunch AI",
+          "summary": "UK regulators are forcing Meta to permit third-party AI agents on WhatsApp, aiming to prevent platform monopolization during their ongoing antitrust investigation.",
+          "tags": [
+            "policy"
+          ]
+        },
+        {
+          "title": "The Download: Teaching robots to move and the AI clone economy",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+          "source": "MIT Tech Review",
+          "summary": "Researchers are increasingly focused on the physical embodiment of AI, emphasizing that robots must learn through direct interaction rather than just observational data.",
+          "tags": [
+            "robotics"
+          ]
+        },
+        {
+          "title": "AI agents are running into a busywork problem",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "source": "TechCrunch AI",
+          "summary": "As AI agent swarms become more prevalent, developers are struggling to establish reliable metrics for measuring actual productivity versus unproductive task repetition.",
+          "tags": [
+            "ai agents"
+          ]
+        },
+        {
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "source": "TechCrunch AI",
+          "summary": "Startups are experimenting with anthropomorphic design to improve consumer acceptance of physical AI assistants in domestic environments.",
+          "tags": [
+            "robotics"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-15",
@@ -7436,102 +7527,6 @@
           "summary": "OpenAI's advertising initiatives have reached a significant revenue milestone, supporting the company's goal of providing broader global access to its AI services.",
           "tags": [
             "business"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-08-31",
-      "slug": "digest-2026-08-31",
-      "title": "AI & Tech Digest — August 31, 2026",
-      "intro": "Today's digest covers advancements in physical automation, surveillance policy, and significant updates in space exploration and software development.",
-      "tags": [
-        "ai",
-        "automation",
-        "business",
-        "consumer tech",
-        "gaming"
-      ],
-      "items": [
-        {
-          "title": "Inside Meta’s push to put robots to work in data centers",
-          "url": "https://arstechnica.com/ai/2026/08/inside-metas-push-to-put-robots-to-work-in-data-centers/",
-          "source": "Ars Technica",
-          "summary": "Meta is experimenting with robotics to automate routine maintenance tasks within its data centers, potentially increasing operational efficiency.",
-          "tags": [
-            "robotics",
-            "infrastructure"
-          ]
-        },
-        {
-          "title": "China’s robots race ahead",
-          "url": "https://www.theverge.com/tech/986167/china-humanoid-robot-games-race",
-          "source": "The Verge",
-          "summary": "China is rapidly advancing its domestic robotics sector, intensifying the global competitive landscape for autonomous technology.",
-          "tags": [
-            "robotics",
-            "geopolitics"
-          ]
-        },
-        {
-          "title": "Chess.com launched a poker site and is planning even more classic games",
-          "url": "https://www.theverge.com/games/986302/chess-poker-expansion-gambit",
-          "source": "The Verge",
-          "summary": "Chess.com is diversifying its platform by expanding into other classic strategy games like poker to grow its user base.",
-          "tags": [
-            "gaming",
-            "business"
-          ]
-        },
-        {
-          "title": "How much storage does a smart TV typically have?",
-          "url": "https://www.engadget.com/2242773/how-much-storage-does-smart-tv-have/",
-          "source": "Engadget",
-          "summary": "Smart TVs often suffer from limited internal storage, requiring users to manage data carefully to maintain device performance.",
-          "tags": [
-            "hardware",
-            "consumer tech"
-          ]
-        },
-        {
-          "title": "Texas Governor Abbott blocks funding for more Flock cameras",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/986541/texas-governor-abbott-flock-cameras",
-          "source": "The Verge",
-          "summary": "Texas has suspended state funding for AI-powered surveillance cameras following public concern regarding privacy and the program's financial structure.",
-          "tags": [
-            "policy",
-            "surveillance"
-          ]
-        },
-        {
-          "title": "The Nancy Grace Roman Space Telescope launches to study dark matter and dark energy",
-          "url": "https://www.theverge.com/science/986544/nancy-grace-roman-space-telescope-launch",
-          "source": "The Verge",
-          "summary": "The Nancy Grace Roman Space Telescope has launched to begin a long-term mission mapping dark matter and dark energy in the universe.",
-          "tags": [
-            "space",
-            "science"
-          ]
-        },
-        {
-          "title": "Caterpillar is bringing to AI deployment what it learned from automating mining",
-          "url": "https://techcrunch.com/2026/08/30/caterpillar-is-bringing-to-ai-deployment-what-it-learned-from-automating-mining/",
-          "source": "TechCrunch AI",
-          "summary": "Caterpillar is leveraging its long-term experience with autonomous mining equipment to improve the deployment of AI systems in industrial settings.",
-          "tags": [
-            "ai",
-            "automation"
-          ]
-        },
-        {
-          "title": "Haiku R1/beta6 has been released",
-          "url": "https://www.haiku-os.org/news/2026-08-26_haiku_r1_beta6",
-          "source": "Hacker News",
-          "summary": "The Haiku operating system has released its latest beta version, marking another milestone for this open-source project.",
-          "tags": [
-            "open source",
-            "software"
           ]
         }
       ]

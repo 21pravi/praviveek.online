@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:33:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:39:18 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 16, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-16</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest examines the intersection of hardware limitations, physical robotics development, and the operational challenges of deploying autonomous AI agents. Nvidia reportedly pauses AI chip shipments to China · Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation · AI taught robots to think. Now they need to learn to move. · Nvidia is latest to challenge Jev with its first open weight decision model · UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 15, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-15</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-15</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates highlight the intersection of geopolitical trade constraints, hardware cooling innovations, and the ongoing evolution of AI agents and robotics. Nvidia reportedly pauses AI chip shipments to China · Google’s new Gemini agent takes on Muse and Instinct · OpenAI’s Skydive offers high-speed voice-controlled computer use · AI taught robots to think. Now they need to learn to move. · Kara raises $8.2M to cool AI chips with lab-grown diamonds</description>
+    </item>
+    <item>
+      <title>Paper: CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context</title>
+      <link>https://arxiv.org/abs/2612.25099v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25099v1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This agentic framework automates clinical guideline drafting by grounding LLM outputs in verified evidence, helping practitioners reduce manual documentation while minimizing the risk of hallucinations.</description>
+    </item>
+    <item>
+      <title>Paper: ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
+      <link>https://arxiv.org/abs/2612.25148v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25148v1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This training-free agentic system improves video object tracking by allowing models to iteratively inspect and correct their own segmentation masks, ensuring better consistency over time.</description>
+    </item>
+    <item>
+      <title>Paper: Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry</title>
+      <link>https://arxiv.org/abs/2612.25128v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25128v1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors introduce a pitch-aware embedding technique to help audio models better understand musical intervals and chords, which is essential for more accurate music analysis tasks.</description>
+    </item>
+    <item>
+      <title>Paper: Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
+      <link>https://arxiv.org/abs/2612.25039v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.25039v1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper proposes a formal auditing method for agent memory systems to ensure that no data is lost or duplicated during complex interactions with host applications.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 14, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s developments highlight the tension between rapid AI infrastructure scaling, regulatory scrutiny, and growing internal concerns regarding the industry&#x27;s long-term safety trajectory. Inco AI wants to speed up AI inference using, you guessed it, AI agents · Cohere updates its open source transcription model, launches a nano version · OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations · Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · OpenAI’s chief scientist: “We must establish a stopping point”</description>
     </item>
     <item>
-      <title>Paper: Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</title>
-      <link>https://arxiv.org/abs/2612.13673v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13673v1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors propose a method to evaluate AI negotiation skills by focusing on actual outcomes rather than just human-like ratings, helping practitioners better assess AI influence.</description>
-    </item>
-    <item>
-      <title>Paper: OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
-      <link>https://arxiv.org/abs/2612.13675v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13675v1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This paper introduces a more efficient way for RL agents to learn from limited interactions by predicting ordered state changes instead of just reconstructing text, improving sample efficiency.</description>
-    </item>
-    <item>
-      <title>Paper: Safe Deployment-Time Learning from Untrusted Users</title>
-      <link>https://arxiv.org/abs/2612.13633v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13633v1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers demonstrate that AI agents learning from user input are vulnerable to adversarial attacks, providing a critical warning for developers building interactive, self-improving systems.</description>
-    </item>
-    <item>
-      <title>Paper: Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings</title>
-      <link>https://arxiv.org/abs/2612.13575v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13575v1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors present a new embedding technique that offloads parameters to memory more efficiently, allowing for larger, more capable LLMs without needing proportional increases in accelerator memory.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 7, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-07</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-07</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates highlight a shift toward increased regulatory oversight, enterprise-focused AI integration, and specialized hardware development. Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks · OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google · OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect · OpenAI acquires Odessia, travel startup created by Sonder founder · Singapore Airlines elevates travel &amp; work with OpenAI technology</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 10, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-10</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers advancements in model performance, infrastructure management, and the complex geopolitical and environmental challenges facing the AI industry. Anthropic launches new Claude Fable and Mythos 5.2 models · Innovating with AI in the special chemicals industry · Control Room: A central system to track and stop model workloads across our research infrastructure · CodeRabbit scales agentic software development and ships 20x more · Meta releases Muse Ember, a new lightweight model for agent execution</description>
     </item>
   </channel>
 </rss>
