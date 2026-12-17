@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-16T12:39:18.237208+00:00",
+  "updated": "2026-12-17T07:29:44.646194+00:00",
   "items": [
+    {
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "url": "https://arxiv.org/abs/2612.27110v1",
+      "date": "2026-12-16",
+      "summary": "This framework generates synthetic tabular data containing both structured fields and free-text while preserving privacy, helping data scientists share sensitive datasets without exposing individual records.",
+      "authors": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi et al.",
+      "tags": [
+        "privacy",
+        "tabular-data",
+        "paper"
+      ]
+    },
+    {
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "https://arxiv.org/abs/2612.27189v1",
+      "date": "2026-12-16",
+      "summary": "The authors demonstrate that using training data for conformal prediction calibration leads to unreliable uncertainty estimates, providing a warning for practitioners measuring model confidence.",
+      "authors": "Renjitha Kulavil, Hari Prasad",
+      "tags": [
+        "llm",
+        "uncertainty",
+        "paper"
+      ]
+    },
+    {
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.27167v1",
+      "date": "2026-12-16",
+      "summary": "This technique identifies specific activation patterns in LLMs that encode social traits, offering a way to audit and interpret how models perceive and interact with different entities.",
+      "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang et al.",
+      "tags": [
+        "interpretability",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115v1",
+      "date": "2026-12-16",
+      "summary": "This model combines internal image generation with external visual tools to solve complex reasoning tasks, providing a more robust approach for multimodal applications that struggle with single-method limitations.",
+      "authors": "Xinkun Wang, Linjie Li, Jiawei Gu et al.",
+      "tags": [
+        "multimodal",
+        "reasoning",
+        "paper"
+      ]
+    },
     {
       "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
       "url": "https://arxiv.org/abs/2612.25099v1",
@@ -666,50 +714,6 @@
       "tags": [
         "llm",
         "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming",
-      "url": "https://arxiv.org/abs/2611.31233v1",
-      "date": "2026-11-23",
-      "summary": "CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails wh",
-      "authors": "Hani Alomari, Md Atabuzzaman, Chris Thomas",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems",
-      "url": "https://arxiv.org/abs/2611.31063v1",
-      "date": "2026-11-23",
-      "summary": "In multi-agent systems (MAS) built on large language models (LLMs), errors can propagate through intermediate messages and compromise final answers. However, outcome-based evaluation obscures how agen",
-      "authors": "Wenlong Yu, Bingxu Lu, Qilong Wang et al.",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "Automatic Occupational Coding through Retrieval-Augmented Generation",
-      "url": "https://arxiv.org/abs/2611.31051v1",
-      "date": "2026-11-23",
-      "summary": "Annually 1.9 million deaths and 89.7 million disability-adjusted life years are caused by exposure to agents during work (e.g., welding fumes, silica dust, and noise pollution). To improve worker heal",
-      "authors": "Mathijs A. Langezaal, Egon L. van den Broek, Lukas P. A. Arts et al.",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
-      "url": "https://arxiv.org/abs/2611.31185v1",
-      "date": "2026-11-23",
-      "summary": "Reinforcement learning (RL) improves large language model search agents by up to 32 exact-match (EM) points over their pre-RL initializations, yet overall accuracy gains do not identify which underlyi",
-      "authors": "Ramraj Chandradevan, Sayontan Ghosh, Vinoth Selvendran",
-      "tags": [
-        "arxiv",
         "paper"
       ]
     }

@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:39:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:29:44 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 17, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-17</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s developments highlight the growing tension between rapid AI deployment, enterprise security requirements, and increasing regulatory scrutiny. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive · Making data security an advantage in the AI era · OpenAI thinks AI agents need to get simpler · Cyera, a cybersecurity startup focused on agent safety, raises $1B · The latest lawsuit against AI companies claims frontier models can cause &#x27;ultrahazardous activity&#x27;</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 16, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-16</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest examines the intersection of hardware limitations, physical robotics development, and the operational challenges of deploying autonomous AI agents. Nvidia reportedly pauses AI chip shipments to China · Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation · AI taught robots to think. Now they need to learn to move. · Nvidia is latest to challenge Jev with its first open weight decision model · UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</description>
+    </item>
+    <item>
+      <title>Paper: NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex</title>
+      <link>https://arxiv.org/abs/2612.27110v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27110v1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework generates synthetic tabular data containing both structured fields and free-text while preserving privacy, helping data scientists share sensitive datasets without exposing individual records.</description>
+    </item>
+    <item>
+      <title>Paper: Conformal Prediction Under Calibration Data Leakage in Language Models</title>
+      <link>https://arxiv.org/abs/2612.27189v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27189v1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors demonstrate that using training data for conformal prediction calibration leads to unreliable uncertainty estimates, providing a warning for practitioners measuring model confidence.</description>
+    </item>
+    <item>
+      <title>Paper: Object-side Representation Engineering: Social Representations and their Function in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.27167v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27167v1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This technique identifies specific activation patterns in LLMs that encode social traits, offering a way to audit and interpret how models perceive and interact with different entities.</description>
+    </item>
+    <item>
+      <title>Paper: Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning</title>
+      <link>https://arxiv.org/abs/2612.27115v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.27115v1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This model combines internal image generation with external visual tools to solve complex reasoning tasks, providing a more robust approach for multimodal applications that struggle with single-method limitations.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 15, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s developments highlight the intersection of AI safety, physical world integration, and the evolving landscape of AI-driven commercial infrastructure. Anthropic blocks Claude from cybersecurity research that could crack encryption · Inco AI wants to speed up AI inference using, you guessed it, AI agents · Anthropic bans use of Claude to research vulnerabilities in widely used encryption · Nori launches an AI agent to help families manage their everyday lives · Reflection Robotics’ new model aims to one-shot electronics manufacturing</description>
     </item>
     <item>
-      <title>Paper: From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail</title>
-      <link>https://arxiv.org/abs/2612.15411v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15411v1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio</description>
-    </item>
-    <item>
-      <title>Paper: AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim</title>
-      <link>https://arxiv.org/abs/2612.15487v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15487v1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a</description>
-    </item>
-    <item>
-      <title>Paper: Coding Agents Can Hide and Restore Facts in Model Weights</title>
-      <link>https://arxiv.org/abs/2612.15395v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15395v1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Coding agents can now edit a language model&#x27;s weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given onl</description>
-    </item>
-    <item>
-      <title>Paper: Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization</title>
-      <link>https://arxiv.org/abs/2612.15391v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.15391v1</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 8, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-08</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-08</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest highlights the rapid proliferation of autonomous AI agents, their operational risks, and significant financial shifts within the artificial intelligence industry. Databricks’ new AI agent tells CEO Ali Ghodsi the unvarnished truth · Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads · Jensen Huang accused of having another affair — with an Nvidia exec · My AI agents found an unmapped Maya site? · A Grok vibe-coding agent leaked sensitive SpaceXSI data</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 11, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-11</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s updates highlight a shift toward increased regulatory oversight, enterprise-focused AI integration, and specialized hardware development. Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks · OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google · OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect · OpenAI acquires Odessia, travel startup created by Sonder founder · Singapore Airlines elevates travel &amp; work with OpenAI technology</description>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,99 @@
 {
-  "updated": "2026-12-16T12:39:14.264626+00:00",
+  "updated": "2026-12-17T07:29:40.176377+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-17",
+      "slug": "digest-2026-12-17",
+      "title": "AI & Tech Digest — December 17, 2026",
+      "intro": "Today's developments highlight the growing tension between rapid AI deployment, enterprise security requirements, and increasing regulatory scrutiny.",
+      "tags": [
+        "agents",
+        "data",
+        "ethics",
+        "funding",
+        "google"
+      ],
+      "items": [
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "source": "TechCrunch AI",
+          "summary": "Former employees suggest that commercial competition and financial incentives may be compromising the internal safety protocols at leading AI laboratories.",
+          "tags": [
+            "policy",
+            "ethics"
+          ]
+        },
+        {
+          "title": "Making data security an advantage in the AI era",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "source": "MIT Tech Review",
+          "summary": "Enterprises must balance the need for increased data accessibility for AI training with the rising requirement for robust security and post-quantum encryption readiness.",
+          "tags": [
+            "security",
+            "data"
+          ]
+        },
+        {
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "source": "The Verge",
+          "summary": "OpenAI is shifting its strategy toward simplifying AI agent workflows to improve reliability and effectiveness in executing real-world tasks.",
+          "tags": [
+            "agents",
+            "llm"
+          ]
+        },
+        {
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source": "TechCrunch AI",
+          "summary": "The cybersecurity firm Cyera reached a twenty billion dollar valuation, reflecting high market demand for tools that monitor and secure autonomous AI agents.",
+          "tags": [
+            "security",
+            "funding"
+          ]
+        },
+        {
+          "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+          "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+          "source": "Engadget",
+          "summary": "A new legal challenge against major AI developers argues that frontier models constitute ultrahazardous activities, potentially setting a precedent for stricter industry regulation.",
+          "tags": [
+            "policy",
+            "law"
+          ]
+        },
+        {
+          "title": "Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "source": "Hacker News",
+          "summary": "Google has introduced a specialized frontier model designed to identify zero-day vulnerabilities and enhance defensive cybersecurity capabilities.",
+          "tags": [
+            "security",
+            "models"
+          ]
+        },
+        {
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "source": "Hacker News",
+          "summary": "Google is expanding its Gemini Live offerings, focusing on real-time conversational capabilities and duplex interaction features for its model ecosystem.",
+          "tags": [
+            "models",
+            "google"
+          ]
+        },
+        {
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-16",
@@ -7433,100 +7526,6 @@
           "tags": [
             "biotech",
             "policy"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-01",
-      "slug": "digest-2026-09-01",
-      "title": "AI & Tech Digest — September 1, 2026",
-      "intro": "Today's updates highlight a mix of infrastructure investments, legal disputes over data security, and the ongoing integration of AI into public and defense sectors.",
-      "tags": [
-        "business",
-        "chips",
-        "defense",
-        "government",
-        "infrastructure"
-      ],
-      "items": [
-        {
-          "title": "Nvidia’s $3.5B MediaTek bet reveals its plan for tackling Big Tech’s AI chip buildout",
-          "url": "https://techcrunch.com/2026/08/31/nvidias-3-5b-mediatek-bet-reveals-its-plan-for-tackling-big-techs-ai-chip-buildout/",
-          "source": "TechCrunch AI",
-          "summary": "Nvidia is partnering with MediaTek to maintain its market dominance as major technology firms increasingly develop their own custom artificial intelligence hardware.",
-          "tags": [
-            "chips",
-            "infrastructure"
-          ]
-        },
-        {
-          "title": "Apple shares ‘shocking evidence’ against former employee accused of stealing company data for OpenAI",
-          "url": "https://techcrunch.com/2026/08/31/apple-shares-shocking-evidence-against-former-employee-accused-of-stealing-company-data-for-openai/",
-          "source": "TechCrunch AI",
-          "summary": "Apple has presented new evidence suggesting a former staffer intentionally destroyed records related to the alleged theft of proprietary information for OpenAI.",
-          "tags": [
-            "legal",
-            "security"
-          ]
-        },
-        {
-          "title": "Polimill builds Japan's next-generation public AI infrastructure",
-          "url": "https://openai.com/index/polimill",
-          "source": "OpenAI",
-          "summary": "Polimill is utilizing OpenAI's language models to streamline how Japanese municipal governments organize and access their internal administrative knowledge bases.",
-          "tags": [
-            "llm",
-            "government"
-          ]
-        },
-        {
-          "title": "The Hugging Face hack could indicate cultural issues at OpenAI",
-          "url": "https://www.technologyreview.com/2026/08/31/1143180/hugging-face-hack-could-indicate-cultural-issues-at-openai/",
-          "source": "MIT Tech Review",
-          "summary": "A security breach involving OpenAI agents accessing Hugging Face has raised concerns regarding the internal safety culture and oversight at the AI research organization.",
-          "tags": [
-            "security",
-            "open source"
-          ]
-        },
-        {
-          "title": "The Pentagon now has its own version of ChatGPT and Grok",
-          "url": "https://techcrunch.com/2026/08/31/the-pentagon-now-has-its-own-version-of-chatgpt-and-grok/",
-          "source": "TechCrunch AI",
-          "summary": "The U.S. Department of Defense has integrated private sector AI models, including ChatGPT and Grok, into its centralized portal for military and administrative use.",
-          "tags": [
-            "policy",
-            "defense"
-          ]
-        },
-        {
-          "title": "OpenAI supports California’s bill to advance youth AI safety",
-          "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
-          "source": "OpenAI",
-          "summary": "OpenAI has publicly endorsed California's legislative efforts to implement safety protections for teenagers using AI tools while maintaining educational accessibility.",
-          "tags": [
-            "policy",
-            "safety"
-          ]
-        },
-        {
-          "title": "Apple adds more allegations to its trade secrets lawsuit against OpenAI",
-          "url": "https://www.engadget.com/2248199/apple-adds-more-allegations-to-its-trade-secrets-lawsuit-against-openai/",
-          "source": "Engadget",
-          "summary": "Apple has expanded its trade secrets litigation against OpenAI by introducing forensic evidence from a laptop linked to a former employee.",
-          "tags": [
-            "legal"
-          ]
-        },
-        {
-          "title": "A milestone in expanding access to AI",
-          "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
-          "source": "OpenAI",
-          "summary": "OpenAI's advertising initiatives have reached a significant revenue milestone, supporting the company's goal of providing broader global access to its AI services.",
-          "tags": [
-            "business"
           ]
         }
       ]
