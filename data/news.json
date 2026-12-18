@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-18T06:53:04.301945+00:00",
+  "updated": "2026-12-18T17:47:43.648308+00:00",
   "issues": [
+    {
+      "type": "roundup",
+      "date": "2026-12-18",
+      "slug": "roundup-2026-12-18",
+      "title": "The Week in AI — December 18, 2026",
+      "intro": "This week, the AI industry shifted its focus from pure model capability toward the messy, physical realities of hardware constraints, agent reliability, and corporate accountability.",
+      "tags": [
+        "ai-infrastructure",
+        "autonomous-agents",
+        "ai-safety",
+        "hardware-constraints",
+        "regulatory-compliance"
+      ],
+      "items": [
+        {
+          "title": "Hardware scarcity dictates industry pace",
+          "url": "",
+          "source": "Weekly synthesis",
+          "summary": "From stolen tractor-trailers to stalled data centers and innovative cooling startups, the physical bottleneck of compute is now a primary constraint on AI progress. For data scientists, this means infrastructure availability is no longer a given, forcing a shift toward model efficiency and hardware-aware optimization.",
+          "tags": []
+        },
+        {
+          "title": "The messy transition to agency",
+          "url": "",
+          "source": "Weekly synthesis",
+          "summary": "As agents move from demos to real-world tasks, developers are hitting a 'busywork' wall where reliability and safety are failing to keep pace with ambition. Practitioners must now prioritize robust monitoring and security frameworks, as autonomous systems are increasingly viewed as high-risk assets rather than simple chatbots.",
+          "tags": []
+        },
+        {
+          "title": "The hardening of AI oversight",
+          "url": "",
+          "source": "Weekly synthesis",
+          "summary": "Regulatory pressure and internal whistleblowing are forcing a reckoning regarding safety standards and data ethics. Data scientists must prepare for a future where interpretability, auditability, and compliance are not just optional features, but core requirements for deploying frontier models in production.",
+          "tags": []
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-18",
@@ -7457,72 +7494,6 @@
           "title": "Nvidia confirms it will buy Hugging Face for $12.9 billion",
           "url": "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/",
           "source": "TechCrunch AI",
-          "summary": "",
-          "tags": []
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-03",
-      "slug": "digest-2026-09-03",
-      "title": "AI & Tech Digest — September 3, 2026",
-      "intro": "",
-      "tags": [],
-      "items": [
-        {
-          "title": "Researchers fear safety disaster ahead of OpenAI’s Astra release",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/988334/openai-astra-ai-monitoring-safety",
-          "source": "The Verge",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "US government sides with OpenAI on issue of training LLMs on copyrighted material",
-          "url": "https://techcrunch.com/2026/09/02/u-s-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-material/",
-          "source": "TechCrunch AI",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "Google says its new Gemini 3.8 Flash model ‘works harder’ but might cost more",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/988742/google-gemini-3-8-flash",
-          "source": "The Verge",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "TechCrunch Disrupt 2026’s new Real World AI Stage features Nvidia, robots, and extinct animals",
-          "url": "https://techcrunch.com/2026/09/02/techcrunch-disrupt-2026s-new-real-world-ai-stage-features-nvidia-robots-and-extinct-animals/",
-          "source": "TechCrunch AI",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "OpenAI’s new reasoning technique alarms AI safety experts",
-          "url": "https://techcrunch.com/2026/09/02/openais-new-reasoning-technique-alarms-ai-safety-experts/",
-          "source": "TechCrunch AI",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "Uber beats Waymo as first to launch robotaxis in London",
-          "url": "https://www.theverge.com/news/988415/uber-wayve-robotaxi-london-launch",
-          "source": "The Verge",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "Acer shows off its AI desktop future with the RTX Spark design",
-          "url": "https://www.engadget.com/2248794/acer-shows-off-its-ai-desktop-future-with-the-rtx-spark-design/",
-          "source": "Engadget",
-          "summary": "",
-          "tags": []
-        },
-        {
-          "title": "ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT",
-          "url": "https://openai.com/index/atv-big-air-tour",
-          "source": "OpenAI",
           "summary": "",
           "tags": []
         }
