@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:29:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:53:06 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 18, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-18</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the intersection of AI hardware security, emerging model capabilities, and the growing influence of voice-driven automation. Police found $200 million worth of NVIDIA chips in stolen tractor-trailers · Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it · Nvidia’s board told to testify publicly about chip smuggling next year · Mistral takes aim at China’s open AI dominance with two new models · People are going viral turning GPT-6.3 Astra into a surveillance machine</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 17, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-17</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the growing tension between rapid AI deployment, enterprise security requirements, and increasing regulatory scrutiny. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive · Making data security an advantage in the AI era · OpenAI thinks AI agents need to get simpler · Cyera, a cybersecurity startup focused on agent safety, raises $1B · The latest lawsuit against AI companies claims frontier models can cause &#x27;ultrahazardous activity&#x27;</description>
+    </item>
+    <item>
+      <title>Paper: On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
+      <link>https://arxiv.org/abs/2612.29450v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29450v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors evaluate techniques for shrinking large text embeddings to save storage and speed up search, introducing a new method that keeps semantic relationships intact.</description>
+    </item>
+    <item>
+      <title>Paper: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</title>
+      <link>https://arxiv.org/abs/2612.29447v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29447v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper introduces a training approach for sparse AI models that dynamically adjusts optimization to prevent performance loss, making efficient, lightweight representations easier to learn.</description>
+    </item>
+    <item>
+      <title>Paper: Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</title>
+      <link>https://arxiv.org/abs/2612.29398v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29398v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers provide a mathematical framework to explain why human-AI teams often fail to outperform their best individual member due to the complexities of mutual adaptation.</description>
+    </item>
+    <item>
+      <title>Paper: Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility</title>
+      <link>https://arxiv.org/abs/2612.29395v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.29395v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This work uses causal modeling to define and verify whether autonomous AI agents act in the best interest of their users, providing a framework for external auditing.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 16, 2026</title>
@@ -169,34 +204,6 @@
       <description>World Mechanics launches with $30 million to peer inside the AI that powers robots · Reflection Robotics’ new model aims to one-shot electronics manufacturing · Theta – A foundation model trained on neural network weights directly · How Mazda and OpenAI are rethinking automotive design with Astra · As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</description>
     </item>
     <item>
-      <title>Paper: MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
-      <link>https://arxiv.org/abs/2612.17347v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17347v1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This benchmark evaluates how well multimodal agents can reason across multiple images, helping developers build systems that handle complex visual search tasks more effectively.</description>
-    </item>
-    <item>
-      <title>Paper: AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems</title>
-      <link>https://arxiv.org/abs/2612.17228v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17228v1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>AgentOpt is a tool that helps data scientists balance performance and cost by identifying the optimal combination of LLMs for complex agent workflows.</description>
-    </item>
-    <item>
-      <title>Paper: Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans</title>
-      <link>https://arxiv.org/abs/2612.17326v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17326v1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework maps the cognitive load of human-tool interactions, offering insights for designing better interfaces that support human information processing.</description>
-    </item>
-    <item>
-      <title>Paper: PhysHow: Grounding Procedural Knowledge into Physical Experience</title>
-      <link>https://arxiv.org/abs/2612.17324v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.17324v1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>PhysHow bridges the gap between written instructions and physical reality by grounding procedural knowledge in simulations, enabling robots to learn real-world constraints.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 9, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-09</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-09</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers leadership shifts at Nvidia, new model releases from Google, and increased regulatory scrutiny of the semiconductor industry. Jensen Huang’s exit puts Nvidia’s support for open source in question · Nectar launches an AI agent to automate creator discovery and outreach for brands · How Amplitude ships product improvements in 1–2 days with OpenAI · Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit · Gemini 4 Hydrogen</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 12, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-12</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest highlights the rapid proliferation of autonomous AI agents, their operational risks, and significant financial shifts within the artificial intelligence industry. Databricks’ new AI agent tells CEO Ali Ghodsi the unvarnished truth · Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads · Jensen Huang accused of having another affair — with an Nvidia exec · My AI agents found an unmapped Maya site? · A Grok vibe-coding agent leaked sensitive SpaceXSI data</description>
     </item>
   </channel>
 </rss>

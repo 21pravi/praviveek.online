@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-17T07:29:44.646194+00:00",
+  "updated": "2026-12-18T06:53:06.032013+00:00",
   "items": [
+    {
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450v1",
+      "date": "2026-12-17",
+      "summary": "The authors evaluate techniques for shrinking large text embeddings to save storage and speed up search, introducing a new method that keeps semantic relationships intact.",
+      "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al.",
+      "tags": [
+        "embeddings",
+        "compression",
+        "paper"
+      ]
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "date": "2026-12-17",
+      "summary": "This paper introduces a training approach for sparse AI models that dynamically adjusts optimization to prevent performance loss, making efficient, lightweight representations easier to learn.",
+      "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.",
+      "tags": [
+        "representation learning",
+        "optimization",
+        "paper"
+      ]
+    },
+    {
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "url": "https://arxiv.org/abs/2612.29398v1",
+      "date": "2026-12-17",
+      "summary": "The researchers provide a mathematical framework to explain why human-AI teams often fail to outperform their best individual member due to the complexities of mutual adaptation.",
+      "authors": "Matthew Gombolay",
+      "tags": [
+        "human-ai interaction",
+        "game theory",
+        "paper"
+      ]
+    },
+    {
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "url": "https://arxiv.org/abs/2612.29395v1",
+      "date": "2026-12-17",
+      "summary": "This work uses causal modeling to define and verify whether autonomous AI agents act in the best interest of their users, providing a framework for external auditing.",
+      "authors": "Sebastian Benthall",
+      "tags": [
+        "ai safety",
+        "causal inference",
+        "paper"
+      ]
+    },
     {
       "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
       "url": "https://arxiv.org/abs/2612.27110v1",
@@ -666,54 +714,6 @@
       "tags": [
         "decision-trees",
         "interpretability",
-        "paper"
-      ]
-    },
-    {
-      "title": "Leto: Utility-Centric Agent Memory",
-      "url": "https://arxiv.org/abs/2611.33005v1",
-      "date": "2026-11-24",
-      "summary": "This paper introduces a memory system for LLM agents that prioritizes information based on its actual utility for future responses rather than just recording past conversation history.",
-      "authors": "Shuguang Chen, Salman Paracha",
-      "tags": [
-        "llm",
-        "agents",
-        "paper"
-      ]
-    },
-    {
-      "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
-      "url": "https://arxiv.org/abs/2611.32954v1",
-      "date": "2026-11-24",
-      "summary": "LoomKV enables lossless compression of KV caches for LLM serving, allowing for more efficient memory usage across GPUs and SSDs without sacrificing model output quality.",
-      "authors": "Wentao Zhu, Ziao Sheng, Peng Deng et al.",
-      "tags": [
-        "llm",
-        "inference",
-        "paper"
-      ]
-    },
-    {
-      "title": "CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies",
-      "url": "https://arxiv.org/abs/2611.33148v1",
-      "date": "2026-11-24",
-      "summary": "The authors demonstrate that long-horizon agents can be effectively trained using only teacher actions, bypassing the need for proprietary chain-of-thought data from closed models.",
-      "authors": "Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano",
-      "tags": [
-        "distillation",
-        "reinforcement learning",
-        "paper"
-      ]
-    },
-    {
-      "title": "Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges",
-      "url": "https://arxiv.org/abs/2611.33065v1",
-      "date": "2026-11-24",
-      "summary": "The researchers developed a framework to identify and mitigate human-aligned biases in LLM-based evaluators, improving the reliability of automated model assessment pipelines.",
-      "authors": "Hamin Koo, Chanjoo Jung, Fangzhao Wu et al.",
-      "tags": [
-        "llm",
-        "evaluation",
         "paper"
       ]
     }

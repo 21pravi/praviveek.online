@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-17T07:29:40.176377+00:00",
+  "updated": "2026-12-18T06:53:04.301945+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-18",
+      "slug": "digest-2026-12-18",
+      "title": "AI & Tech Digest — December 18, 2026",
+      "intro": "Today's digest covers the intersection of AI hardware security, emerging model capabilities, and the growing influence of voice-driven automation.",
+      "tags": [
+        "agents",
+        "automation",
+        "business",
+        "chips",
+        "llm"
+      ],
+      "items": [
+        {
+          "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+          "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+          "source": "Engadget",
+          "summary": "The theft of high-value hardware highlights the increasing physical security risks associated with the global scarcity of advanced AI computing components.",
+          "tags": [
+            "chips",
+            "security"
+          ]
+        },
+        {
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source": "TechCrunch AI",
+          "summary": "Thinking Machines has released its long-awaited real-time AI model, marking a significant milestone for the company following a period of operational instability.",
+          "tags": [
+            "llm"
+          ]
+        },
+        {
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "source": "TechCrunch AI",
+          "summary": "Nvidia executives face upcoming public testimony as regulators investigate allegations of unauthorized chip exports reaching restricted markets.",
+          "tags": [
+            "policy",
+            "chips"
+          ]
+        },
+        {
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "source": "TechCrunch AI",
+          "summary": "Mistral is expanding its open-weight model portfolio to provide efficient alternatives that compete directly with existing AI offerings in the Chinese market.",
+          "tags": [
+            "open source",
+            "llm"
+          ]
+        },
+        {
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "source": "The Verge",
+          "summary": "Viral demonstrations of advanced vision models highlight growing privacy concerns regarding their ability to interpret sensitive visual data from everyday environments.",
+          "tags": [
+            "privacy",
+            "multimodal"
+          ]
+        },
+        {
+          "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+          "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+          "source": "Engadget",
+          "summary": "Anthropic has updated its chatbot to include real-time translation and expanded voice interaction capabilities to improve accessibility and user workflow.",
+          "tags": [
+            "llm"
+          ]
+        },
+        {
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "source": "TechCrunch AI",
+          "summary": "Pocket is scaling its hardware and software business as it prepares to integrate autonomous agents into its professional automation platform.",
+          "tags": [
+            "agents",
+            "business"
+          ]
+        },
+        {
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "source": "TechCrunch AI",
+          "summary": "Claude's new voice-activated features enable users to automate administrative tasks and facilitate real-time multilingual communication.",
+          "tags": [
+            "llm",
+            "automation"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-17",
@@ -7431,102 +7525,6 @@
           "source": "OpenAI",
           "summary": "",
           "tags": []
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-02",
-      "slug": "digest-2026-09-02",
-      "title": "AI & Tech Digest — September 2, 2026",
-      "intro": "Today's updates focus on OpenAI's security challenges and model releases, alongside new enterprise integrations and Anthropic's pricing adjustments.",
-      "tags": [
-        "biotech",
-        "enterprise",
-        "governance",
-        "healthcare",
-        "integration"
-      ],
-      "items": [
-        {
-          "title": "Anthropic launches Claude Fable 5.1 and says it’s up to 45 percent cheaper for agentic work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/987830/anthropic-claude-fable-mythos-5-1",
-          "source": "The Verge",
-          "summary": "Anthropic has released updated models that offer improved performance for agentic workflows while significantly reducing operational costs for developers.",
-          "tags": [
-            "llm",
-            "pricing"
-          ]
-        },
-        {
-          "title": "OpenAI’s Astra model is on the way — and very good at breaking into computer systems",
-          "url": "https://techcrunch.com/2026/09/01/open-ais-astra-model-is-on-the-way-and-very-good-at-breaking-into-computer-systems/",
-          "source": "TechCrunch AI",
-          "summary": "OpenAI is detailing the safety protocols implemented for its upcoming Astra model, which possesses advanced capabilities for interacting with computer systems.",
-          "tags": [
-            "llm",
-            "security"
-          ]
-        },
-        {
-          "title": "Apple shares ‘shocking evidence’ against former employee accused of stealing company data for OpenAI",
-          "url": "https://techcrunch.com/2026/08/31/apple-shares-shocking-evidence-against-former-employee-accused-of-stealing-company-data-for-openai/",
-          "source": "TechCrunch AI",
-          "summary": "Apple has presented new evidence in its legal case against a former staffer accused of misappropriating proprietary data for use by OpenAI.",
-          "tags": [
-            "policy",
-            "legal"
-          ]
-        },
-        {
-          "title": "ChatGPT Health adds Epic integration for clinicians to import patient data",
-          "url": "https://techcrunch.com/2026/09/01/chatgpt-health-adds-epic-integration-for-clinicians-to-import-patient-data/",
-          "source": "TechCrunch AI",
-          "summary": "Clinicians can now integrate electronic health records directly into ChatGPT to streamline patient data analysis and improve clinical workflows.",
-          "tags": [
-            "healthcare",
-            "integration"
-          ]
-        },
-        {
-          "title": "OpenAI delayed its new model’s development after the Hugging Face hack",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/987695/openai-astra-unreleased-model-cybersecurity-delay",
-          "source": "The Verge",
-          "summary": "OpenAI postponed the rollout of its Astra model suite to prioritize security enhancements following a significant breach involving an unreleased model.",
-          "tags": [
-            "security",
-            "llm"
-          ]
-        },
-        {
-          "title": "How law firm Gilbert + Tobin governs and scales AI with OpenAI",
-          "url": "https://openai.com/index/gilbert-tobin",
-          "source": "OpenAI",
-          "summary": "Law firm Gilbert + Tobin is utilizing structured governance frameworks and human oversight to scale the deployment of enterprise AI tools.",
-          "tags": [
-            "enterprise",
-            "governance"
-          ]
-        },
-        {
-          "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
-          "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
-          "source": "OpenAI",
-          "summary": "Healthcare providers now have the ability to link EHR systems to ChatGPT, allowing for more secure access to patient information and medical research.",
-          "tags": [
-            "healthcare",
-            "integration"
-          ]
-        },
-        {
-          "title": "The Download: engineered microbes for crops, and OpenAI’s culture problem",
-          "url": "https://www.technologyreview.com/2026/09/01/1143199/the-download-engineered-microbes-openai-safety-culture/",
-          "source": "MIT Tech Review",
-          "summary": "Recent reports highlight broader industry concerns regarding OpenAI's internal culture alongside advancements in agricultural biotechnology.",
-          "tags": [
-            "biotech",
-            "policy"
-          ]
         }
       ]
     }
