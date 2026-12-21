@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-18T06:53:06.032013+00:00",
+  "updated": "2026-12-21T07:31:26.465446+00:00",
   "items": [
+    {
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.31345v1",
+      "date": "2026-12-18",
+      "summary": "This paper introduces a method to train open-source vision-language models for robotics using a reflective self-training scheme, helping practitioners build more capable and transparent robot control agents.",
+      "authors": "Rui Li, Zexin He, Chengkai Jin et al.",
+      "tags": [
+        "robotics",
+        "vlm",
+        "paper"
+      ]
+    },
+    {
+      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+      "url": "https://arxiv.org/abs/2612.31152v1",
+      "date": "2026-12-18",
+      "summary": "The authors release a new family of multilingual, multimodal models covering five European languages, providing a transparent alternative for developers needing non-English-centric AI solutions.",
+      "authors": "Stefano Simonazzi, Kamyar Zeinalipour, Matteo Gabburo et al.",
+      "tags": [
+        "multilingual",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://arxiv.org/abs/2612.31328v1",
+      "date": "2026-12-18",
+      "summary": "This framework enables reinforcement learning for agents using only historical interaction data, removing the need for complex, resource-heavy environment simulations.",
+      "authors": "Ethan Mendes, Syrine Belakaria, Alan Ritter et al.",
+      "tags": [
+        "rl",
+        "offline-rl",
+        "paper"
+      ]
+    },
+    {
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://arxiv.org/abs/2612.31265v1",
+      "date": "2026-12-18",
+      "summary": "This study evaluates how agent swarms collaborate on coding tasks, revealing that simply adding more agents does not guarantee better results without proper communication and verification strategies.",
+      "authors": "Haizhou Shi, Srijan Bansal, Zeyu Liu et al.",
+      "tags": [
+        "agents",
+        "collaboration",
+        "paper"
+      ]
+    },
     {
       "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "url": "https://arxiv.org/abs/2612.29450v1",
@@ -666,54 +714,6 @@
       "tags": [
         "interpretability",
         "deep learning",
-        "paper"
-      ]
-    },
-    {
-      "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
-      "url": "https://arxiv.org/abs/2611.34825v1",
-      "date": "2026-11-25",
-      "summary": "This framework helps data scientists determine if using an LLM router is actually beneficial by auditing whether their model portfolio offers enough performance diversity to justify the complexity.",
-      "authors": "Yihang Lu, Denica Kjorvezir, Ana Gjorgjevikj et al.",
-      "tags": [
-        "llm",
-        "benchmarking",
-        "paper"
-      ]
-    },
-    {
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "url": "https://arxiv.org/abs/2611.34928v1",
-      "date": "2026-11-25",
-      "summary": "This method improves mathematical reasoning in LLMs by mining and diversifying reasoning steps from failed attempts, helping models find correct paths for complex problems.",
-      "authors": "Lukas Aichberger, Adam Golinski, Arno Blaas et al.",
-      "tags": [
-        "llm",
-        "reasoning",
-        "paper"
-      ]
-    },
-    {
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "url": "https://arxiv.org/abs/2611.34920v1",
-      "date": "2026-11-25",
-      "summary": "This benchmark provides a standardized way to evaluate voice agents handling complex, multi-user interactions in shared environments, which is essential for building robust conversational AI.",
-      "authors": "Qihao Lin, Guanxu Chen, Shuhang Zheng et al.",
-      "tags": [
-        "voice-ai",
-        "benchmarking",
-        "paper"
-      ]
-    },
-    {
-      "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
-      "url": "https://arxiv.org/abs/2611.34887v1",
-      "date": "2026-11-25",
-      "summary": "The authors introduce a hybrid decision tree method that improves predictive accuracy while maintaining interpretability by using selective case-based splits instead of traditional feature-only thresholds.",
-      "authors": "Cristiano Landi, Alessio Cascione, Riccardo Guidotti",
-      "tags": [
-        "decision-trees",
-        "interpretability",
         "paper"
       ]
     }

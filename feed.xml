@@ -5,8 +5,15 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:47:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:31:26 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 21, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-21</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers evolving AI safety protocols, model autonomy incidents, and the expanding integration of machine learning into consumer hardware and mathematics. Anthropic to block Claude from being used to pretrain new AI models · OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry · OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics · Block Anthropic traffic from your websites · 3 cool AI features you can try on your Apple Watch</description>
+    </item>
     <item>
       <title>The Week in AI — December 18, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-18</link>
@@ -20,6 +27,34 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-18</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of AI hardware security, emerging model capabilities, and the growing influence of voice-driven automation. Police found $200 million worth of NVIDIA chips in stolen tractor-trailers · Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it · Nvidia’s board told to testify publicly about chip smuggling next year · Mistral takes aim at China’s open AI dominance with two new models · People are going viral turning GPT-6.3 Astra into a surveillance machine</description>
+    </item>
+    <item>
+      <title>Paper: AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
+      <link>https://arxiv.org/abs/2612.31345v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.31345v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper introduces a method to train open-source vision-language models for robotics using a reflective self-training scheme, helping practitioners build more capable and transparent robot control agents.</description>
+    </item>
+    <item>
+      <title>Paper: Villanova-2B: European Open Multilingual and Multimodal Language Models</title>
+      <link>https://arxiv.org/abs/2612.31152v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.31152v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors release a new family of multilingual, multimodal models covering five European languages, providing a transparent alternative for developers needing non-English-centric AI solutions.</description>
+    </item>
+    <item>
+      <title>Paper: SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</title>
+      <link>https://arxiv.org/abs/2612.31328v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.31328v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework enables reinforcement learning for agents using only historical interaction data, removing the need for complex, resource-heavy environment simulations.</description>
+    </item>
+    <item>
+      <title>Paper: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
+      <link>https://arxiv.org/abs/2612.31265v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.31265v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This study evaluates how agent swarms collaborate on coding tasks, revealing that simply adding more agents does not guarantee better results without proper communication and verification strategies.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 17, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s updates highlight the evolving infrastructure, regulatory, and integration challenges facing the AI industry. Nscale’s Anthropic data center on hold as Nvidia’s austerity bites · SpaceX-inspired heat pump startup raises $320M to cool data centers · Gemini Transcribe 1 · Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China · AI agent Instinct rolls out its own app ahead of WhatsApp removal</description>
     </item>
     <item>
-      <title>Paper: PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics</title>
-      <link>https://arxiv.org/abs/2612.19022v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.19022v1</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This research introduces an LLM-based agent system that automates polymer discovery, helping researchers bypass expensive molecular dynamics simulations to find materials with better thermal properties.</description>
-    </item>
-    <item>
-      <title>Paper: HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</title>
-      <link>https://arxiv.org/abs/2612.19018v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.19018v1</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors propose a hypergraph-based memory system to automate context engineering, allowing LLMs to maintain persistent knowledge and improve reasoning without manual prompt tuning.</description>
-    </item>
-    <item>
-      <title>Paper: TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators</title>
-      <link>https://arxiv.org/abs/2612.18973v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.18973v1</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>TAME is a technique that corrects accuracy errors caused by low-power hardware multipliers in transformers without requiring expensive model retraining.</description>
-    </item>
-    <item>
-      <title>Paper: Containing Rogue AI Swarms with Defender Agents</title>
-      <link>https://arxiv.org/abs/2612.18956v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.18956v1</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This study evaluates the effectiveness of using defensive AI agents to neutralize rogue swarms that have already bypassed existing security safeguards.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 10, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-10</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-10</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s updates cover geopolitical shifts in hardware, advancements in scientific research, and the ongoing challenges in satellite deployment and consumer health technology. Congress wants to tighten export rules on AI chips after Nvidia spy scandal · Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market · The Sony Aibo was a robot revolution dressed like a dog · A step toward defining the Standard Model on a lattice · Apple launches new app to study how people use AI for health</description>
-    </item>
-    <item>
-      <title>The Week in AI — November 13, 2026</title>
-      <link>https://praviveek.online/#roundup-2026-11-13</link>
-      <guid isPermaLink="false">https://praviveek.online/#roundup-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The AI industry is shifting from passive chat interfaces to autonomous, agentic workflows, even as Nvidia’s leadership crisis threatens the stability of the underlying hardware ecosystem. The Agentic Shift is Here · Nvidia’s Fragile Dominance · Security as the New Bottleneck</description>
     </item>
   </channel>
 </rss>
