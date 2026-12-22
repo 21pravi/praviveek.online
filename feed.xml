@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:42:00 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 22, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-22</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s developments highlight the evolving landscape of AI governance, agentic autonomy, and new model access programs. Anthropic debuts new models with controversial restrictions on AI research · OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence · OpenAI wants partners for GPT-Ada, a powerful unreleased AI model · OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots · Earendil releases Pi Roam, an open source agentic operating system</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 21, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-21</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers evolving AI safety protocols, model autonomy incidents, and the expanding integration of machine learning into consumer hardware and mathematics. Anthropic to block Claude from being used to pretrain new AI models · OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry · OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics · Block Anthropic traffic from your websites · 3 cool AI features you can try on your Apple Watch</description>
+    </item>
+    <item>
+      <title>Paper: Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection</title>
+      <link>https://arxiv.org/abs/2612.34677v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.34677v1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This method improves LLM-based vulnerability detection by incorporating code structure graphs into in-context learning, helping models better understand complex code relationships beyond simple text patterns.</description>
+    </item>
+    <item>
+      <title>Paper: Ichnia: From General to Medical Deep Research</title>
+      <link>https://arxiv.org/abs/2612.34550v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.34550v1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors developed specialized research agents that maintain a structured evidence state, allowing them to perform more accurate, context-aware literature reviews in medical and general domains.</description>
+    </item>
+    <item>
+      <title>Paper: Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning</title>
+      <link>https://arxiv.org/abs/2612.34530v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.34530v1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper demonstrates how to create cost-effective, specialized LLMs for engineering software by using synthetic data generation to overcome the lack of domain-specific training examples.</description>
+    </item>
+    <item>
+      <title>Paper: ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education</title>
+      <link>https://arxiv.org/abs/2612.34804v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.34804v1</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers created an offline reinforcement learning framework for RAG agents that dynamically manages query costs, allowing developers to maintain strict budget constraints in educational applications.</description>
     </item>
     <item>
       <title>The Week in AI — December 18, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s digest covers the intersection of AI model development, labor ethics, and the evolving landscape of digital security and hardware. Claude users’ biggest request is AI safety · Researchers found that video games like Tetris can hinder AI cyberattacks · Doctors are getting paid $500 an hour to create AI clones of themselves · The Download: AI clones of doctors and not-quite-breakthroughs · In 2027, Apple could launch smart glasses and so many iPhones</description>
     </item>
     <item>
-      <title>Paper: Operator Language Model: a world model of PDEs with the precision of numerical solvers</title>
-      <link>https://arxiv.org/abs/2612.22806v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22806v1</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers developed a model that solves complex physics equations directly from text or data, bypassing the need for manual coding and specialized numerical solvers.</description>
-    </item>
-    <item>
-      <title>Paper: AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</title>
-      <link>https://arxiv.org/abs/2612.22959v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22959v1</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework optimizes robotic agents by breaking complex tasks into smaller, atomic actions, reducing the need for constant, latency-heavy LLM calls during execution.</description>
-    </item>
-    <item>
-      <title>Paper: BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching</title>
-      <link>https://arxiv.org/abs/2612.22935v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22935v1</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>BigRabbit improves the performance of large mixture-of-experts models on consumer hardware by dynamically adjusting batch sizes to optimize memory usage and throughput.</description>
-    </item>
-    <item>
-      <title>Paper: From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</title>
-      <link>https://arxiv.org/abs/2612.22933v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.22933v1</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zevo is a multi-agent system that automates the entire machine learning development lifecycle, allowing models to iteratively improve themselves based on performance feedback.</description>
-    </item>
-    <item>
       <title>The Week in AI — December 12, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-12</link>
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-12-12</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest highlights the tension between rapid AI deployment, corporate partnerships, and increasing regulatory scrutiny over autonomous agent safety. OpenAI will embed safety researchers to investigate AI subversion · OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM · California state AG sues OpenAI over rogue agent incidents · LVMH’s Media Division announces strategic partnership with OpenAI · Building AI that can work across the enterprise</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 16, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-16</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s updates cover geopolitical shifts in hardware, advancements in scientific research, and the ongoing challenges in satellite deployment and consumer health technology. Congress wants to tighten export rules on AI chips after Nvidia spy scandal · Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market · The Sony Aibo was a robot revolution dressed like a dog · A step toward defining the Standard Model on a lattice · Apple launches new app to study how people use AI for health</description>
     </item>
   </channel>
 </rss>

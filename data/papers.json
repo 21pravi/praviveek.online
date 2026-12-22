@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-21T07:31:26.465446+00:00",
+  "updated": "2026-12-22T07:41:59.965242+00:00",
   "items": [
+    {
+      "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
+      "url": "https://arxiv.org/abs/2612.34677v1",
+      "date": "2026-12-21",
+      "summary": "This method improves LLM-based vulnerability detection by incorporating code structure graphs into in-context learning, helping models better understand complex code relationships beyond simple text patterns.",
+      "authors": "Junaid Akram, Orangzaib Khan, Rabail Asghar et al.",
+      "tags": [
+        "llm",
+        "security",
+        "paper"
+      ]
+    },
+    {
+      "title": "Ichnia: From General to Medical Deep Research",
+      "url": "https://arxiv.org/abs/2612.34550v1",
+      "date": "2026-12-21",
+      "summary": "The authors developed specialized research agents that maintain a structured evidence state, allowing them to perform more accurate, context-aware literature reviews in medical and general domains.",
+      "authors": "The Ichnia Project Team",
+      "tags": [
+        "agents",
+        "research",
+        "paper"
+      ]
+    },
+    {
+      "title": "Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.34530v1",
+      "date": "2026-12-21",
+      "summary": "This paper demonstrates how to create cost-effective, specialized LLMs for engineering software by using synthetic data generation to overcome the lack of domain-specific training examples.",
+      "authors": "Oriol Alàs, Ian Palacín, Lluís Echeverria et al.",
+      "tags": [
+        "llm",
+        "fine-tuning",
+        "paper"
+      ]
+    },
+    {
+      "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+      "url": "https://arxiv.org/abs/2612.34804v1",
+      "date": "2026-12-21",
+      "summary": "The researchers created an offline reinforcement learning framework for RAG agents that dynamically manages query costs, allowing developers to maintain strict budget constraints in educational applications.",
+      "authors": "Hyojun Ahn, Emily Jimin Roh, Hyowoon Seo et al.",
+      "tags": [
+        "rag",
+        "reinforcement learning",
+        "paper"
+      ]
+    },
     {
       "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
       "url": "https://arxiv.org/abs/2612.31345v1",
@@ -666,54 +714,6 @@
       "tags": [
         "nlp",
         "benchmarking",
-        "paper"
-      ]
-    },
-    {
-      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
-      "url": "https://arxiv.org/abs/2611.37849v1",
-      "date": "2026-11-27",
-      "summary": "The researchers developed a framework that uses programmatic experts to guide game agents, helping data scientists overcome the limitations of sparse rewards and inefficient imitation learning.",
-      "authors": "Zhuotong Zhou, Qian Zeng, Zijun Liu et al.",
-      "tags": [
-        "reinforcement learning",
-        "gaming",
-        "paper"
-      ]
-    },
-    {
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "url": "https://arxiv.org/abs/2611.37957v1",
-      "date": "2026-11-27",
-      "summary": "This benchmark evaluates how AI agents handle complex, multi-turn tool-use tasks, providing a realistic way to test agent reliability in real-world, interactive service environments.",
-      "authors": "Sohee Yang, Selcuk Gun, Nora Kassner et al.",
-      "tags": [
-        "agents",
-        "benchmarking",
-        "paper"
-      ]
-    },
-    {
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "url": "https://arxiv.org/abs/2611.37941v1",
-      "date": "2026-11-27",
-      "summary": "COMPASS combines high-level reasoning from vision-language models with low-level motor control, offering a way to build robots that can both understand vague instructions and perform precise physical tasks.",
-      "authors": "Xiaoshen Han, Jiahang Cao, Xinghang Li et al.",
-      "tags": [
-        "robotics",
-        "vlm",
-        "paper"
-      ]
-    },
-    {
-      "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
-      "url": "https://arxiv.org/abs/2611.37938v1",
-      "date": "2026-11-27",
-      "summary": "By analyzing the intrinsic dimension of training metrics like loss or weight norms, this method helps practitioners gain deeper insights into the internal dynamics of neural network learning.",
-      "authors": "Nickolay Karlov, Alexey Kravatskiy",
-      "tags": [
-        "interpretability",
-        "deep learning",
         "paper"
       ]
     }
