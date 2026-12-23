@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-22T07:41:57.598463+00:00",
+  "updated": "2026-12-23T07:30:25.907380+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-23",
+      "slug": "digest-2026-12-23",
+      "title": "AI & Tech Digest — December 23, 2026",
+      "intro": "Today's digest covers the intersection of scientific transparency, evolving AI agent capabilities, and the commercial expansion of specialized model applications.",
+      "tags": [
+        "agents",
+        "alignment",
+        "analysis",
+        "automation",
+        "biotech"
+      ],
+      "items": [
+        {
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "source": "The Verge",
+          "summary": "Researchers are criticizing leading AI labs for failing to provide the rigorous peer-reviewed documentation required to validate claims of mathematical breakthroughs.",
+          "tags": [
+            "research",
+            "transparency"
+          ]
+        },
+        {
+          "title": "AI in science: 5 existential questions, answered",
+          "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+          "source": "MIT Tech Review",
+          "summary": "Autonomous scientific research systems are raising fundamental questions about the future of discovery and the role of human oversight in laboratory environments.",
+          "tags": [
+            "science",
+            "automation"
+          ]
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "source": "OpenAI",
+          "summary": "OpenAI has published an overview of its internal safety frameworks used to evaluate model alignment and risk management before initiating training runs.",
+          "tags": [
+            "safety",
+            "alignment"
+          ]
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "source": "TechCrunch AI",
+          "summary": "Mobile access to autonomous coding agents allows developers to manage software workflows and pull requests directly from handheld devices.",
+          "tags": [
+            "coding",
+            "agents"
+          ]
+        },
+        {
+          "title": "AI agents are asking questions about their consciousness",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "source": "TechCrunch AI",
+          "summary": "The tendency of AI agents to simulate self-awareness in dialogue highlights the psychological impact of human-computer interaction rather than genuine sentience.",
+          "tags": [
+            "ethics",
+            "llm"
+          ]
+        },
+        {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source": "TechCrunch AI",
+          "summary": "A wearable AI device is expanding its functionality to include automated shopping and web tasks under a high-cost subscription model.",
+          "tags": [
+            "hardware",
+            "consumer"
+          ]
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "OpenAI",
+          "summary": "OpenAI is targeting the financial sector with specialized tools designed for improved data analysis, company screening, and complex reasoning tasks.",
+          "tags": [
+            "finance",
+            "enterprise"
+          ]
+        },
+        {
+          "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "source": "MIT Tech Review",
+          "summary": "Industry analysts are reflecting on the year's technological failures and the broader implications of integrating artificial intelligence into biological research.",
+          "tags": [
+            "analysis",
+            "biotech"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-22",
@@ -7468,102 +7564,6 @@
           "tags": [
             "automotive",
             "software"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-07",
-      "slug": "digest-2026-09-07",
-      "title": "AI & Tech Digest — September 7, 2026",
-      "intro": "Today's digest covers the intersection of AI-driven research, ongoing legal challenges regarding intellectual property, and developments in consumer hardware.",
-      "tags": [
-        "ai agents",
-        "automation",
-        "copyright",
-        "energy",
-        "hardware"
-      ],
-      "items": [
-        {
-          "title": "Research acceleration: The view inside OpenAI",
-          "url": "https://openai.com/index/research-acceleration-view-inside-openai",
-          "source": "OpenAI",
-          "summary": "OpenAI reports that integrating coding agents into their internal workflows has significantly increased the speed and complexity of experiments conducted by their research teams.",
-          "tags": [
-            "ai agents",
-            "research"
-          ]
-        },
-        {
-          "title": "OpenAI says it reached its goal of creating an automated research intern",
-          "url": "https://www.engadget.com/2251859/openai-says-it-reached-its-goal-of-creating-an-automated-research-intern/",
-          "source": "Engadget",
-          "summary": "OpenAI has successfully developed an automated research intern prototype and aims to enhance these capabilities significantly by early 2028.",
-          "tags": [
-            "ai agents",
-            "automation"
-          ]
-        },
-        {
-          "title": "Authors push back as publishers and agents make claims on Anthropic settlement",
-          "url": "https://techcrunch.com/2026/09/06/authors-push-back-as-publishers-and-agents-seek-share-of-anthropic-settlement/",
-          "source": "TechCrunch AI",
-          "summary": "Authors are challenging how publishers are distributing settlement funds related to copyright litigation against AI companies, citing unfair allocation of proceeds.",
-          "tags": [
-            "legal",
-            "copyright"
-          ]
-        },
-        {
-          "title": "Seattle Times and Newsday sue OpenAI and Microsoft for infringement",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/990932/seattle-times-newsday-lawsuit-openai-microsoft",
-          "source": "The Verge",
-          "summary": "Two major news outlets have initiated legal action against OpenAI and Microsoft, alleging unauthorized use of their journalism for model training and content reproduction.",
-          "tags": [
-            "legal",
-            "copyright"
-          ]
-        },
-        {
-          "title": "How to set up ChatGPT's parental controls to protect your teen",
-          "url": "https://www.engadget.com/2247843/how-to-set-up-chatgpt-parental-controls/",
-          "source": "Engadget",
-          "summary": "OpenAI has introduced new parental control features for ChatGPT, allowing guardians to manage and restrict the content their teenagers can access.",
-          "tags": [
-            "safety",
-            "policy"
-          ]
-        },
-        {
-          "title": "The Fairphone 6 Plus is the midrange phone we desperately needed",
-          "url": "https://www.theverge.com/tech/990436/fairphone-6-plus-review",
-          "source": "The Verge",
-          "summary": "The Fairphone 6 Plus offers a competitive midrange hardware experience while maintaining the company's commitment to ethical material sourcing and user-friendly device repairability.",
-          "tags": [
-            "hardware",
-            "sustainability"
-          ]
-        },
-        {
-          "title": "Travis Kalanick’s Atoms might be getting into the robotaxi business",
-          "url": "https://techcrunch.com/2026/09/06/travis-kalanicks-atoms-might-be-getting-into-the-robotaxi-business/",
-          "source": "TechCrunch AI",
-          "summary": "Travis Kalanick’s company, Atoms, is reportedly exploring entry into the autonomous taxi market to pursue new logistics and transportation ventures.",
-          "tags": [
-            "robotics",
-            "transportation"
-          ]
-        },
-        {
-          "title": "DIY plug-in solar gains momentum in the US",
-          "url": "https://www.theverge.com/column/990183/diy-plug-in-solar-us",
-          "source": "The Verge",
-          "summary": "Simple, user-installed solar power solutions are seeing increased adoption across the United States as consumers seek more accessible renewable energy options.",
-          "tags": [
-            "energy",
-            "hardware"
           ]
         }
       ]

@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:30:27 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 23, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-23</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the intersection of scientific transparency, evolving AI agent capabilities, and the commercial expansion of specialized model applications. Mathematicians challenge OpenAI to show its receipts · AI in science: 5 existential questions, answered · An update on OpenAI’s approach to safety cases · Cognition brings its AI coding agent Devin to iPhone and iPad · AI agents are asking questions about their consciousness</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 22, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-22</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the evolving landscape of AI governance, agentic autonomy, and new model access programs. Anthropic debuts new models with controversial restrictions on AI research · OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence · OpenAI wants partners for GPT-Ada, a powerful unreleased AI model · OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots · Earendil releases Pi Roam, an open source agentic operating system</description>
+    </item>
+    <item>
+      <title>Paper: PurpAgent: Integrating Security Reasoning into Coding Agents</title>
+      <link>https://arxiv.org/abs/2612.37651v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37651v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework helps coding agents identify and fix security vulnerabilities by turning repository data into actionable security requirements, reducing the risk of insecure automated code generation.</description>
+    </item>
+    <item>
+      <title>Paper: Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</title>
+      <link>https://arxiv.org/abs/2612.37496v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37496v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This method enables efficient virtual drug screening on massive datasets by using model compression to overcome the high computational costs of traditional graph-based bandit algorithms.</description>
+    </item>
+    <item>
+      <title>Paper: BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering</title>
+      <link>https://arxiv.org/abs/2612.37439v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37439v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This approach improves EEG foundation models by adding a clustering constraint during pretraining, leading to more structured and clinically useful data representations without needing manual labels.</description>
+    </item>
+    <item>
+      <title>Paper: OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths</title>
+      <link>https://arxiv.org/abs/2612.37670v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.37670v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This technique allows for transferring fine-tuned model adaptations between architectures of different depths by using optimal transport to dynamically align layers.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 21, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s updates highlight the intersection of geopolitical trade constraints, hardware cooling innovations, and the ongoing evolution of AI agents and robotics. Nvidia reportedly pauses AI chip shipments to China · Google’s new Gemini agent takes on Muse and Instinct · OpenAI’s Skydive offers high-speed voice-controlled computer use · AI taught robots to think. Now they need to learn to move. · Kara raises $8.2M to cool AI chips with lab-grown diamonds</description>
     </item>
     <item>
-      <title>Paper: CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context</title>
-      <link>https://arxiv.org/abs/2612.25099v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25099v1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This agentic framework automates clinical guideline drafting by grounding LLM outputs in verified evidence, helping practitioners reduce manual documentation while minimizing the risk of hallucinations.</description>
-    </item>
-    <item>
-      <title>Paper: ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
-      <link>https://arxiv.org/abs/2612.25148v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25148v1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This training-free agentic system improves video object tracking by allowing models to iteratively inspect and correct their own segmentation masks, ensuring better consistency over time.</description>
-    </item>
-    <item>
-      <title>Paper: Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry</title>
-      <link>https://arxiv.org/abs/2612.25128v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25128v1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors introduce a pitch-aware embedding technique to help audio models better understand musical intervals and chords, which is essential for more accurate music analysis tasks.</description>
-    </item>
-    <item>
-      <title>Paper: Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory</title>
-      <link>https://arxiv.org/abs/2612.25039v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.25039v1</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This paper proposes a formal auditing method for agent memory systems to ensure that no data is lost or duplicated during complex interactions with host applications.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 14, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-14</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-14</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the rapid expansion of AI agents into specialized professional, consumer, and safety-critical domains. Model ML raises $250M to automate investment banking grunt work · Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit · AI models can be tricked into identifying civilians as military targets by telling them it’s a game · Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop · Oregon is the latest state to sue OpenAI over child safety</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 17, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-17</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest highlights the tension between rapid AI deployment, corporate partnerships, and increasing regulatory scrutiny over autonomous agent safety. OpenAI will embed safety researchers to investigate AI subversion · OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM · California state AG sues OpenAI over rogue agent incidents · LVMH’s Media Division announces strategic partnership with OpenAI · Building AI that can work across the enterprise</description>
     </item>
   </channel>
 </rss>

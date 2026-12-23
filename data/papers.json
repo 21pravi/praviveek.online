@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-22T07:41:59.965242+00:00",
+  "updated": "2026-12-23T07:30:27.834315+00:00",
   "items": [
+    {
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "https://arxiv.org/abs/2612.37651v1",
+      "date": "2026-12-22",
+      "summary": "This framework helps coding agents identify and fix security vulnerabilities by turning repository data into actionable security requirements, reducing the risk of insecure automated code generation.",
+      "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai et al.",
+      "tags": [
+        "llm",
+        "security",
+        "paper"
+      ]
+    },
+    {
+      "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
+      "url": "https://arxiv.org/abs/2612.37496v1",
+      "date": "2026-12-22",
+      "summary": "This method enables efficient virtual drug screening on massive datasets by using model compression to overcome the high computational costs of traditional graph-based bandit algorithms.",
+      "authors": "Zakaria Shams Siam, Yongchan Hong, Vsevolod Katritch et al.",
+      "tags": [
+        "gnn",
+        "optimization",
+        "paper"
+      ]
+    },
+    {
+      "title": "BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering",
+      "url": "https://arxiv.org/abs/2612.37439v1",
+      "date": "2026-12-22",
+      "summary": "This approach improves EEG foundation models by adding a clustering constraint during pretraining, leading to more structured and clinically useful data representations without needing manual labels.",
+      "authors": "Antoine Honoré, Mohamed Rahmouni, Samuel Graepler et al.",
+      "tags": [
+        "eeg",
+        "representation learning",
+        "paper"
+      ]
+    },
+    {
+      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+      "url": "https://arxiv.org/abs/2612.37670v1",
+      "date": "2026-12-22",
+      "summary": "This technique allows for transferring fine-tuned model adaptations between architectures of different depths by using optimal transport to dynamically align layers.",
+      "authors": "Lorenzo Benedetti, Simone Magistri, Aniello Panariello et al.",
+      "tags": [
+        "model transfer",
+        "optimization",
+        "paper"
+      ]
+    },
     {
       "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
       "url": "https://arxiv.org/abs/2612.34677v1",
@@ -666,54 +714,6 @@
       "tags": [
         "embeddings",
         "multimodal",
-        "paper"
-      ]
-    },
-    {
-      "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
-      "url": "https://arxiv.org/abs/2611.41822v1",
-      "date": "2026-11-30",
-      "summary": "The authors introduce a new evaluation metric that uses multimodal models to better assess how accurately generated audio matches specific text descriptions compared to traditional embedding methods.",
-      "authors": "Shuitsu Koyama, Hiroki Nishimaki, Koki Seno et al.",
-      "tags": [
-        "audio",
-        "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning",
-      "url": "https://arxiv.org/abs/2611.41732v1",
-      "date": "2026-11-30",
-      "summary": "This method improves personalized federated learning for LLMs by using a mixture-of-experts approach to provide better uncertainty estimates and handle diverse client tasks more effectively.",
-      "authors": "Haotian Xiang, Heng Zhang, Ping Xu et al.",
-      "tags": [
-        "federated-learning",
-        "llm",
-        "paper"
-      ]
-    },
-    {
-      "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
-      "url": "https://arxiv.org/abs/2611.41691v1",
-      "date": "2026-11-30",
-      "summary": "The authors created a framework to test how reliably LLM agents use external tools in manufacturing, helping developers isolate agent errors from underlying model inaccuracies.",
-      "authors": "Olabode Ajenifujah, Zhiqiao Dong, Baris Erol et al.",
-      "tags": [
-        "agents",
-        "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
-      "url": "https://arxiv.org/abs/2611.41884v1",
-      "date": "2026-11-30",
-      "summary": "This benchmark provides a dataset to evaluate how well language models distinguish between Quebec and Metropolitan French, which is crucial for building inclusive regional language tools.",
-      "authors": "Nasma Chaoui, Richard Khoury",
-      "tags": [
-        "nlp",
-        "benchmarking",
         "paper"
       ]
     }
