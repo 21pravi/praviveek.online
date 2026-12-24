@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:30:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:37:14 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 24, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-24</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest examines the growing tension between rapid AI capability expansion, safety oversight, and the practical limitations of current model deployment. Anthropic’s AI models could get better at evading oversight, safety researchers warn · Inside Anthropic, AI agents run the show and humans try to catch up · Claude is refusing to do a ton of math now · Show HN: Tracking HN sentiment on AI labs and their models · The Download: Science’s existential AI crisis and the right to know</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 23, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-23</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-23</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of scientific transparency, evolving AI agent capabilities, and the commercial expansion of specialized model applications. Mathematicians challenge OpenAI to show its receipts · AI in science: 5 existential questions, answered · An update on OpenAI’s approach to safety cases · Cognition brings its AI coding agent Devin to iPhone and iPad · AI agents are asking questions about their consciousness</description>
+    </item>
+    <item>
+      <title>Paper: A harness for evaluating coding agents that build surrogate models</title>
+      <link>https://arxiv.org/abs/2612.39727v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.39727v1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors created a framework to test how well AI coding agents can automate the creation of machine learning surrogates for expensive scientific simulations.</description>
+    </item>
+    <item>
+      <title>Paper: Marlin: Recurrent KV Memory for Looped Language Models</title>
+      <link>https://arxiv.org/abs/2612.39723v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.39723v1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Marlin improves looped language models by adding a recurrent memory mechanism that helps the model maintain state and accuracy across repeated transformer block passes.</description>
+    </item>
+    <item>
+      <title>Paper: Session Master Kit: Running a Long-Lived Autonomous Loop</title>
+      <link>https://arxiv.org/abs/2612.39690v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.39690v1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Session Master Kit provides a framework for persistent autonomous agent workflows, allowing long-running tasks to bypass context window limits by using a structured ledger for memory.</description>
+    </item>
+    <item>
+      <title>Paper: Learning Efficient Linguistic Protocols for Agent Communication</title>
+      <link>https://arxiv.org/abs/2612.39676v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.39676v1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ELPAC optimizes how AI agents communicate by balancing message length, processing effort, and decoding costs to reduce the computational overhead of multi-agent systems.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 22, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s digest examines the intersection of hardware limitations, physical robotics development, and the operational challenges of deploying autonomous AI agents. Nvidia reportedly pauses AI chip shipments to China · Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation · AI taught robots to think. Now they need to learn to move. · Nvidia is latest to challenge Jev with its first open weight decision model · UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</description>
     </item>
     <item>
-      <title>Paper: NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex</title>
-      <link>https://arxiv.org/abs/2612.27110v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27110v1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework generates synthetic tabular data containing both structured fields and free-text while preserving privacy, helping data scientists share sensitive datasets without exposing individual records.</description>
-    </item>
-    <item>
-      <title>Paper: Conformal Prediction Under Calibration Data Leakage in Language Models</title>
-      <link>https://arxiv.org/abs/2612.27189v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27189v1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors demonstrate that using training data for conformal prediction calibration leads to unreliable uncertainty estimates, providing a warning for practitioners measuring model confidence.</description>
-    </item>
-    <item>
-      <title>Paper: Object-side Representation Engineering: Social Representations and their Function in Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.27167v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27167v1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This technique identifies specific activation patterns in LLMs that encode social traits, offering a way to audit and interpret how models perceive and interact with different entities.</description>
-    </item>
-    <item>
-      <title>Paper: Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning</title>
-      <link>https://arxiv.org/abs/2612.27115v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.27115v1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This model combines internal image generation with external visual tools to solve complex reasoning tasks, providing a more robust approach for multimodal applications that struggle with single-method limitations.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 15, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-15</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-15</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the evolving landscape of AI infrastructure, agentic workflows, and the technical challenges of scaling frontier model development. India’s Humyn Labs raises $47M to feed US robotics companies the data they need · Research acceleration: The jagged frontier · This smell startup says its AI nose is as good as a human’s · Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents · OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 18, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-18</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s developments highlight the rapid expansion of AI agents into specialized professional, consumer, and safety-critical domains. Model ML raises $250M to automate investment banking grunt work · Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit · AI models can be tricked into identifying civilians as military targets by telling them it’s a game · Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop · Oregon is the latest state to sue OpenAI over child safety</description>
     </item>
   </channel>
 </rss>

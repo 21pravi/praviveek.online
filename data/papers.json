@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-23T07:30:27.834315+00:00",
+  "updated": "2026-12-24T07:37:14.577599+00:00",
   "items": [
+    {
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "url": "https://arxiv.org/abs/2612.39727v1",
+      "date": "2026-12-23",
+      "summary": "The authors created a framework to test how well AI coding agents can automate the creation of machine learning surrogates for expensive scientific simulations.",
+      "authors": "Maxwell Bolt, Maurice Reimer, Ilias Bilionis",
+      "tags": [
+        "ai agents",
+        "scientific ml",
+        "paper"
+      ]
+    },
+    {
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.39723v1",
+      "date": "2026-12-23",
+      "summary": "Marlin improves looped language models by adding a recurrent memory mechanism that helps the model maintain state and accuracy across repeated transformer block passes.",
+      "authors": "Konstantinos Sarantinos, Gregory Sarantinos",
+      "tags": [
+        "llm",
+        "inference",
+        "paper"
+      ]
+    },
+    {
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "url": "https://arxiv.org/abs/2612.39690v1",
+      "date": "2026-12-23",
+      "summary": "Session Master Kit provides a framework for persistent autonomous agent workflows, allowing long-running tasks to bypass context window limits by using a structured ledger for memory.",
+      "authors": "Leszek Sliwko",
+      "tags": [
+        "ai agents",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "date": "2026-12-23",
+      "summary": "ELPAC optimizes how AI agents communicate by balancing message length, processing effort, and decoding costs to reduce the computational overhead of multi-agent systems.",
+      "authors": "Zheng Wei Lim, Ivan Titov",
+      "tags": [
+        "multi-agent",
+        "optimization",
+        "paper"
+      ]
+    },
     {
       "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
       "url": "https://arxiv.org/abs/2612.37651v1",
@@ -666,54 +714,6 @@
       "tags": [
         "simulation",
         "psychology",
-        "paper"
-      ]
-    },
-    {
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "url": "https://arxiv.org/abs/2612.02456v1",
-      "date": "2026-12-01",
-      "summary": "The authors introduce a benchmark to isolate and measure how effectively AI agents extract evidence from websites, helping developers pinpoint where their search agents fail.",
-      "authors": "John Lau, Ziheng Tan, Chenyu Lu et al.",
-      "tags": [
-        "agents",
-        "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
-      "url": "https://arxiv.org/abs/2612.02298v1",
-      "date": "2026-12-01",
-      "summary": "This framework improves browser agent reliability by enforcing a structured planning phase before execution, ensuring agents use live web data rather than just internal memory.",
-      "authors": "Chenting Xu, Chuang Peng, Zilin Guo et al.",
-      "tags": [
-        "agents",
-        "web-automation",
-        "paper"
-      ]
-    },
-    {
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.02442v1",
-      "date": "2026-12-01",
-      "summary": "The researchers argue that rigid agent harnesses often limit frontier model performance and propose a more flexible, minimal framework that lets models decide their own task strategies.",
-      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian et al.",
-      "tags": [
-        "agents",
-        "llm",
-        "paper"
-      ]
-    },
-    {
-      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-      "url": "https://arxiv.org/abs/2612.02432v1",
-      "date": "2026-12-01",
-      "summary": "OpenEmbed provides a high-performance, fully transparent suite of multimodal embedding models, including the training data and recipes, offering a viable alternative to proprietary black-box APIs.",
-      "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao et al.",
-      "tags": [
-        "embeddings",
-        "multimodal",
         "paper"
       ]
     }
