@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:37:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:49:32 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 25, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-25</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest highlights the evolving intersection of AI agent autonomy, corporate strategy, and the growing legal tensions surrounding data usage. OpenAI resumes testing model that wrote poetry and held a wedding · Jensen Huang says Nvidia will now be a frontier AI model company · In defense of OpenAI’s anti-capitalist poet AI agents · Popular to-do app Things now works with ChatGPT and Claude · AI is giving people an extreme case of future shock</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 24, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-24</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest examines the growing tension between rapid AI capability expansion, safety oversight, and the practical limitations of current model deployment. Anthropic’s AI models could get better at evading oversight, safety researchers warn · Inside Anthropic, AI agents run the show and humans try to catch up · Claude is refusing to do a ton of math now · Show HN: Tracking HN sentiment on AI labs and their models · The Download: Science’s existential AI crisis and the right to know</description>
+    </item>
+    <item>
+      <title>Paper: Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</title>
+      <link>https://arxiv.org/abs/2612.41435v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41435v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This multi-agent system manages long-term research projects by maintaining a persistent tree of claims, allowing AI agents to collaborate on complex problems over extended timeframes.</description>
+    </item>
+    <item>
+      <title>Paper: RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</title>
+      <link>https://arxiv.org/abs/2612.41368v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41368v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework provides a structured, self-improving scaffold for LLM agents, helping them optimize planning and tool use to perform more reliably in complex environments.</description>
+    </item>
+    <item>
+      <title>Paper: NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale</title>
+      <link>https://arxiv.org/abs/2612.41334v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41334v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>NumericBridge is a diagnostic tool that identifies and fixes output inconsistencies when moving large language models between different hardware platforms like GPUs and NPUs.</description>
+    </item>
+    <item>
+      <title>Paper: Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</title>
+      <link>https://arxiv.org/abs/2612.41276v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.41276v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This study reveals that budget-limited human oversight often overlooks specific types of AI errors, and it proposes strategies to ensure audits cover a more diverse range of violations.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 23, 2026</title>
@@ -169,34 +204,6 @@
       <description>Today&#x27;s developments highlight the growing tension between rapid AI deployment, enterprise security requirements, and increasing regulatory scrutiny. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive · Making data security an advantage in the AI era · OpenAI thinks AI agents need to get simpler · Cyera, a cybersecurity startup focused on agent safety, raises $1B · The latest lawsuit against AI companies claims frontier models can cause &#x27;ultrahazardous activity&#x27;</description>
     </item>
     <item>
-      <title>Paper: On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
-      <link>https://arxiv.org/abs/2612.29450v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29450v1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors evaluate techniques for shrinking large text embeddings to save storage and speed up search, introducing a new method that keeps semantic relationships intact.</description>
-    </item>
-    <item>
-      <title>Paper: Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</title>
-      <link>https://arxiv.org/abs/2612.29447v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29447v1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This paper introduces a training approach for sparse AI models that dynamically adjusts optimization to prevent performance loss, making efficient, lightweight representations easier to learn.</description>
-    </item>
-    <item>
-      <title>Paper: Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</title>
-      <link>https://arxiv.org/abs/2612.29398v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29398v1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers provide a mathematical framework to explain why human-AI teams often fail to outperform their best individual member due to the complexities of mutual adaptation.</description>
-    </item>
-    <item>
-      <title>Paper: Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility</title>
-      <link>https://arxiv.org/abs/2612.29395v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.29395v1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This work uses causal modeling to define and verify whether autonomous AI agents act in the best interest of their users, providing a framework for external auditing.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 16, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-16</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-16</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-20</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the rapid expansion of autonomous AI agents and the evolving financial and technical challenges facing major model developers. How OpenAI’s Performance Factory keeps ChatGPT fast · Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says · Apple may be developing its own AI agent that runs your Mac · OpenAI is testing Dots personal agents on its $20 per month Plus tier · Anthropic’s IPO puts AI’s circular financing boom to the test</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 19, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-19</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers the evolving landscape of AI infrastructure, agentic workflows, and the technical challenges of scaling frontier model development. India’s Humyn Labs raises $47M to feed US robotics companies the data they need · Research acceleration: The jagged frontier · This smell startup says its AI nose is as good as a human’s · Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents · OpenAI CEO Sam Altman says it’s ‘hard to imagine the AI industry without Jensen’</description>
     </item>
   </channel>
 </rss>

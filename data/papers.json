@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-24T07:37:14.577599+00:00",
+  "updated": "2026-12-25T07:49:31.884947+00:00",
   "items": [
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "date": "2026-12-24",
+      "summary": "This multi-agent system manages long-term research projects by maintaining a persistent tree of claims, allowing AI agents to collaborate on complex problems over extended timeframes.",
+      "authors": "Guanlin Mo, Kangke Cheng, Hu Ding",
+      "tags": [
+        "multi-agent",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "date": "2026-12-24",
+      "summary": "This framework provides a structured, self-improving scaffold for LLM agents, helping them optimize planning and tool use to perform more reliably in complex environments.",
+      "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al.",
+      "tags": [
+        "llm",
+        "agents",
+        "paper"
+      ]
+    },
+    {
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://arxiv.org/abs/2612.41334v1",
+      "date": "2026-12-24",
+      "summary": "NumericBridge is a diagnostic tool that identifies and fixes output inconsistencies when moving large language models between different hardware platforms like GPUs and NPUs.",
+      "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang et al.",
+      "tags": [
+        "infrastructure",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "url": "https://arxiv.org/abs/2612.41276v1",
+      "date": "2026-12-24",
+      "summary": "This study reveals that budget-limited human oversight often overlooks specific types of AI errors, and it proposes strategies to ensure audits cover a more diverse range of violations.",
+      "authors": "Aymen Fakhreddine",
+      "tags": [
+        "alignment",
+        "safety",
+        "paper"
+      ]
+    },
     {
       "title": "A harness for evaluating coding agents that build surrogate models",
       "url": "https://arxiv.org/abs/2612.39727v1",
@@ -666,54 +714,6 @@
       "tags": [
         "llm",
         "sentiment-analysis",
-        "paper"
-      ]
-    },
-    {
-      "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
-      "url": "https://arxiv.org/abs/2612.04768v1",
-      "date": "2026-12-03",
-      "summary": "This framework improves tool retrieval for AI agents by using query-shot augmentation and graph structures to better match user intent with available tool documentation.",
-      "authors": "Zhoucai Tang, Xiangpeng Li, Yuan Su et al.",
-      "tags": [
-        "llm",
-        "retrieval",
-        "paper"
-      ]
-    },
-    {
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-      "url": "https://arxiv.org/abs/2612.04820v1",
-      "date": "2026-12-03",
-      "summary": "This multi-agent system analyzes wearable data and dietary habits to provide personalized health recommendations by identifying specific windows of opportunity in a user's daily routine.",
-      "authors": "Xiaotong Yu, Joshua Y. Kim, HaeJin Lee et al.",
-      "tags": [
-        "multi-agent",
-        "health",
-        "paper"
-      ]
-    },
-    {
-      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
-      "url": "https://arxiv.org/abs/2612.04785v1",
-      "date": "2026-12-03",
-      "summary": "This method uses LLMs to generate synthetic training data for cross-domain recommendations, allowing systems to predict user preferences even when there is no overlapping user data.",
-      "authors": "Hyeongjun Yun, Taesan Kim, Dongjoon Hong et al.",
-      "tags": [
-        "recommendation",
-        "llm",
-        "paper"
-      ]
-    },
-    {
-      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-      "url": "https://arxiv.org/abs/2612.04775v1",
-      "date": "2026-12-03",
-      "summary": "This system improves the realism of AI-simulated patients in psychiatric interviews by grounding their responses in a cognitive behavioral therapy model to maintain psychological consistency.",
-      "authors": "Akshaj Sachdeva, Jeffrey LeDue, Federico Bolanos et al.",
-      "tags": [
-        "simulation",
-        "psychology",
         "paper"
       ]
     }

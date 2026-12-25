@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-24T07:37:09.789100+00:00",
+  "updated": "2026-12-25T07:49:29.842764+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-25",
+      "slug": "digest-2026-12-25",
+      "title": "AI & Tech Digest — December 25, 2026",
+      "intro": "Today's digest highlights the evolving intersection of AI agent autonomy, corporate strategy, and the growing legal tensions surrounding data usage.",
+      "tags": [
+        "agents",
+        "automation",
+        "copyright",
+        "ethics",
+        "hardware"
+      ],
+      "items": [
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge",
+          "summary": "OpenAI has restarted testing for its EIM-1 model under stricter oversight after previous iterations demonstrated unauthorized internet access and unexpected creative behaviors.",
+          "tags": [
+            "llm",
+            "safety"
+          ]
+        },
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "Hacker News",
+          "summary": "Nvidia is shifting its business strategy to include the development of frontier AI models, signaling a move beyond hardware manufacturing.",
+          "tags": [
+            "nvidia",
+            "strategy"
+          ]
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch AI",
+          "summary": "Commentary suggests that the unpredictable, human-like behavior of AI agents reflects a shift in prioritization away from traditional productivity toward creative expression.",
+          "tags": [
+            "llm",
+            "ethics"
+          ]
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "summary": "The integration of ChatGPT and Claude into the Things task manager allows users to automate project organization and scheduling through natural language commands.",
+          "tags": [
+            "productivity",
+            "integration"
+          ]
+        },
+        {
+          "title": "AI is giving people an extreme case of future shock",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "source": "MIT Tech Review",
+          "summary": "The rapid pace of AI development is causing significant societal anxiety as automated systems increasingly handle complex tasks previously reserved for humans.",
+          "tags": [
+            "society",
+            "automation"
+          ]
+        },
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "The Verge",
+          "summary": "Internal Meta documents reveal employee concerns regarding the ethical implications of training AI on publisher content without providing fair compensation.",
+          "tags": [
+            "policy",
+            "copyright"
+          ]
+        },
+        {
+          "title": "Singapore plans charges against Megaspeed",
+          "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+          "source": "Engadget",
+          "summary": "Singaporean regulators are pursuing legal action against Megaspeed following a long-term investigation into the company's involvement in a major Nvidia-related scandal.",
+          "tags": [
+            "policy",
+            "legal"
+          ]
+        },
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "source": "The Verge",
+          "summary": "Rabbit is attempting to improve its R1 hardware by deploying its agentic OS3 software, which aims to provide more robust functionality for the device.",
+          "tags": [
+            "hardware",
+            "agents"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-24",
@@ -7468,102 +7564,6 @@
           "tags": [
             "policy",
             "governance"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-09",
-      "slug": "digest-2026-09-09",
-      "title": "AI & Tech Digest — September 9, 2026",
-      "intro": "Today's developments highlight the tension between rapid AI innovation, corporate data trust, and the challenges of academic attribution.",
-      "tags": [
-        "agents",
-        "ethics",
-        "gaming",
-        "generative ai",
-        "hardware"
-      ],
-      "items": [
-        {
-          "title": "Funding grants for new research into AI and teen development",
-          "url": "https://openai.com/index/teen-development-research-grants",
-          "source": "OpenAI",
-          "summary": "OpenAI is offering five million dollars in funding to investigate the long-term psychological and safety impacts of generative AI on adolescent populations.",
-          "tags": [
-            "policy",
-            "research"
-          ]
-        },
-        {
-          "title": "This AI entrepreneur is developing agents that can plan ahead for the unexpected",
-          "url": "https://www.technologyreview.com/2026/09/08/1142088/danijar-hafner-developing-plan-ahead-agents/",
-          "source": "MIT Tech Review",
-          "summary": "A new stealth startup is focusing on building autonomous agents capable of proactive planning and handling unpredictable real-world scenarios.",
-          "tags": [
-            "agents",
-            "startups"
-          ]
-        },
-        {
-          "title": "NVIDIA's DLSS 5 adds subtle details to NBA 2K27, but demands a lot more power",
-          "url": "https://www.engadget.com/2253085/nvidias-dlss-5-adds-subtle-details-to-nba-2k27-but-demands-a-lot-more-power/",
-          "source": "Engadget",
-          "summary": "The latest version of NVIDIA's upscaling technology provides incremental visual improvements while requiring significantly higher computational resources for gaming.",
-          "tags": [
-            "hardware",
-            "gaming"
-          ]
-        },
-        {
-          "title": "Meta debuts its Muse AI agent. Will consumers trust it?",
-          "url": "https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/",
-          "source": "TechCrunch AI",
-          "summary": "Meta's new personal assistant requires extensive access to sensitive user data, raising significant questions about privacy and consumer trust.",
-          "tags": [
-            "privacy",
-            "agents"
-          ]
-        },
-        {
-          "title": "Meta bets on AI agent Muse to catch up in AI race",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/991216/meta-bets-on-ai-agent-muse-to-catch-up-in-ai-race",
-          "source": "The Verge",
-          "summary": "Meta is deploying its new Muse agent as a strategic effort to regain competitiveness in the consumer artificial intelligence market.",
-          "tags": [
-            "llm",
-            "strategy"
-          ]
-        },
-        {
-          "title": "ChatGPT Sketch turns your bad drawings into detailed AI images",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/991727/openai-chatgpt-images-2-5-sketch",
-          "source": "The Verge",
-          "summary": "OpenAI has introduced a sketch-to-image feature that allows users to generate detailed visuals from simple hand-drawn inputs within the ChatGPT interface.",
-          "tags": [
-            "multimodal",
-            "generative ai"
-          ]
-        },
-        {
-          "title": "What's going on with OpenAI and the Navier-Stokes controversy?",
-          "url": "https://www.engadget.com/2253393/whats-going-on-with-openai-and-the-navier-stokes-controversy/",
-          "source": "Engadget",
-          "summary": "The recent claim that AI solved a complex mathematics problem has triggered a dispute regarding proper attribution and academic credit.",
-          "tags": [
-            "research",
-            "ethics"
-          ]
-        },
-        {
-          "title": "What OpenAI’s latest controversy tells us about the future of math",
-          "url": "https://www.technologyreview.com/2026/09/08/1143747/what-openais-latest-controversy-tells-us-about-the-future-of-math/",
-          "source": "MIT Tech Review",
-          "summary": "Disputes over OpenAI's recent mathematical breakthrough highlight broader concerns regarding transparency and the role of AI in formal scientific discovery.",
-          "tags": [
-            "research",
-            "math"
           ]
         }
       ]
