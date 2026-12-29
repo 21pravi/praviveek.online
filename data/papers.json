@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-28T08:28:16.929455+00:00",
+  "updated": "2026-12-29T08:52:07.230938+00:00",
   "items": [
+    {
+      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+      "url": "https://arxiv.org/abs/2612.45209v1",
+      "date": "2026-12-28",
+      "summary": "This architecture improves agent safety in regulated industries by separating deterministic code execution from probabilistic LLM reasoning, ensuring reproducible and auditable tool usage.",
+      "authors": "Gopi Balasingam",
+      "tags": [
+        "agents",
+        "governance",
+        "paper"
+      ]
+    },
+    {
+      "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
+      "url": "https://arxiv.org/abs/2612.45161v1",
+      "date": "2026-12-28",
+      "summary": "The authors introduce a fuzzy prototype network that uses self-supervised learning to classify images with minimal labels, offering a more efficient alternative to standard supervised models.",
+      "authors": "Yuri Gurov, Alexander Yusupov, Andrey Sukhanov",
+      "tags": [
+        "computer vision",
+        "semi-supervised",
+        "paper"
+      ]
+    },
+    {
+      "title": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
+      "url": "https://arxiv.org/abs/2612.45112v1",
+      "date": "2026-12-28",
+      "summary": "This paper explores the theoretical limitations and computational complexity of using box embeddings to represent temporal logic rules in sensor data applications.",
+      "authors": "Jan Christian Redlich, Sebastian Bosse",
+      "tags": [
+        "embeddings",
+        "logic",
+        "paper"
+      ]
+    },
+    {
+      "title": "Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders",
+      "url": "https://arxiv.org/abs/2612.45094v1",
+      "date": "2026-12-28",
+      "summary": "The authors propose a new metric to detect if LLM-based essay graders are biased by irrelevant text, highlighting that traditional accuracy scores often fail to capture model validity.",
+      "authors": "Yaoshuo Wu, Haiqin Yang, Zhong Ming",
+      "tags": [
+        "llm",
+        "evaluation",
+        "paper"
+      ]
+    },
     {
       "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
       "url": "https://arxiv.org/abs/2612.41435v1",
@@ -666,54 +714,6 @@
       "tags": [
         "llm",
         "nlp",
-        "paper"
-      ]
-    },
-    {
-      "title": "EIDORA: The Embedding Space Explorer for Collection Data",
-      "url": "https://arxiv.org/abs/2612.07877v1",
-      "date": "2026-12-04",
-      "summary": "EIDORA is a desktop tool for visually exploring and analyzing vector embeddings, helping data scientists identify patterns and relationships within large datasets through interactive projections.",
-      "authors": "Tillmann Ohm",
-      "tags": [
-        "visualization",
-        "embeddings",
-        "paper"
-      ]
-    },
-    {
-      "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
-      "url": "https://arxiv.org/abs/2612.07866v1",
-      "date": "2026-12-04",
-      "summary": "This open-source tool provides a privacy-focused, offline way to infer gender from names, offering better transparency and documented error rates than commercial alternatives.",
-      "authors": "Guglielmo Pescatore, Greta Iapalucci",
-      "tags": [
-        "nlp",
-        "ethics",
-        "paper"
-      ]
-    },
-    {
-      "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
-      "url": "https://arxiv.org/abs/2612.07865v1",
-      "date": "2026-12-04",
-      "summary": "The authors propose a hybrid approach that combines high-performance black-box models with interpretable components to maintain accuracy while ensuring accountability in high-stakes decision-making.",
-      "authors": "Albert Dorador, Christophe Pérignon, Flore Sentenac",
-      "tags": [
-        "interpretability",
-        "ai-safety",
-        "paper"
-      ]
-    },
-    {
-      "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
-      "url": "https://arxiv.org/abs/2612.07863v1",
-      "date": "2026-12-04",
-      "summary": "This framework uses a two-stage prompting process to improve the reliability of LLMs when performing subjective emotion annotation tasks within specialized financial documents.",
-      "authors": "Jamshed Kaikaus, Robert J. Brunner",
-      "tags": [
-        "llm",
-        "sentiment-analysis",
         "paper"
       ]
     }

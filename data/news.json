@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-28T08:28:14.862459+00:00",
+  "updated": "2026-12-29T08:52:05.240354+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2026-12-29",
+      "slug": "digest-2026-12-29",
+      "title": "AI & Tech Digest — December 29, 2026",
+      "intro": "",
+      "tags": [],
+      "items": [
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "US launches airstrikes on Cuba",
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+          "source": "Hacker News",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Linux man-pages are no longer maintained due to lack of funding",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+          "source": "Hacker News",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "source": "The Verge",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch AI",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "This invisible light could make indoor air safer",
+          "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "source": "MIT Tech Review",
+          "summary": "",
+          "tags": []
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "source": "The Verge",
+          "summary": "",
+          "tags": []
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-28",
@@ -7469,42 +7535,6 @@
             "autonomous vehicles",
             "safety"
           ]
-        }
-      ]
-    },
-    {
-      "type": "roundup",
-      "date": "2026-09-11",
-      "slug": "roundup-2026-09-11",
-      "title": "The Week in AI — September 11, 2026",
-      "intro": "The industry is shifting from passive chat interfaces to autonomous agentic workflows, forcing a reckoning with safety, academic integrity, and the limits of proprietary control.",
-      "tags": [
-        "autonomous agents",
-        "ai safety",
-        "scientific integrity",
-        "enterprise ai"
-      ],
-      "items": [
-        {
-          "title": "The Rise of Autonomous Agents",
-          "url": "",
-          "source": "Weekly synthesis",
-          "summary": "From SWE-2 to Muse and proactive planning agents, the focus has moved toward models that execute tasks rather than just generating text. For data scientists, this necessitates a shift in focus toward building robust guardrails and monitoring systems to manage the security risks inherent in autonomous, self-improving workflows.",
-          "tags": []
-        },
-        {
-          "title": "The Crisis of Scientific Integrity",
-          "url": "",
-          "source": "Weekly synthesis",
-          "summary": "Controversies surrounding OpenAI's mathematical claims and research data privacy highlight a growing friction between corporate speed and academic rigor. Data scientists must remain skeptical of 'black-box' breakthroughs, prioritizing verifiable, reproducible methodologies over proprietary claims that lack transparent peer review.",
-          "tags": []
-        },
-        {
-          "title": "The Institutionalization of Safety",
-          "url": "",
-          "source": "Weekly synthesis",
-          "summary": "With high-profile resignations and new board appointments, the industry is formalizing its approach to existential risk and misuse. This transition from theoretical concern to operational policy means practitioners will increasingly face strict compliance frameworks and ethical constraints when deploying powerful, agentic models.",
-          "tags": []
         }
       ]
     }

@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:28:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:52:07 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 29, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-29</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 · US launches airstrikes on Cuba · Linux man-pages are no longer maintained due to lack of funding · The year AI broke our faith in the written world · Trump refuses to sign tougher AI export control bill — but will let it become law</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 28, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-28</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of hardware constraints, AI safety debates, and the growing geopolitical and security risks surrounding advanced computing infrastructure. Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023 · Google says it’s adding guardrails to prevent Gemini from weakening cryptography · Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ · Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot; · Anthropic engineer confirms putting a trojan in Claude Desktop</description>
+    </item>
+    <item>
+      <title>Paper: Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments</title>
+      <link>https://arxiv.org/abs/2612.45209v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45209v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This architecture improves agent safety in regulated industries by separating deterministic code execution from probabilistic LLM reasoning, ensuring reproducible and auditable tool usage.</description>
+    </item>
+    <item>
+      <title>Paper: Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification</title>
+      <link>https://arxiv.org/abs/2612.45161v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45161v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors introduce a fuzzy prototype network that uses self-supervised learning to classify images with minimal labels, offering a more efficient alternative to standard supervised models.</description>
+    </item>
+    <item>
+      <title>Paper: Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules</title>
+      <link>https://arxiv.org/abs/2612.45112v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45112v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper explores the theoretical limitations and computational complexity of using box embeddings to represent temporal logic rules in sensor data applications.</description>
+    </item>
+    <item>
+      <title>Paper: Accuracy Is Not Validity: Construct Validity Auditing for LLM Essay Graders</title>
+      <link>https://arxiv.org/abs/2612.45094v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.45094v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors propose a new metric to detect if LLM-based essay graders are biased by irrelevant text, highlighting that traditional accuracy scores often fail to capture model validity.</description>
     </item>
     <item>
       <title>The Week in AI — December 25, 2026</title>
@@ -183,34 +218,6 @@
       <description>Today&#x27;s digest covers the intersection of AI hardware security, emerging model capabilities, and the growing influence of voice-driven automation. Police found $200 million worth of NVIDIA chips in stolen tractor-trailers · Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it · Nvidia’s board told to testify publicly about chip smuggling next year · Mistral takes aim at China’s open AI dominance with two new models · People are going viral turning GPT-6.3 Astra into a surveillance machine</description>
     </item>
     <item>
-      <title>Paper: AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning</title>
-      <link>https://arxiv.org/abs/2612.31345v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31345v1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This paper introduces a method to train open-source vision-language models for robotics using a reflective self-training scheme, helping practitioners build more capable and transparent robot control agents.</description>
-    </item>
-    <item>
-      <title>Paper: Villanova-2B: European Open Multilingual and Multimodal Language Models</title>
-      <link>https://arxiv.org/abs/2612.31152v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31152v1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors release a new family of multilingual, multimodal models covering five European languages, providing a transparent alternative for developers needing non-English-centric AI solutions.</description>
-    </item>
-    <item>
-      <title>Paper: SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</title>
-      <link>https://arxiv.org/abs/2612.31328v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31328v1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework enables reinforcement learning for agents using only historical interaction data, removing the need for complex, resource-heavy environment simulations.</description>
-    </item>
-    <item>
-      <title>Paper: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?</title>
-      <link>https://arxiv.org/abs/2612.31265v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.31265v1</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This study evaluates how agent swarms collaborate on coding tasks, revealing that simply adding more agents does not guarantee better results without proper communication and verification strategies.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 17, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-17</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-17</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the intersection of AI automation, enterprise data privacy, and the growing infrastructural demands of large-scale computing. Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes · Anthropic softens its data retention policy for Mythos and Fable model use · Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips · Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses · Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 23, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-23</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s updates cover the intersection of AI development, infrastructure challenges, and the evolving landscape of AI-generated content in software. Show HN: I built a game where you are an LLM&#x27;s subagent · OpenAI’s chief scientist has thoughts on how to limit AI development · How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO · Binding of Isaac developer removes AI music from Repentance Plus · Perplexity and Intelligence</description>
     </item>
   </channel>
 </rss>
