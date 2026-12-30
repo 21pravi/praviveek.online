@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-29T08:52:07.230938+00:00",
+  "updated": "2026-12-30T08:09:11.400434+00:00",
   "items": [
+    {
+      "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "url": "https://arxiv.org/abs/2612.46862v1",
+      "date": "2026-12-29",
+      "summary": "This framework improves symbolic regression by decoupling LLM-based equation generation from rigorous numerical verification, helping data scientists avoid accepting incorrect scientific models.",
+      "authors": "Debang Zhang, Haoyang Yu, Hanyuhe Zhang et al.",
+      "tags": [
+        "symbolic regression",
+        "llm",
+        "paper"
+      ]
+    },
+    {
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "url": "https://arxiv.org/abs/2612.47136v1",
+      "date": "2026-12-29",
+      "summary": "This training-free method improves video reasoning by explicitly tracking object motion over time, allowing models to better understand dynamic scenes without extra fine-tuning.",
+      "authors": "Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al.",
+      "tags": [
+        "computer vision",
+        "video understanding",
+        "paper"
+      ]
+    },
+    {
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "url": "https://arxiv.org/abs/2612.47121v1",
+      "date": "2026-12-29",
+      "summary": "This framework enables privacy-preserving safety guardrails for distributed LLMs by training them across decentralized instances without requiring access to sensitive raw data.",
+      "authors": "Akshit Srivastava, Pin-Yu Chen",
+      "tags": [
+        "federated learning",
+        "ai safety",
+        "paper"
+      ]
+    },
+    {
+      "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+      "url": "https://arxiv.org/abs/2612.47103v1",
+      "date": "2026-12-29",
+      "summary": "This research enhances clinical note analysis by using knowledge graphs and LLM-augmented data to extract adverse drug events more accurately and efficiently.",
+      "authors": "Yu Geng, Li Liu, William K. Cheung",
+      "tags": [
+        "nlp",
+        "healthcare",
+        "paper"
+      ]
+    },
     {
       "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
       "url": "https://arxiv.org/abs/2612.45209v1",
@@ -666,54 +714,6 @@
       "tags": [
         "llm",
         "optimization",
-        "paper"
-      ]
-    },
-    {
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "url": "https://arxiv.org/abs/2612.11687v1",
-      "date": "2026-12-07",
-      "summary": "The researchers built an LLM-based agent that uses a knowledge graph to ensure surgical coding is accurate, evidence-backed, and compliant with complex, evolving billing regulations.",
-      "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
-      "tags": [
-        "llm",
-        "healthcare",
-        "paper"
-      ]
-    },
-    {
-      "title": "LLM agents refine a single-site water model",
-      "url": "https://arxiv.org/abs/2612.11592v1",
-      "date": "2026-12-07",
-      "summary": "This study demonstrates that LLM agents can autonomously improve scientific models by iteratively proposing, testing, and refining mathematical parameters based on simulation feedback.",
-      "authors": "Alexander Zhao, Achuth Chandrasekhar, Dariush M. Heiranian et al.",
-      "tags": [
-        "llm",
-        "scientific-ml",
-        "paper"
-      ]
-    },
-    {
-      "title": "Emergent-Signal Detection and Novel-Candidate Generation for Pharmacovigilance",
-      "url": "https://arxiv.org/abs/2612.11576v1",
-      "date": "2026-12-07",
-      "summary": "The authors show that pharmacovigilance models are often biased by post-confirmation data, proposing a pre-confirmation evaluation method to improve the accuracy of drug safety signal detection.",
-      "authors": "Mehdi Sadeqi",
-      "tags": [
-        "healthcare",
-        "evaluation",
-        "paper"
-      ]
-    },
-    {
-      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-      "url": "https://arxiv.org/abs/2612.11651v1",
-      "date": "2026-12-07",
-      "summary": "This work details how to efficiently adapt a compact language model for a low-resource language using vocabulary expansion and targeted fine-tuning techniques.",
-      "authors": "Mubashir Ali Jamali, Danish Mahdi",
-      "tags": [
-        "llm",
-        "nlp",
         "paper"
       ]
     }

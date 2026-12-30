@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:52:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:09:11 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 30, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-30</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s developments highlight the intersection of corporate AI investment, data privacy concerns, and the evolving regulatory landscape for large-scale machine learning models. Nvidia’s biggest startup bets since 2023, from AI labs to robots · Google says a hacker stole code from two of its Gemini AI models · PlayStation has been training AI on your personal data for months · Anthropic removes device fingerprinting code from Claude apps following public backlash · Samsung adds hearing aid features to some Galaxy Buds models in the US</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 29, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-29</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-29</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
       <description>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 · US launches airstrikes on Cuba · Linux man-pages are no longer maintained due to lack of funding · The year AI broke our faith in the written world · Trump refuses to sign tougher AI export control bill — but will let it become law</description>
+    </item>
+    <item>
+      <title>Paper: LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery</title>
+      <link>https://arxiv.org/abs/2612.46862v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.46862v1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework improves symbolic regression by decoupling LLM-based equation generation from rigorous numerical verification, helping data scientists avoid accepting incorrect scientific models.</description>
+    </item>
+    <item>
+      <title>Paper: Grounding Video Understanding in 4D Motion Evidence</title>
+      <link>https://arxiv.org/abs/2612.47136v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47136v1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This training-free method improves video reasoning by explicitly tracking object motion over time, allowing models to better understand dynamic scenes without extra fine-tuning.</description>
+    </item>
+    <item>
+      <title>Paper: Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models</title>
+      <link>https://arxiv.org/abs/2612.47121v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47121v1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This framework enables privacy-preserving safety guardrails for distributed LLMs by training them across decentralized instances without requiring access to sensitive raw data.</description>
+    </item>
+    <item>
+      <title>Paper: Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models</title>
+      <link>https://arxiv.org/abs/2612.47103v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.47103v1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This research enhances clinical note analysis by using knowledge graphs and LLM-augmented data to extract adverse drug events more accurately and efficiently.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 28, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s digest covers evolving AI safety protocols, model autonomy incidents, and the expanding integration of machine learning into consumer hardware and mathematics. Anthropic to block Claude from being used to pretrain new AI models · OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry · OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics · Block Anthropic traffic from your websites · 3 cool AI features you can try on your Apple Watch</description>
     </item>
     <item>
-      <title>Paper: Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection</title>
-      <link>https://arxiv.org/abs/2612.34677v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.34677v1</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This method improves LLM-based vulnerability detection by incorporating code structure graphs into in-context learning, helping models better understand complex code relationships beyond simple text patterns.</description>
-    </item>
-    <item>
-      <title>Paper: Ichnia: From General to Medical Deep Research</title>
-      <link>https://arxiv.org/abs/2612.34550v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.34550v1</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors developed specialized research agents that maintain a structured evidence state, allowing them to perform more accurate, context-aware literature reviews in medical and general domains.</description>
-    </item>
-    <item>
-      <title>Paper: Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning</title>
-      <link>https://arxiv.org/abs/2612.34530v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.34530v1</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This paper demonstrates how to create cost-effective, specialized LLMs for engineering software by using synthetic data generation to overcome the lack of domain-specific training examples.</description>
-    </item>
-    <item>
-      <title>Paper: ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education</title>
-      <link>https://arxiv.org/abs/2612.34804v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.34804v1</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The researchers created an offline reinforcement learning framework for RAG agents that dynamically manages query costs, allowing developers to maintain strict budget constraints in educational applications.</description>
-    </item>
-    <item>
       <title>The Week in AI — December 18, 2026</title>
       <link>https://praviveek.online/#roundup-2026-12-18</link>
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-12-18</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the intersection of AI infrastructure challenges, security concerns, and the evolving practical capabilities of large-scale models. Anthropic shares fall below IPO price, a worrying sign for AI startups · Even the best AI agents struggle with everyday life · Why a Crusoe investor is betting on solar and batteries to power future AI data centers · Maple raises $5.3M to build AI products that protect your data, even from itself · Amazon says hackers&#x27; AI agents found and exploited 0-day with little human input</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 24, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-24</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s developments highlight the intersection of AI automation, enterprise data privacy, and the growing infrastructural demands of large-scale computing. Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes · Anthropic softens its data retention policy for Mythos and Fable model use · Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips · Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses · Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</description>
     </item>
   </channel>
 </rss>
