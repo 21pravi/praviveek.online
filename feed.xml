@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:09:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:10:55 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — December 31, 2026</title>
+      <link>https://praviveek.online/#digest-2026-12-31</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the intersection of AI infrastructure, security vulnerabilities, and the evolving integration of machine learning into consumer and medical technologies. Nvidia funded an explosion of AI companies — now it might leave them hanging · SpaceX reportedly used Anthropic&#x27;s AI models to train Grok · Google’s Gemini AI code breach is being investigated by the FBI · Job titles of the future: Neural implant trainer · Google pulls yet another Pixel AI feature that it hyped at launch</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 30, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-30</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-30</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s developments highlight the intersection of corporate AI investment, data privacy concerns, and the evolving regulatory landscape for large-scale machine learning models. Nvidia’s biggest startup bets since 2023, from AI labs to robots · Google says a hacker stole code from two of its Gemini AI models · PlayStation has been training AI on your personal data for months · Anthropic removes device fingerprinting code from Claude apps following public backlash · Samsung adds hearing aid features to some Galaxy Buds models in the US</description>
+    </item>
+    <item>
+      <title>Paper: Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control</title>
+      <link>https://arxiv.org/abs/2612.48956v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.48956v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The authors demonstrate that language model training techniques can effectively control agents in synthetic environments, offering a new way to build decision-making systems without traditional reinforcement learning.</description>
+    </item>
+    <item>
+      <title>Paper: Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</title>
+      <link>https://arxiv.org/abs/2612.49083v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49083v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This research introduces a method for agents to autonomously define success criteria in open-ended tasks, helping them evaluate performance when no clear ground-truth verifier exists.</description>
+    </item>
+    <item>
+      <title>Paper: In-context calibration enables universal motor decoding across individuals, tasks and species</title>
+      <link>https://arxiv.org/abs/2612.49156v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49156v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>The researchers developed a motor decoding model that adapts to different individuals and species in real-time without needing retraining, significantly simplifying brain-computer interface deployment.</description>
+    </item>
+    <item>
+      <title>Paper: How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration</title>
+      <link>https://arxiv.org/abs/2612.49050v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49050v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This paper provides a framework to optimize retry strategies for LLM services, balancing cost and performance while maintaining statistical guarantees on answer quality.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 29, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s developments highlight the evolving landscape of AI governance, agentic autonomy, and new model access programs. Anthropic debuts new models with controversial restrictions on AI research · OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence · OpenAI wants partners for GPT-Ada, a powerful unreleased AI model · OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots · Earendil releases Pi Roam, an open source agentic operating system</description>
     </item>
     <item>
-      <title>Paper: PurpAgent: Integrating Security Reasoning into Coding Agents</title>
-      <link>https://arxiv.org/abs/2612.37651v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37651v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This framework helps coding agents identify and fix security vulnerabilities by turning repository data into actionable security requirements, reducing the risk of insecure automated code generation.</description>
-    </item>
-    <item>
-      <title>Paper: Scaling Graph Neural Bandits to Million-Molecule Virtual Screening</title>
-      <link>https://arxiv.org/abs/2612.37496v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37496v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This method enables efficient virtual drug screening on massive datasets by using model compression to overcome the high computational costs of traditional graph-based bandit algorithms.</description>
-    </item>
-    <item>
-      <title>Paper: BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering</title>
-      <link>https://arxiv.org/abs/2612.37439v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37439v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This approach improves EEG foundation models by adding a clustering constraint during pretraining, leading to more structured and clinically useful data representations without needing manual labels.</description>
-    </item>
-    <item>
-      <title>Paper: OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths</title>
-      <link>https://arxiv.org/abs/2612.37670v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.37670v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>This technique allows for transferring fine-tuned model adaptations between architectures of different depths by using optimal transport to dynamically align layers.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 21, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-21</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-21</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <description>Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’ · OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work · AI data centers are becoming harder to build, and neoclouds are feeling it · Neuralink receives FDA approval for &#x27;pivotal&#x27; brain implant trial in ALS patients · The questions Jensen Huang and Nvidia will still have to answer about Megaspeed</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 25, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-25</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s developments highlight the intersection of AI infrastructure challenges, security concerns, and the evolving practical capabilities of large-scale models. Anthropic shares fall below IPO price, a worrying sign for AI startups · Even the best AI agents struggle with everyday life · Why a Crusoe investor is betting on solar and batteries to power future AI data centers · Maple raises $5.3M to build AI products that protect your data, even from itself · Amazon says hackers&#x27; AI agents found and exploited 0-day with little human input</description>
     </item>
   </channel>
 </rss>
