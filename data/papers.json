@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-31T08:10:55.642093+00:00",
+  "updated": "2027-01-01T08:39:13.676488+00:00",
   "items": [
+    {
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "url": "https://arxiv.org/abs/2612.51004v1",
+      "date": "2026-12-31",
+      "summary": "This survey analyzes how well predictive accuracy in world models correlates with agent performance, helping practitioners decide if building better predictors is worth the effort for downstream tasks.",
+      "authors": "Tusher Bhomik, Soumik Bhattacharjee",
+      "tags": [
+        "llm",
+        "planning",
+        "paper"
+      ]
+    },
+    {
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.51000v1",
+      "date": "2026-12-31",
+      "summary": "SuperMem introduces a multi-modal hypergraph memory system that improves how LLM agents store and retrieve diverse data types, solving common issues with context window limitations.",
+      "authors": "Haoran Luo, Yifan Zhu, Mohan Zhu et al.",
+      "tags": [
+        "llm",
+        "memory",
+        "paper"
+      ]
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "date": "2026-12-31",
+      "summary": "This study demonstrates that even tiny amounts of context from previous interactions can significantly bias LLM behavior, highlighting a critical risk for multi-agent system reliability.",
+      "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.",
+      "tags": [
+        "llm",
+        "agents",
+        "paper"
+      ]
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "date": "2026-12-31",
+      "summary": "LaFreeWM enables training world models for planning using mostly unlabeled video, drastically reducing the need for expensive, manually labeled action data in robotics and simulation tasks.",
+      "authors": "Ciem Cornelissen, Sam Leroux, Pieter Simoens",
+      "tags": [
+        "robotics",
+        "world-models",
+        "paper"
+      ]
+    },
     {
       "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
       "url": "https://arxiv.org/abs/2612.48956v1",
@@ -670,50 +718,6 @@
       "tags": [
         "robotics",
         "simulation",
-        "paper"
-      ]
-    },
-    {
-      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-      "url": "https://arxiv.org/abs/2612.15411v1",
-      "date": "2026-12-09",
-      "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio",
-      "authors": "Sourish Dey",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-      "url": "https://arxiv.org/abs/2612.15487v1",
-      "date": "2026-12-09",
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
-      "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
-      "url": "https://arxiv.org/abs/2612.15395v1",
-      "date": "2026-12-09",
-      "summary": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given onl",
-      "authors": "Avinash Goutham Aluguvelly",
-      "tags": [
-        "arxiv",
-        "paper"
-      ]
-    },
-    {
-      "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
-      "url": "https://arxiv.org/abs/2612.15391v1",
-      "date": "2026-12-09",
-      "summary": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype",
-      "authors": "Mohammed Ayalew Belay, Amirshayan Haghipour",
-      "tags": [
-        "arxiv",
         "paper"
       ]
     }

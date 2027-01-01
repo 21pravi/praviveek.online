@@ -5,14 +5,49 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:10:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:39:13 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI &amp; Tech Digest — January 1, 2027</title>
+      <link>https://praviveek.online/#digest-2027-01-01</link>
+      <guid isPermaLink="false">https://praviveek.online/#digest-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Today&#x27;s digest covers the risks of AI integration, from failed product launches and privacy concerns to regulatory challenges and new model releases. The AI graveyard: a running list of projects and startups that didn’t make it · FCC grants second approval for an orbital AI data center · Claude Sift Beacon Evidence · Google picked the wrong year to try premium laptops again · River-1-Base: 2.66T-parameter open-weight model</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — December 31, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-31</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-31</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers the intersection of AI infrastructure, security vulnerabilities, and the evolving integration of machine learning into consumer and medical technologies. Nvidia funded an explosion of AI companies — now it might leave them hanging · SpaceX reportedly used Anthropic&#x27;s AI models to train Grok · Google’s Gemini AI code breach is being investigated by the FBI · Job titles of the future: Neural implant trainer · Google pulls yet another Pixel AI feature that it hyped at launch</description>
+    </item>
+    <item>
+      <title>Paper: When Does Prediction Help Planning? A Survey of World Models for Language Agents</title>
+      <link>https://arxiv.org/abs/2612.51004v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.51004v1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This survey analyzes how well predictive accuracy in world models correlates with agent performance, helping practitioners decide if building better predictors is worth the effort for downstream tasks.</description>
+    </item>
+    <item>
+      <title>Paper: SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.51000v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.51000v1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>SuperMem introduces a multi-modal hypergraph memory system that improves how LLM agents store and retrieve diverse data types, solving common issues with context window limitations.</description>
+    </item>
+    <item>
+      <title>Paper: Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</title>
+      <link>https://arxiv.org/abs/2612.51184v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.51184v1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>This study demonstrates that even tiny amounts of context from previous interactions can significantly bias LLM behavior, highlighting a critical risk for multi-agent system reliability.</description>
+    </item>
+    <item>
+      <title>Paper: LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models</title>
+      <link>https://arxiv.org/abs/2612.51122v1</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.51122v1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>LaFreeWM enables training world models for planning using mostly unlabeled video, drastically reducing the need for expensive, manually labeled action data in robotics and simulation tasks.</description>
     </item>
     <item>
       <title>AI &amp; Tech Digest — December 30, 2026</title>
@@ -176,34 +211,6 @@
       <description>Today&#x27;s digest covers the intersection of scientific transparency, evolving AI agent capabilities, and the commercial expansion of specialized model applications. Mathematicians challenge OpenAI to show its receipts · AI in science: 5 existential questions, answered · An update on OpenAI’s approach to safety cases · Cognition brings its AI coding agent Devin to iPhone and iPad · AI agents are asking questions about their consciousness</description>
     </item>
     <item>
-      <title>Paper: A harness for evaluating coding agents that build surrogate models</title>
-      <link>https://arxiv.org/abs/2612.39727v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39727v1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>The authors created a framework to test how well AI coding agents can automate the creation of machine learning surrogates for expensive scientific simulations.</description>
-    </item>
-    <item>
-      <title>Paper: Marlin: Recurrent KV Memory for Looped Language Models</title>
-      <link>https://arxiv.org/abs/2612.39723v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39723v1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Marlin improves looped language models by adding a recurrent memory mechanism that helps the model maintain state and accuracy across repeated transformer block passes.</description>
-    </item>
-    <item>
-      <title>Paper: Session Master Kit: Running a Long-Lived Autonomous Loop</title>
-      <link>https://arxiv.org/abs/2612.39690v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39690v1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Session Master Kit provides a framework for persistent autonomous agent workflows, allowing long-running tasks to bypass context window limits by using a structured ledger for memory.</description>
-    </item>
-    <item>
-      <title>Paper: Learning Efficient Linguistic Protocols for Agent Communication</title>
-      <link>https://arxiv.org/abs/2612.39676v1</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.39676v1</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>ELPAC optimizes how AI agents communicate by balancing message length, processing effort, and decoding costs to reduce the computational overhead of multi-agent systems.</description>
-    </item>
-    <item>
       <title>AI &amp; Tech Digest — December 22, 2026</title>
       <link>https://praviveek.online/#digest-2026-12-22</link>
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-12-22</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>Today&#x27;s digest covers shifts in global hardware logistics, regulatory developments in neurotechnology and AI safety, and new infrastructure for orbital computing. NVIDIA reportedly halts AI chip shipments to Southeast Asia · Neuralink receives FDA approval for &#x27;pivotal&#x27; brain implant trial in ALS patients · Nvidia hits pause on chip shipments to Southeast Asia · Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can&#x27;t Send Email · SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 26, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-26</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’ · OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work · AI data centers are becoming harder to build, and neoclouds are feeling it · Neuralink receives FDA approval for &#x27;pivotal&#x27; brain implant trial in ALS patients · The questions Jensen Huang and Nvidia will still have to answer about Megaspeed</description>
     </item>
   </channel>
 </rss>

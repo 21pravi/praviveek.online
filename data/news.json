@@ -1,6 +1,100 @@
 {
-  "updated": "2026-12-31T08:10:53.634072+00:00",
+  "updated": "2027-01-01T08:39:11.796416+00:00",
   "issues": [
+    {
+      "type": "digest",
+      "date": "2027-01-01",
+      "slug": "digest-2027-01-01",
+      "title": "AI & Tech Digest — January 1, 2027",
+      "intro": "Today's digest covers the risks of AI integration, from failed product launches and privacy concerns to regulatory challenges and new model releases.",
+      "tags": [
+        "ai",
+        "cybersecurity",
+        "hardware",
+        "infrastructure",
+        "llm"
+      ],
+      "items": [
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source": "TechCrunch AI",
+          "summary": "Documenting failed AI initiatives provides a realistic perspective on the high attrition rates and execution challenges inherent in current technological development.",
+          "tags": [
+            "ai",
+            "startups"
+          ]
+        },
+        {
+          "title": "FCC grants second approval for an orbital AI data center",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "source": "Engadget",
+          "summary": "The FCC has authorized a massive satellite deployment to support orbital data center infrastructure, signaling a shift toward space-based computing resources.",
+          "tags": [
+            "infrastructure",
+            "satellites"
+          ]
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News",
+          "summary": "Claude Desktop inadvertently transmitted user chat titles and location data to a third-party analytics provider, highlighting ongoing concerns regarding data privacy and vendor transparency.",
+          "tags": [
+            "privacy",
+            "llm"
+          ]
+        },
+        {
+          "title": "Google picked the wrong year to try premium laptops again",
+          "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+          "source": "Engadget",
+          "summary": "Google's attempt to enter the premium laptop market faced significant headwinds due to unfavorable economic conditions and strong competition from established hardware manufacturers.",
+          "tags": [
+            "hardware"
+          ]
+        },
+        {
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "source": "Hacker News",
+          "summary": "The release of the 2.66 trillion parameter River-1-Base model offers the research community a significant new open-weight resource for large-scale machine learning tasks.",
+          "tags": [
+            "open source",
+            "llm"
+          ]
+        },
+        {
+          "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+          "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+          "source": "Engadget",
+          "summary": "Early adopters are questioning whether the new Android-based Googlebooks possess the necessary performance and software compatibility to serve as viable replacements for traditional laptops.",
+          "tags": [
+            "hardware"
+          ]
+        },
+        {
+          "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+          "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+          "source": "Engadget",
+          "summary": "The US government has identified specific cybersecurity protocols that are increasingly vulnerable to exploitation by advanced artificial intelligence systems.",
+          "tags": [
+            "cybersecurity",
+            "policy"
+          ]
+        },
+        {
+          "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+          "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+          "source": "Engadget",
+          "summary": "A federal judge upheld California's legislation restricting addictive features on social media platforms, marking a significant legal setback for major tech companies.",
+          "tags": [
+            "policy",
+            "regulation"
+          ]
+        }
+      ]
+    },
     {
       "type": "digest",
       "date": "2026-12-31",
@@ -7442,101 +7536,6 @@
           "tags": [
             "consumer",
             "ai"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "digest",
-      "date": "2026-09-16",
-      "slug": "digest-2026-09-16",
-      "title": "AI & Tech Digest — September 16, 2026",
-      "intro": "Today's updates highlight the intersection of specialized data acquisition, safety governance, and the practical integration of AI agents into business workflows.",
-      "tags": [
-        "automation",
-        "biology",
-        "data",
-        "enterprise",
-        "funding"
-      ],
-      "items": [
-        {
-          "title": "AI models need more data about biology, and OpenAI is paying to create it",
-          "url": "https://www.technologyreview.com/2026/09/15/1144129/ai-models-need-more-data-about-biology-and-openai-is-paying-to-create-it/",
-          "source": "MIT Tech Review",
-          "summary": "OpenAI is exploring the acquisition of proprietary biological data from failed biotech firms to improve the performance of medical AI models.",
-          "tags": [
-            "biology",
-            "data"
-          ]
-        },
-        {
-          "title": "Early Anthropic hire, former METR COO have found a way to rein in rogue AI agents",
-          "url": "https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-have-found-a-way-to-rein-in-rogue-ai-agents/",
-          "source": "TechCrunch AI",
-          "summary": "A new startup, AIUC, secured $40 million to develop technical solutions aimed at controlling the behavior of autonomous AI agents.",
-          "tags": [
-            "safety",
-            "funding"
-          ]
-        },
-        {
-          "title": "Salesforce and Nvidia’s new reasoning model is everything the AI labs should fear",
-          "url": "https://techcrunch.com/2026/09/15/salesforce-and-nvidias-new-reasoning-model-is-everything-the-ai-labs-should-fear/",
-          "source": "TechCrunch AI",
-          "summary": "Salesforce released a reasoning model built on Nvidia's architecture, specifically optimized for enterprise sales and customer support operations.",
-          "tags": [
-            "enterprise",
-            "llm"
-          ]
-        },
-        {
-          "title": "OpenAI, Anthropic, Google have been in talks on AI safety for weeks",
-          "url": "https://techcrunch.com/2026/09/15/openai-anthropic-google-have-been-in-talks-on-ai-safety-for-weeks/",
-          "source": "TechCrunch AI",
-          "summary": "Major AI labs are coordinating on safety standards while navigating shifting political priorities regarding global AI competition.",
-          "tags": [
-            "policy",
-            "safety"
-          ]
-        },
-        {
-          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-          "url": "https://techcrunch.com/2026/09/15/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-          "source": "TechCrunch AI",
-          "summary": "A review of discontinued AI initiatives highlights the recurring technical and strategic challenges that lead to project failures in the industry.",
-          "tags": [
-            "industry"
-          ]
-        },
-        {
-          "title": "Meta now lets AI agents handle the boring parts of WhatsApp Business setup",
-          "url": "https://techcrunch.com/2026/09/15/meta-now-lets-ai-agents-handle-the-boring-parts-of-whatsapp-business-setup/",
-          "source": "TechCrunch AI",
-          "summary": "Meta introduced a new server for WhatsApp Business that enables developers to automate setup and troubleshooting tasks using AI coding agents.",
-          "tags": [
-            "automation",
-            "tools"
-          ]
-        },
-        {
-          "title": "The Download: AI doomers, whistleblowing agents, and de-aged livers",
-          "url": "https://www.technologyreview.com/2026/09/15/1144141/the-download-ai-extinction-whistleblowing-agents-donated-livers/",
-          "source": "MIT Tech Review",
-          "summary": "Industry leaders are increasingly aligning on the potential risks posed by advanced language models, signaling a shift in the current AI discourse.",
-          "tags": [
-            "safety",
-            "llm"
-          ]
-        },
-        {
-          "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
-          "source": "Hacker News",
-          "summary": "Google has released updated Gemini models featuring enhanced live interaction capabilities and extended reasoning processes.",
-          "tags": [
-            "llm",
-            "google"
           ]
         }
       ]
