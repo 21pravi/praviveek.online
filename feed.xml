@@ -5,8 +5,15 @@
     <link>https://praviveek.online/</link>
     <description>Daily AI and tech digest, research papers, and writing by a working data scientist.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:39:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:15:26 +0000</lastBuildDate>
     <atom:link href="https://praviveek.online/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Week in AI — January 1, 2027</title>
+      <link>https://praviveek.online/#roundup-2027-01-01</link>
+      <guid isPermaLink="false">https://praviveek.online/#roundup-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>The AI industry is transitioning from a hype-fueled gold rush to a period of intense scrutiny, security fragility, and structural market consolidation. The Fragility of Model Security · Nvidia’s Vertical Integration Gamble · The Reality of Attrition</description>
+    </item>
     <item>
       <title>AI &amp; Tech Digest — January 1, 2027</title>
       <link>https://praviveek.online/#digest-2027-01-01</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="false">https://praviveek.online/#roundup-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>This week&#x27;s developments reveal a pivot from raw model capability toward the complex, friction-filled reality of deploying autonomous agents and massive physical infrastructure. The Agentic Reality Gap · Infrastructure as a Bottleneck · The Financial Valuation Correction</description>
-    </item>
-    <item>
-      <title>AI &amp; Tech Digest — November 27, 2026</title>
-      <link>https://praviveek.online/#digest-2026-11-27</link>
-      <guid isPermaLink="false">https://praviveek.online/#digest-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Today&#x27;s digest covers shifts in global hardware logistics, regulatory developments in neurotechnology and AI safety, and new infrastructure for orbital computing. NVIDIA reportedly halts AI chip shipments to Southeast Asia · Neuralink receives FDA approval for &#x27;pivotal&#x27; brain implant trial in ALS patients · Nvidia hits pause on chip shipments to Southeast Asia · Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can&#x27;t Send Email · SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center</description>
     </item>
   </channel>
 </rss>
